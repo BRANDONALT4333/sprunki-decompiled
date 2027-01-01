@@ -1,0 +1,12 @@
+# Target: Stage (Stage)
+# Script 013 | top-level stack (no event hat)
+# Entry: stack data_deletealloflist
+# Root Scratch block ID: Fc1nb8z:g%og}[lFs87y
+# Workspace position: (x=1265, y=756)
+# Code blocks in script: 3 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+delete all of @("Enabled List")
+repeat (7) times:
+    add (1) to @("Enabled List")

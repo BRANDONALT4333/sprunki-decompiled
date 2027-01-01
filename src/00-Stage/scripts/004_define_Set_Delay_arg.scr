@@ -1,0 +1,11 @@
+# Target: Stage (Stage)
+# Script 004 | custom block definition
+# Entry: define Set Delay %s
+# Root Scratch block ID: YuDN-.2;09a5*wD[:21j
+# Workspace position: (x=316, y=148)
+# Code blocks in script: 9 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Set Delay (DELAY)  # warp: run without screen refresh
+    set `Delay` to (floor((((60 / arg(DELAY)) * 16) * 20)) / 20)

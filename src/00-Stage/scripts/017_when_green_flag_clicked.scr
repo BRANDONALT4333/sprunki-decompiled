@@ -1,0 +1,13 @@
+# Target: Stage (Stage)
+# Script 017 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: C6
+# Workspace position: (x=48, y=2776)
+# Code blocks in script: 5 | body lines: 4
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+forever:
+    if (`Putted characters` = 0) then:
+        reset timer

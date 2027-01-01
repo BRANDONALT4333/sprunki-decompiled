@@ -1,0 +1,12 @@
+# Target: Stage (Stage)
+# Script 008 | top-level stack (no event hat)
+# Entry: stack data_deletealloflist
+# Root Scratch block ID: i4Y)*0q8,{-Z};~X-Z_2
+# Workspace position: (x=628, y=544)
+# Code blocks in script: 3 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+delete all of @Characters
+repeat (20) times:
+    add (0) to @Characters

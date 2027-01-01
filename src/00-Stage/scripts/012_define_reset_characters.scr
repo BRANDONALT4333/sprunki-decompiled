@@ -1,0 +1,16 @@
+# Target: Stage (Stage)
+# Script 012 | custom block definition
+# Entry: define reset characters
+# Root Scratch block ID: lF
+# Workspace position: (x=48, y=688)
+# Code blocks in script: 8 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define reset characters  # warp: run without screen refresh
+    delete all of @Characters
+    delete all of @Polos
+    repeat (20) times:
+        add (0) to @Characters
+    repeat (7) times:
+        add (0) to @Polos

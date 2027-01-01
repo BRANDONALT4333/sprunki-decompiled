@@ -1,0 +1,10 @@
+# Target: Stage (Stage)
+# Script 011 | top-level stack (no event hat)
+# Entry: stack data_deleteoflist
+# Root Scratch block ID: =^?vUp.V=DuyKys:hd$P
+# Workspace position: (x=1521, y=673)
+# Code blocks in script: 2 | body lines: 1
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+delete item (length(@Characters)) of @Characters
