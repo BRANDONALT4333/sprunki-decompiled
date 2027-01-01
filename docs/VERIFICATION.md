@@ -79,7 +79,8 @@ Both the original archive and the `.sb3` rebuilt by `tools/build_sb3.py` were lo
 - All **45 monitor records** are present in the VM's monitor map. Stage's internal variable dictionary holds 44 entries = **24 scalar variables + 5 lists + 15 broadcast messages** (Scratch VM stores lists in `variables` with type `list` and broadcasts with type `broadcast_msg`).
 - Node lacked browser asset storage for decoding images/audio during the test (expected outside a browser); media bytes themselves were validated separately by signature/XML checks above.
 
-Reproduce the VM load comparison (requires Node.js + `npm install scratch-vm`):\n
+Reproduce the VM load comparison (requires Node.js + `npm install scratch-vm`):
+
 ```bash
 python3 tools/build_sb3.py --root . --output build/rebuilt.sb3
 node tools/verify_with_scratch_vm.js "Incredibox - Sprunki.sb3" build/rebuilt.sb3 verification/
