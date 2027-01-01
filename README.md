@@ -1,5 +1,7 @@
 # Sprunki: Decompiled
 
+<img width="1248" height="144" alt="Screenshot 2027-01-01 6 11 19 PM (1)" src="https://github.com/user-attachments/assets/012f94b5-6580-4afa-8325-2ffb99adf240" />
+
 Readable, organized decompilation and complete unpacked source tree of the original Sprunki by NyankoBfLol
 
 > **Repository status:** Created **private**. Please read **[NOTICE.md](NOTICE.md)** before making it public — Sprunki and Incredibox assets remain under their respective creators' copyrights, and public mirrors of Sprunki have historically faced takedowns.
