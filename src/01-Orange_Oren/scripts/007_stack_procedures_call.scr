@@ -1,0 +1,25 @@
+# Target: Orange (Oren) (Sprite)
+# Script 007 | top-level stack (no event hat)
+# Entry: stack procedures_call
+# Root Scratch block ID: J#ih2w=SNd,,B*T~*A=U
+# Workspace position: (x=1602, y=417)
+# Code blocks in script: 3 | body lines: 16
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: --READ THIS PLEASE--
+#   (you can delete these 2 blocks after)
+#
+#   - These 2 blocks do the same thing, but the red block will only change the costume if the polo is not muted.
+#
+#   - Use the red block instead of the purple one when making animations.
+#
+#   - If you don't use the red block, the polo will try to do it's animation while muted, and that will cause it to stutter
+#
+#   - The only drawback to using the red block is that you have to type in the name of the costume instead of selecting it from the drop-down menu that the purple block has.
+#
+#   - If you have any questions, ask me in the comments.
+#
+#   ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+Switch Costume (0)
+switch costume to ("idle")

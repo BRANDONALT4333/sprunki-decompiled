@@ -1,0 +1,21 @@
+# Target: Orange (Oren) (Sprite)
+# Script 006 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: l4
+# Workspace position: (x=682, y=200)
+# Code blocks in script: 20 | body lines: 12
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    # Scratch note: Animation for loop 1
+    if (arg(loop) = 1) then:
+        same
+    # Scratch note: Animation for loop 2
+    if (arg(loop) = 2) then:
+        same
+    if (arg(loop) = 3) then:
+        same2
+    if (arg(loop) = 4) then:
+        same2

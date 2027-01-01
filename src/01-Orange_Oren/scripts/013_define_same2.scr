@@ -1,0 +1,15 @@
+# Target: Orange (Oren) (Sprite)
+# Script 013 | custom block definition
+# Entry: define same2
+# Root Scratch block ID: O[uAv.tV,}s^C0*yxwl6
+# Workspace position: (x=567, y=1072)
+# Code blocks in script: 7 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define same2
+    repeat (4) times:
+        delay kick
+        wait (0.15) seconds
+        delay kick
+        delay kick

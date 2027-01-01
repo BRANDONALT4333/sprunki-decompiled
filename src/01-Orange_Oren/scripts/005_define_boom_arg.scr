@@ -1,0 +1,24 @@
+# Target: Orange (Oren) (Sprite)
+# Script 005 | custom block definition
+# Entry: define boom %s
+# Root Scratch block ID: gp1``*P=7QYxPDIN)j[p
+# Workspace position: (x=1217, y=138)
+# Code blocks in script: 18 | body lines: 15
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define boom (length)
+    Switch Costume ("anim")
+    wait (0.1) seconds
+    Switch Costume ("anim2")
+    wait (0.1) seconds
+    Switch Costume ("anim3")
+    wait (0.1) seconds
+    Switch Costume ("anim4")
+    wait (0.1) seconds
+    Switch Costume ("anim5")
+    wait (0.1) seconds
+    Switch Costume ("anim6")
+    if (arg(length) > 6) then:
+        wait (0.1) seconds
+        Switch Costume ("idle")

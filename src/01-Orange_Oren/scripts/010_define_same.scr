@@ -1,0 +1,34 @@
+# Target: Orange (Oren) (Sprite)
+# Script 010 | custom block definition
+# Entry: define same
+# Root Scratch block ID: j+:nJL,+17=2!wde^#{n
+# Workspace position: (x=1266, y=1030)
+# Code blocks in script: 26 | body lines: 25
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define same
+    Switch Costume ("anim3")
+    wait (0.1) seconds
+    Switch Costume ("anim4")
+    wait (0.1) seconds
+    Switch Costume ("anim5")
+    wait (0.1) seconds
+    Switch Costume ("anim6")
+    wait (0.1) seconds
+    Switch Costume ("idle")
+    wait (0.1) seconds
+    boom (6)
+    boom (7)
+    wait (0.1) seconds
+    boom (7)
+    wait (0.1) seconds
+    boom (6)
+    boom (7)
+    Switch Costume ("anim4")
+    wait (0.1) seconds
+    Switch Costume ("anim6")
+    wait (0.1) seconds
+    Switch Costume ("anim")
+    wait (0.1) seconds
+    Switch Costume ("anim2")

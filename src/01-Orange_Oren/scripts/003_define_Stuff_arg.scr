@@ -1,0 +1,18 @@
+# Target: Orange (Oren) (Sprite)
+# Script 003 | custom block definition
+# Entry: define Stuff %s
+# Root Scratch block ID: BgJ(`-mHOc%I,oNdx;N{
+# Workspace position: (x=1575, y=-168)
+# Code blocks in script: 11 | body lines: 9
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Plays the sound for each loop, and disables the polo if it is muted.
+define Stuff (loop)  # warp: run without screen refresh
+    if (item(@("Enabled List"), `Polo Im On RN`) = 0) then:
+        set volume to (0) %
+        set brightness effect to (-35)
+    else:
+        set brightness effect to (0)
+        set volume to (100) %
+    start sound (arg(loop))

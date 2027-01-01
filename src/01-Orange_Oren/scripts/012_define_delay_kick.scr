@@ -1,0 +1,19 @@
+# Target: Orange (Oren) (Sprite)
+# Script 012 | custom block definition
+# Entry: define delay kick
+# Root Scratch block ID: c.`gI|#nN)_Xww0qQ+e$
+# Workspace position: (x=923, y=1065)
+# Code blocks in script: 11 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define delay kick
+    Switch Costume ("anim???")
+    wait (0.1) seconds
+    Switch Costume ("anim???2")
+    wait (0.1) seconds
+    Switch Costume ("anim???3")
+    wait (0.1) seconds
+    Switch Costume ("anim???4")
+    wait (0.1) seconds
+    Switch Costume ("idle2")
