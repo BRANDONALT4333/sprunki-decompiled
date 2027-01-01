@@ -1,5 +1,4 @@
-# Sprunki: Decompiled
-
+// The image screenshot is the title.
 <img width="1248" height="144" alt="Screenshot 2027-01-01 6 11 19 PM (1)" src="https://github.com/user-attachments/assets/012f94b5-6580-4afa-8325-2ffb99adf240" />
 
 Readable, organized decompilation and complete unpacked source tree of the original Sprunki by NyankoBfLol
