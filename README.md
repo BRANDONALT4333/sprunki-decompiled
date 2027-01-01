@@ -1,6 +1,6 @@
 # Sprunki: Decompiled
 
-Readable, organized decompilation and complete unpacked source tree of **`Incredibox - Sprunki.sb3`** (Scratch 3 `.sb3`).
+Readable, organized decompilation and complete unpacked source tree of the original Sprunki by NyankoBfLol
 
 > **Repository status:** Created **private**. Please read **[NOTICE.md](NOTICE.md)** before making it public — Sprunki and Incredibox assets remain under their respective creators' copyrights, and public mirrors of Sprunki have historically faced takedowns.
 
