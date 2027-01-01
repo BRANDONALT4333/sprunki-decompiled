@@ -1,0 +1,19 @@
+# Target: Orange (Oren) (Sprite)
+# Script 014 | custom block definition
+# Entry: define Switch Costume %s
+# Root Scratch block ID: )H8|67[Z+PoXyu+X$5vP
+# Workspace position: (x=1733, y=1174)
+# Code blocks in script: 15 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: This is the code for the previously mentioned red block. First, it checks if the current polo that this sprite is located on is muted. Then it either sets this sprite to the specified costume, or sets it to the default.
+define Switch Costume (cos)  # warp: run without screen refresh
+    if (item(@("Enabled List"), `Polo Im On RN`) = 1) then:
+        switch costume to (arg(cos))
+    else:
+        if (`Freeze Muted Polos?` = 1) then:
+            if (`phase` = 2) then:
+                switch costume to ("idle2")
+            else:
+                switch costume to ("idle")
