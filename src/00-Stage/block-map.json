@@ -1,0 +1,323 @@
+{
+  "target": "Stage",
+  "target_index": 0,
+  "script_count": 17,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/00-Stage/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "K}XiqkE-S4L9aOa6}gS2",
+      "line_blocks": {
+        "10": [
+          "K}XiqkE-S4L9aOa6}gS2"
+        ],
+        "11": [
+          "5Uy4B?V!M|k6}KBMLvK:"
+        ],
+        "12": [
+          "5Uy4B?V!M|k6}KBMLvK:"
+        ],
+        "13": [
+          "5Uy4B?V!M|k6}KBMLvK:"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Phase_2.scr": {
+      "path": "src/00-Stage/scripts/002_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": ".r[OZ59CK{ayf26rzfr(",
+      "line_blocks": {
+        "10": [
+          ".r[OZ59CK{ayf26rzfr("
+        ],
+        "11": [
+          "J=nuuJ-~++?2qkz3h8,q",
+          "s^1PZx-8PHYFV8_aNc)3"
+        ],
+        "12": [
+          "?CR;=d;~o*et2@gIJeV."
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/00-Stage/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "C#",
+      "line_blocks": {
+        "10": [
+          "C#"
+        ],
+        "11": [
+          "5Dzr~WI1+dj.tT$my,l0",
+          "NHq{S6s48~aogu%{f3wP"
+        ],
+        "12": [
+          "N(kP}m-+j}gHouX93FHf"
+        ],
+        "13": [
+          "lW"
+        ],
+        "14": [
+          "C%"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_define_Set_Delay_arg.scr": {
+      "path": "src/00-Stage/scripts/004_define_Set_Delay_arg.scr",
+      "title": "define Set Delay %s",
+      "category": "custom block definition",
+      "root_block_id": "YuDN-.2;09a5*wD[:21j",
+      "line_blocks": {
+        "10": [
+          "YuDN-.2;09a5*wD[:21j",
+          "o_qC*9vS949:|E/bDoD_"
+        ],
+        "11": [
+          "%nibG#_AqL;VV_9gRp_0",
+          "(F*flSF#E1G67qFU:OyR",
+          "AEiiucglRNwpuEfVC0}l",
+          "F]}tqTF/fa*ebPfCbms@",
+          "H}{C%4Vp7@bb,Xrs904(",
+          "jYD!zHw1wT0|tIC}H#Wr",
+          "o_qC*9vS949:|E/bDoD_",
+          "~oacCr!#Yf|0B#~*iHx{"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "k(l0?M5=;ZEaF;~^T}4k"
+      ]
+    },
+    "005_when_I_receive_start.scr": {
+      "path": "src/00-Stage/scripts/005_when_I_receive_start.scr",
+      "title": "when I receive start",
+      "category": "broadcast hat",
+      "root_block_id": "C9",
+      "line_blocks": {
+        "10": [
+          "C9"
+        ],
+        "11": [
+          "lV"
+        ],
+        "12": [
+          "C!"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "006_when_I_receive_Loop_2.scr": {
+      "path": "src/00-Stage/scripts/006_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "3NwKhKzQ}kD.hHDHe%h|",
+      "line_blocks": {
+        "10": [
+          "3NwKhKzQ}kD.hHDHe%h|"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "007_stack_data_deletealloflist.scr": {
+      "path": "src/00-Stage/scripts/007_stack_data_deletealloflist.scr",
+      "title": "stack data_deletealloflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "-(=5nwLXz}i/rkZi67^u",
+      "line_blocks": {
+        "10": [
+          "-(=5nwLXz}i/rkZi67^u"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "008_stack_data_deletealloflist.scr": {
+      "path": "src/00-Stage/scripts/008_stack_data_deletealloflist.scr",
+      "title": "stack data_deletealloflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "i4Y)*0q8,{-Z};~X-Z_2",
+      "line_blocks": {
+        "10": [
+          "i4Y)*0q8,{-Z};~X-Z_2"
+        ],
+        "11": [
+          "v4~4nC;i|4{~1M]M_W$/"
+        ],
+        "12": [
+          "`t8qLmQAsrrh_j~-=0s."
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_stack_control_wait.scr": {
+      "path": "src/00-Stage/scripts/009_stack_control_wait.scr",
+      "title": "stack control_wait",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "|w;X]+9~,FG#ZNrL7fPk",
+      "line_blocks": {
+        "10": [
+          "|w;X]+9~,FG#ZNrL7fPk"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_stack_data_addtolist.scr": {
+      "path": "src/00-Stage/scripts/010_stack_data_addtolist.scr",
+      "title": "stack data_addtolist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "lNUiw%0c,8zbyu1wspFH",
+      "line_blocks": {
+        "10": [
+          "lNUiw%0c,8zbyu1wspFH"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_stack_data_deleteoflist.scr": {
+      "path": "src/00-Stage/scripts/011_stack_data_deleteoflist.scr",
+      "title": "stack data_deleteoflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "=^?vUp.V=DuyKys:hd$P",
+      "line_blocks": {
+        "10": [
+          "=^?vUp.V=DuyKys:hd$P",
+          "Q#[I!EV,JFd!#E8;j`!Q"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "012_define_reset_characters.scr": {
+      "path": "src/00-Stage/scripts/012_define_reset_characters.scr",
+      "title": "define reset characters",
+      "category": "custom block definition",
+      "root_block_id": "lF",
+      "line_blocks": {
+        "10": [
+          "CA",
+          "lF"
+        ],
+        "11": [
+          "CA",
+          "lG"
+        ],
+        "12": [
+          "lH"
+        ],
+        "13": [
+          "bc"
+        ],
+        "14": [
+          "CB"
+        ],
+        "15": [
+          "lI"
+        ],
+        "16": [
+          "CC"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_stack_data_deletealloflist.scr": {
+      "path": "src/00-Stage/scripts/013_stack_data_deletealloflist.scr",
+      "title": "stack data_deletealloflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "Fc1nb8z:g%og}[lFs87y",
+      "line_blocks": {
+        "10": [
+          "Fc1nb8z:g%og}[lFs87y"
+        ],
+        "11": [
+          "5[vB-h*pa/LP?bVjB,n|"
+        ],
+        "12": [
+          "5q2`:.h%NU|f0m+dc=D("
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_stack_data_deletealloflist.scr": {
+      "path": "src/00-Stage/scripts/014_stack_data_deletealloflist.scr",
+      "title": "stack data_deletealloflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "X4KA5$)L}*#o?os%Tu:y",
+      "line_blocks": {
+        "10": [
+          "X4KA5$)L}*#o?os%Tu:y"
+        ],
+        "11": [
+          "Iv79uLizQ~h~n[5LFmp2"
+        ],
+        "12": [
+          "2I.q,,UW)[_Q7AMMzUU{"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_stack_data_deletealloflist.scr": {
+      "path": "src/00-Stage/scripts/015_stack_data_deletealloflist.scr",
+      "title": "stack data_deletealloflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "n_YwaV[,,6tiS@~kzM)}",
+      "line_blocks": {
+        "10": [
+          "n_YwaV[,,6tiS@~kzM)}"
+        ],
+        "11": [
+          "C]HQv{:]M_oWSq9b$]j7"
+        ],
+        "12": [
+          ";O378X8XxVuY|3#9t*,D"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "016_when_I_receive_Restart.scr": {
+      "path": "src/00-Stage/scripts/016_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "Cy",
+      "line_blocks": {
+        "10": [
+          "Cy"
+        ],
+        "11": [
+          "lD"
+        ],
+        "12": [
+          "lE"
+        ],
+        "13": [
+          "Cz"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "017_when_green_flag_clicked.scr": {
+      "path": "src/00-Stage/scripts/017_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "C6",
+      "line_blocks": {
+        "10": [
+          "C6"
+        ],
+        "11": [
+          "lU"
+        ],
+        "12": [
+          "C7",
+          "bA"
+        ],
+        "13": [
+          "C8"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}
