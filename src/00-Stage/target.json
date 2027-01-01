@@ -1,0 +1,261 @@
+{
+  "isStage": true,
+  "name": "Stage",
+  "variables": {
+    "UW~;foM#T00j331d2P5.": [
+      "Delay",
+      4.8
+    ],
+    "^o=vD@u]K%M{5),Fo_!a": [
+      "Icon taken?",
+      "0"
+    ],
+    "whUqM~$[{O)4o(|Ju8^9": [
+      "Polo number",
+      "7"
+    ],
+    "on!Fn^rV8;K`2(3fS}J-": [
+      "Character",
+      "09"
+    ],
+    "%1D4|MW;cKlU!5[?F~_A": [
+      "X",
+      130
+    ],
+    "0*|k-9~?nfBfTHFoXF@e": [
+      "Y",
+      -97
+    ],
+    "yH$jhO#zrB^EALSeHPM+": [
+      "Putted characters",
+      7
+    ],
+    "P_pY{f%2_YUWm}hhsCh%": [
+      "Auto mode",
+      "0"
+    ],
+    "~ww2vou4n-q4CvB2FCsY": [
+      "Dark mode",
+      "1"
+    ],
+    "@p6Gs5Kq]vz/p8FIH^mr": [
+      "Restart code",
+      0
+    ],
+    "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+      "Symbol number",
+      "0"
+    ],
+    "LUC)0bY8W~thnv2ds,*V": [
+      "Accent color",
+      "0"
+    ],
+    "mwCt^$,P+K~pTCCZ|VKl": [
+      "Random Polo",
+      16
+    ],
+    "6C_zd.A=T]p{`;,u*jrA": [
+      "Random character",
+      19
+    ],
+    "*y9fjZnRW+KyM}=VUVK-": [
+      "Window",
+      "0"
+    ],
+    "dfk|JZOnhX1|;B=PF]39": [
+      "MouseY",
+      180
+    ],
+    "~+^VY]NkB1LTTk#1T_Ii": [
+      "Remove Polo",
+      "1"
+    ],
+    "W;gk}+5*^CdPA@m%Hky4": [
+      "Polo ded lol",
+      "1"
+    ],
+    "rVr+-_zCb/`p+M-8Ii})": [
+      "is removed polo active?",
+      "1"
+    ],
+    "r@4Q#Z.#s4+ffZLv_SIK": [
+      "Freeze Muted Polos?",
+      "1"
+    ],
+    "S,?j6u%g[aITivaNIVAy": [
+      "phase",
+      "1"
+    ],
+    "I$p=^^(,##TkyO#:4(|v": [
+      "gallery page",
+      "1"
+    ],
+    "tVFp9gKhx,)S2TT!HZr(": [
+      "max gallery",
+      22
+    ],
+    "{O`T]0}PY,|?ShRW}l_}": [
+      "gallery phase2 page",
+      10
+    ]
+  },
+  "lists": {
+    "j9R~|FP%-)0.b_ZqX1+*": [
+      "Characters",
+      [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "If`q7--T^C)-E6Ngo]V^": [
+      "Polos",
+      [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "otV.lpFDROzle:X0p7@2": [
+      "Enabled List",
+      [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "OG#u2GM!{9l[BJZH#VCh": [
+      "Set of Buttons Enable List",
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "GFw^|3tHJ7e6]#e!#xmw": [
+      "test",
+      []
+    ]
+  },
+  "broadcasts": {
+    "!Xt0QhS#e`KpQ9r,2Z1;": "Restart",
+    "(]^ml_la4x}ljKxgcLD;": "Start Polo",
+    "+^-~G_7I3hx#CvJytNRO": "Loop 1",
+    "nk1nd#Me.NGp}vYtBsC_": "Loop 2",
+    "2CV?dHZ^*#ad?pam65am": "Put some Character",
+    "n8+zlN+0};Rkhv;]y!3n": "Layer 1",
+    "3}F[a!r8`yJwQx}5wa+Z": "start",
+    "fIzg`!}5tGv|Y}vX7Etw": "home",
+    "jpV0)R3%I]7hCQg$IY/J": "settings",
+    "t$O/kmZtFesx${`kXx34": "close",
+    "Nw[Tm]U5wqa(G5N?W~2A": "Kill someone",
+    "HJk]#f~BPz?E|Q5IK7b3": "Remove polo function but not from the button, from just clicking on them like a normal human being",
+    "G!~6kt1)pM|IAT2%jD]/": "Start loop",
+    "2qOY4J,K81HY:t`XJFlx": "Phase 2",
+    "GMZG7-f6-f2ZFmZ!TAbP": "gallery"
+  },
+  "comments": {
+    "C)": {
+      "blockId": "lX",
+      "x": 873.400463104248,
+      "y": 133,
+      "width": 321.14813232421875,
+      "height": 134.85189819335938,
+      "minimized": false,
+      "text": "The default BPM is 120.\nIf you want to change it, replace the number in the middle with the BPM of your project. "
+    },
+    "^G@|qbm;FUv3D3N(kxAY": {
+      "blockId": "5Uy4B?V!M|k6}KBMLvK:",
+      "x": 581.0370308911358,
+      "y": -23.999999999999986,
+      "width": 200,
+      "height": 200,
+      "minimized": false,
+      "text": "The default BPM is 120.\nJust type your BPM in this space to change it."
+    }
+  },
+  "currentCostume": 1,
+  "costumes": [
+    {
+      "name": "backdrop",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "14d72105048d111457d80f1ce54658ff",
+      "md5ext": "14d72105048d111457d80f1ce54658ff.svg",
+      "rotationCenterX": 252.00000784179687,
+      "rotationCenterY": 126.2012150390625
+    },
+    {
+      "name": "backdropcute",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "c8e4581feb9b27819170434d00d577aa",
+      "md5ext": "c8e4581feb9b27819170434d00d577aa.svg",
+      "rotationCenterX": 326.284645,
+      "rotationCenterY": 126.20121499999999
+    },
+    {
+      "name": "backdropevil",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "04d66044e45840faa6ff768cc8a7ce43",
+      "md5ext": "04d66044e45840faa6ff768cc8a7ce43.svg",
+      "rotationCenterX": 326.28461500000003,
+      "rotationCenterY": 126.20118500000001
+    },
+    {
+      "name": "scary-dark",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "f5b5644cc3433984c6fc47147a65d338",
+      "md5ext": "f5b5644cc3433984c6fc47147a65d338.png",
+      "rotationCenterX": 220,
+      "rotationCenterY": 176
+    },
+    {
+      "name": "scary-dark2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "13466ba26c0381c2cbe8157755a1a04d",
+      "md5ext": "13466ba26c0381c2cbe8157755a1a04d.svg",
+      "rotationCenterX": 36,
+      "rotationCenterY": 21
+    }
+  ],
+  "sounds": [],
+  "volume": 100,
+  "layerOrder": 0,
+  "tempo": 60,
+  "videoTransparency": 50,
+  "videoState": "on",
+  "textToSpeechLanguage": null
+}
