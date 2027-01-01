@@ -1,6 +1,6 @@
 # Attribution, copyright, and release notice
 
-## What this repository is
+## What this repository is and where it stands.
 
 This is an **independent decompilation and unpacking** of a Scratch 3 project file supplied by the user of this task:
 
