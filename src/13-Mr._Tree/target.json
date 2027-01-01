@@ -1,0 +1,159 @@
+{
+  "isStage": false,
+  "name": "Mr. Tree",
+  "variables": {
+    "0RsU7qxd}%*lEOIUxFO]": [
+      "Graphics",
+      -40
+    ],
+    "s{2_87^kr?Dj%HM9!*%+": [
+      "Polo Im On RN",
+      "4"
+    ],
+    "[F},Q/3`],lZ0tNl|F?8": [
+      "MuteEnable",
+      "0"
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "idle",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "1ccf355435482ae38d24bd5b948ef417",
+      "md5ext": "1ccf355435482ae38d24bd5b948ef417.svg",
+      "rotationCenterX": 132.32684999999998,
+      "rotationCenterY": 274.32757
+    },
+    {
+      "name": "idle2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7b2e0217b2e1e623f5d0cec8230b492c",
+      "md5ext": "7b2e0217b2e1e623f5d0cec8230b492c.svg",
+      "rotationCenterX": 131.32684999999998,
+      "rotationCenterY": 273.32757
+    },
+    {
+      "name": "anim",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "6de0edacbb5dfae68fcc8f4c18d52e31",
+      "md5ext": "6de0edacbb5dfae68fcc8f4c18d52e31.svg",
+      "rotationCenterX": 132.32684999999998,
+      "rotationCenterY": 277.32757
+    },
+    {
+      "name": "anim2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "07e737b35d6a6d08abcdf03b578d82d8",
+      "md5ext": "07e737b35d6a6d08abcdf03b578d82d8.svg",
+      "rotationCenterX": 133.32684999999998,
+      "rotationCenterY": 276.32757
+    },
+    {
+      "name": "anim3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "75dbe5dabdde8476aab2a8ffdde6af6f",
+      "md5ext": "75dbe5dabdde8476aab2a8ffdde6af6f.svg",
+      "rotationCenterX": 131.32684999999998,
+      "rotationCenterY": 276.32757
+    },
+    {
+      "name": "anim4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "e510b837d2c1ac3b33039414f2edfb6e",
+      "md5ext": "e510b837d2c1ac3b33039414f2edfb6e.svg",
+      "rotationCenterX": 131.82684999999998,
+      "rotationCenterY": 268.32757
+    },
+    {
+      "name": "anim5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "acea95dff466e691b961b547385ddc47",
+      "md5ext": "acea95dff466e691b961b547385ddc47.svg",
+      "rotationCenterX": 132.82684999999998,
+      "rotationCenterY": 272.32757
+    },
+    {
+      "name": "anim6",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "90f4afb1ff73ee4ed2fe5b1d3438ce75",
+      "md5ext": "90f4afb1ff73ee4ed2fe5b1d3438ce75.svg",
+      "rotationCenterX": 131.82684999999998,
+      "rotationCenterY": 272.32757
+    },
+    {
+      "name": "anim7",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "e38e614c6c148f99bcf3840ff698e623",
+      "md5ext": "e38e614c6c148f99bcf3840ff698e623.svg",
+      "rotationCenterX": 132.82684999999998,
+      "rotationCenterY": 274.32757
+    },
+    {
+      "name": "anim8",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "a6114f9bb59f2e20da26ff545073f816",
+      "md5ext": "a6114f9bb59f2e20da26ff545073f816.svg",
+      "rotationCenterX": 131.82684999999998,
+      "rotationCenterY": 274.32757
+    }
+  ],
+  "sounds": [
+    {
+      "name": "organ1",
+      "assetId": "d690ea637972fe97870d672dca854c80",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 232628,
+      "md5ext": "d690ea637972fe97870d672dca854c80.wav"
+    },
+    {
+      "name": "organ2",
+      "assetId": "81c754a5cfcf08ac3f91019a98906574",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 232628,
+      "md5ext": "81c754a5cfcf08ac3f91019a98906574.wav"
+    },
+    {
+      "name": "slow organ1",
+      "assetId": "25657e6a259b97b2d0d4f9b24c1eba1e",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 397293,
+      "md5ext": "25657e6a259b97b2d0d4f9b24c1eba1e.wav"
+    },
+    {
+      "name": "slow organ2",
+      "assetId": "9c67f8a107d42ff01b38fb0b222c133c",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 398080,
+      "md5ext": "9c67f8a107d42ff01b38fb0b222c133c.wav"
+    }
+  ],
+  "volume": 0,
+  "layerOrder": 22,
+  "visible": false,
+  "x": 0,
+  "y": -209.79192347077813,
+  "size": 55.00000000000001,
+  "direction": 89.5599898453753,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

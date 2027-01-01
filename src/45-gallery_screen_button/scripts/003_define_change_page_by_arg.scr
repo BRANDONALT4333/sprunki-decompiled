@@ -1,0 +1,23 @@
+# Target: gallery screen + button (Sprite)
+# Script 003 | custom block definition
+# Entry: define change page by %s
+# Root Scratch block ID: %=nv7=u1B+EyE6s5..I.
+# Workspace position: (x=-1656, y=-293)
+# Code blocks in script: 24 | body lines: 14
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define change page by (page)  # warp: run without screen refresh
+    change `gallery page` by (arg(page))
+    if (`gallery page` = `gallery phase2 page`) then:
+        change `gallery page` by (arg(page))
+    if (`phase` = 2) then:
+        if (`gallery page` > `max gallery`) then:
+            set `gallery page` to (1)
+        if (`gallery page` < 1) then:
+            set `gallery page` to (`max gallery`)
+    else:
+        if (`gallery page` > (`gallery phase2 page` - 1)) then:
+            set `gallery page` to (1)
+        if (`gallery page` < 1) then:
+            set `gallery page` to (`gallery phase2 page` - 1)

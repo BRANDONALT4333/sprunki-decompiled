@@ -1,0 +1,27 @@
+# Target: Silver (Clukr) (Sprite)
+# Script 006 | broadcast hat
+# Entry: when I receive Start Polo
+# Root Scratch block ID: D4
+# Workspace position: (x=162, y=365)
+# Code blocks in script: 23 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start Polo"
+if (`Character` = 3) then:
+    set `MuteEnable`[id:kfNIzUbP] to (0)
+    set `Polo Im On RN`[id:ygT1HrYK] to (`Polo number`)
+    go to (join("Polo ", `Polo number`))
+    change y by (-3)
+    if (`phase` = 2) then:
+        switch costume to ("idle2")
+    else:
+        switch costume to ("idle")
+    go to back layer
+    go forward (`Polo number` + 7) layers
+    show
+    repeat (3) times:
+        change y by (2)
+    repeat (2) times:
+        change y by (-1)
+    replace item (3) of @Characters with (1)

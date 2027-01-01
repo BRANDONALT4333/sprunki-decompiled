@@ -1,0 +1,12 @@
+# Target: Polo 2 (Sprite)
+# Script 001 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: P/
+# Workspace position: (x=20, y=20)
+# Code blocks in script: 3 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+wait (0.6) seconds
+go to back layer

@@ -1,0 +1,15 @@
+# Target: Reset button (Sprite)
+# Script 006 | broadcast hat
+# Entry: when I receive Start loop
+# Root Scratch block ID: --H.hSS;kVH:hSpa*+)n
+# Workspace position: (x=581, y=2096)
+# Code blocks in script: 8 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start loop"
+do functions
+wait until (`Putted characters` = 0)
+stop other scripts in sprite
+switch costume to ("0")
+do functions

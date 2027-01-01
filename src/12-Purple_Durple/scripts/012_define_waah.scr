@@ -1,0 +1,21 @@
+# Target: Purple (Durple) (Sprite)
+# Script 012 | custom block definition
+# Entry: define waah
+# Root Scratch block ID: 9|!{++xE1_CE9V?+QG/)
+# Workspace position: (x=1009, y=1128)
+# Code blocks in script: 13 | body lines: 12
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define waah
+    Switch Costume ("anim???")
+    wait (0.1) seconds
+    Switch Costume ("anim???2")
+    wait (0.1) seconds
+    Switch Costume ("anim???3")
+    wait (0.1) seconds
+    repeat (30) times:
+        Switch Costume ("anim???4")
+        wait (0) seconds
+        Switch Costume ("anim???5")
+        wait (0) seconds

@@ -1,0 +1,11 @@
+# Target: Mr. Sun (Sprite)
+# Script 014 | broadcast hat
+# Entry: when I receive Loop 2
+# Root Scratch block ID: Hc
+# Workspace position: (x=376, y=1379)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 2"
+loop stuff (2)

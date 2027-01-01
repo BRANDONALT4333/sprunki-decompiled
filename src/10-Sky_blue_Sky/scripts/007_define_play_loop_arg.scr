@@ -1,0 +1,73 @@
+# Target: Sky blue (Sky) (Sprite)
+# Script 007 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: n9
+# Workspace position: (x=592, y=290)
+# Code blocks in script: 74 | body lines: 64
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (1.7) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim6")
+        wait (0.1) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (1.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.45) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+    if (arg(loop) = 2) then:
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (1.7) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim6")
+        wait (0.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (1.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.45) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+    if (arg(loop) = 3) then:
+        mmmm
+    if (arg(loop) = 4) then:
+        mmmm

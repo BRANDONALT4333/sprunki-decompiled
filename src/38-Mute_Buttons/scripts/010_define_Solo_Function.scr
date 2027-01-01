@@ -1,0 +1,28 @@
+# Target: Mute Buttons (Sprite)
+# Script 010 | custom block definition
+# Entry: define Solo Function
+# Root Scratch block ID: P]WDp7PZ|^+S(,oy{U-k
+# Workspace position: (x=-837, y=2321)
+# Code blocks in script: 42 | body lines: 19
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Activates when solo pressed
+define Solo Function
+    if (list_contains(@("Enabled List"), 1)) then:
+        replace item (`Buttons Numba`) of @("Enabled List") with (0)
+        if (not list_contains(@("Enabled List"), 1)) then:
+            replace item (`Buttons Numba`) of @("Enabled List") with (1)
+            if (timer > (`Delay` - 1)) then:
+                wait until ((timer > (`Delay` - .01)) or ((timer > 0) and (timer < 1)))
+                Solo (Unmute)
+            else:
+                Solo (Unmute)
+        else:
+            Solo (Select)
+    else:
+        if (timer > (`Delay` - 1)) then:
+            wait until ((timer > (`Delay` - .01)) or ((timer > 0) and (timer < 1)))
+            Solo (Select)
+        else:
+            Solo (Select)

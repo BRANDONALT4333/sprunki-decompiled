@@ -1,0 +1,12 @@
+# Target: Polo 5 (Sprite)
+# Script 004 | broadcast hat
+# Entry: when I receive Restart
+# Root Scratch block ID: S=
+# Workspace position: (x=20, y=900)
+# Code blocks in script: 3 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Restart"
+wait (0.3) seconds
+Restart Polo

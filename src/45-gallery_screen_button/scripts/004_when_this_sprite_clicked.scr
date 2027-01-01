@@ -1,0 +1,14 @@
+# Target: gallery screen + button (Sprite)
+# Script 004 | click hat
+# Entry: when this sprite clicked
+# Root Scratch block ID: |ZM)wuPz@gXWmvgofsSb
+# Workspace position: (x=-900, y=-93)
+# Code blocks in script: 7 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when this sprite clicked
+if (`clone id` = 1) then:
+    change page by (-1)
+if (`clone id` = 2) then:
+    change page by (1)

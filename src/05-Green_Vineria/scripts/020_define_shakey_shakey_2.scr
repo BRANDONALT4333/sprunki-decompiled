@@ -1,0 +1,19 @@
+# Target: Green (Vineria) (Sprite)
+# Script 020 | custom block definition
+# Entry: define shakey shakey 2
+# Root Scratch block ID: Dk}K1^J8~7JzBaaDigF4
+# Workspace position: (x=908, y=1921)
+# Code blocks in script: 11 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define shakey shakey 2
+    repeat (16) times:
+        Switch Costume ("anim???")
+        wait (0.075) seconds
+        Switch Costume ("anim???2")
+        wait (0.075) seconds
+        Switch Costume ("anim???3")
+        wait (0.075) seconds
+        Switch Costume ("anim???4")
+        wait (0.075) seconds

@@ -1,0 +1,121 @@
+{
+  "target": "More button",
+  "target_index": 26,
+  "script_count": 4,
+  "scripts": {
+    "001_when_this_sprite_clicked.scr": {
+      "path": "src/26-More_button/scripts/001_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "Lr",
+      "line_blocks": {
+        "10": [
+          "Lr"
+        ],
+        "11": [
+          "?.4k%J|q%i;|Ez#,Q3vB"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Layer_1.scr": {
+      "path": "src/26-More_button/scripts/002_when_I_receive_Layer_1.scr",
+      "title": "when I receive Layer 1",
+      "category": "broadcast hat",
+      "root_block_id": "Lv",
+      "line_blocks": {
+        "10": [
+          "Lv"
+        ],
+        "11": [
+          "Lw"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/26-More_button/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "Lx",
+      "line_blocks": {
+        "10": [
+          "Lx"
+        ],
+        "11": [
+          "Ly"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_I_receive_start.scr": {
+      "path": "src/26-More_button/scripts/004_when_I_receive_start.scr",
+      "title": "when I receive start",
+      "category": "broadcast hat",
+      "root_block_id": "Lz",
+      "line_blocks": {
+        "10": [
+          "Lz"
+        ],
+        "11": [
+          "qS"
+        ],
+        "12": [
+          "qT"
+        ],
+        "13": [
+          "es"
+        ],
+        "14": [
+          "LC",
+          "d",
+          "qU"
+        ],
+        "15": [
+          "LD",
+          "{"
+        ],
+        "16": [
+          "LE"
+        ],
+        "17": [
+          "{"
+        ],
+        "18": [
+          "LF"
+        ],
+        "19": [
+          "d"
+        ],
+        "20": [
+          "LB"
+        ],
+        "21": [
+          "LG",
+          "`"
+        ],
+        "22": [
+          "LH"
+        ],
+        "23": [
+          "`"
+        ],
+        "24": [
+          "LK",
+          "qV",
+          "|"
+        ],
+        "25": [
+          "LI"
+        ],
+        "26": [
+          "|"
+        ],
+        "27": [
+          "LJ"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

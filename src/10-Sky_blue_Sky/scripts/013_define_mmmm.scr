@@ -1,0 +1,27 @@
+# Target: Sky blue (Sky) (Sprite)
+# Script 013 | custom block definition
+# Entry: define mmmm
+# Root Scratch block ID: b+_CaDsK1V@%EE$msl{~
+# Workspace position: (x=1121, y=1507)
+# Code blocks in script: 19 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define mmmm
+    repeat (2) times:
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???2")
+        wait (0.7) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???4")
+        wait (0.7) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???6")
+        wait (0.7) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.7) seconds

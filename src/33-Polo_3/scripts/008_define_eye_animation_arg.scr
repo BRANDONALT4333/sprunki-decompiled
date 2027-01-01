@@ -1,0 +1,69 @@
+# Target: Polo 3 (Sprite)
+# Script 008 | custom block definition
+# Entry: define eye animation %s
+# Root Scratch block ID: v/
+# Workspace position: (x=20, y=2820)
+# Code blocks in script: 109 | body lines: 60
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define eye animation (eye animation)
+    set `Animation playing` to (1)
+    if (not ((touching?(mouse-pointer) and (mouse y > -45)) and (mouse down? and (`Icon taken?` = 1)))) then:
+        if (arg(eye animation) = 1) then:
+            switch costume to ("2")
+            wait (0.04) seconds
+            switch costume to ("3")
+            wait (0.04) seconds
+            switch costume to ("2")
+            wait (0.04) seconds
+            switch costume to ("0")
+        if (arg(eye animation) = 2) then:
+            switch costume to ("10")
+            wait (0.6) seconds
+            switch costume to ("3")
+            wait (0.04) seconds
+            switch costume to ("2")
+            wait (0.04) seconds
+            switch costume to ("10")
+            wait (0.08) seconds
+            switch costume to ("3")
+            wait (0.07) seconds
+            switch costume to ("10")
+            wait (0.5) seconds
+            switch costume to ("0")
+        if (arg(eye animation) = 3) then:
+            switch costume to ("10")
+            wait (0.4) seconds
+            switch costume to ("11")
+            wait (0.4) seconds
+            switch costume to ("2")
+            wait (0.04) seconds
+            switch costume to ("3")
+            wait (0.04) seconds
+            switch costume to ("2")
+            wait (0.04) seconds
+            switch costume to ("0")
+        if (arg(eye animation) = 4) then:
+            switch costume to ("4")
+            wait (0.04) seconds
+            switch costume to ("5")
+            wait (0.04) seconds
+            switch costume to ("4")
+            wait (0.04) seconds
+            switch costume to ("0")
+        if (arg(eye animation) = 5) then:
+            switch costume to ("4")
+            wait (0.04) seconds
+            switch costume to ("5")
+            wait (0.04) seconds
+            switch costume to ("6")
+            wait (0.04) seconds
+            switch costume to ("7")
+            wait (0.04) seconds
+            switch costume to ("8")
+            wait (0.04) seconds
+            switch costume to ("9")
+            wait (0.04) seconds
+            switch costume to ("0")
+    set `Animation playing` to (0)

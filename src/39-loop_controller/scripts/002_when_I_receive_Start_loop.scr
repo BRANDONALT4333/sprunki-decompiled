@@ -1,0 +1,22 @@
+# Target: loop controller (Sprite)
+# Script 002 | broadcast hat
+# Entry: when I receive Start loop
+# Root Scratch block ID: cSPk?^E-AURYobT9UvxS
+# Workspace position: (x=-474, y=51)
+# Code blocks in script: 22 | body lines: 13
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start loop"
+forever:
+    if ((not (`Putted characters` = 0)) or (`Auto mode` = 1)) then:
+        wait (1) seconds
+        repeat until (`Putted characters` = 0):
+            if (not (`Putted characters` = 0)) then:
+                reset timer
+                broadcast ("Loop 1")
+                wait (`Delay`) seconds
+            if (not (`Putted characters` = 0)) then:
+                reset timer
+                broadcast ("Loop 2")
+                wait (`Delay`) seconds

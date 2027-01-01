@@ -1,0 +1,12 @@
+# Target: Reset button (Sprite)
+# Script 008 | key hat
+# Entry: when space key pressed
+# Root Scratch block ID: Lf
+# Workspace position: (x=48, y=2136)
+# Code blocks in script: 6 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when space key pressed
+if (not (timer = 0)) then:
+    broadcast ("Restart")

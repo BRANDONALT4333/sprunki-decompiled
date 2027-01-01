@@ -1,0 +1,15 @@
+# Target: Lime (OWAKCX) (Sprite)
+# Script 013 | custom block definition
+# Entry: define twitchin %s
+# Root Scratch block ID: khWx+rasw5oDnzWN~~87
+# Workspace position: (x=932, y=1591)
+# Code blocks in script: 12 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define twitchin (costume)
+    repeat (4) times:
+        Switch Costume (join("anim???", arg(costume)))
+        wait (0) seconds
+        Switch Costume (join("anim???", (arg(costume) + 2)))
+        wait (0) seconds

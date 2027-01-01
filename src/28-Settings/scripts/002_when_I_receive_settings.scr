@@ -1,0 +1,16 @@
+# Target: Settings (Sprite)
+# Script 002 | broadcast hat
+# Entry: when I receive settings
+# Root Scratch block ID: W1
+# Workspace position: (x=48, y=408)
+# Code blocks in script: 7 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "settings"
+set `Window` to (1)
+set ghost effect to (100)
+go to front layer
+show
+repeat (2) times:
+    change ghost effect by (-50)

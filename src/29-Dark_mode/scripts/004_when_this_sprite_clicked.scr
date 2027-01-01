@@ -1,0 +1,12 @@
+# Target: Dark mode (Sprite)
+# Script 004 | click hat
+# Entry: when this sprite clicked
+# Root Scratch block ID: W;
+# Workspace position: (x=48, y=984)
+# Code blocks in script: 8 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when this sprite clicked
+if (not (costume name = 2)) then:
+    switch costume to (3 - costume number)

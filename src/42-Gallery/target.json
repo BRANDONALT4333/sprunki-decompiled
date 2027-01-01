@@ -1,0 +1,229 @@
+{
+  "isStage": false,
+  "name": "Gallery",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "warning",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f518e1ce4b1a0cddc337c2471f544199",
+      "md5ext": "f518e1ce4b1a0cddc337c2471f544199.svg",
+      "rotationCenterX": 168.5,
+      "rotationCenterY": 70.6671177078487
+    },
+    {
+      "name": "they have arms",
+      "bitmapResolution": 2,
+      "dataFormat": "jpg",
+      "assetId": "7bf5b38ed89225a0e5a377d3b1f72d40",
+      "md5ext": "7bf5b38ed89225a0e5a377d3b1f72d40.jpg",
+      "rotationCenterX": 480,
+      "rotationCenterY": 360
+    },
+    {
+      "name": "OWAKCX but normal",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b424d031f724b12e9b301b94d0a5679f",
+      "md5ext": "b424d031f724b12e9b301b94d0a5679f.svg",
+      "rotationCenterX": 203.50000000000014,
+      "rotationCenterY": 133.61251499999997
+    },
+    {
+      "name": "wenda",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "18c7cceb2a90f86340de6f4059fc9347",
+      "md5ext": "18c7cceb2a90f86340de6f4059fc9347.svg",
+      "rotationCenterX": 91.2742685936633,
+      "rotationCenterY": 161.75701086578243
+    },
+    {
+      "name": "brud",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d48eb54dfc20e394c364dff3e66edc85",
+      "md5ext": "d48eb54dfc20e394c364dff3e66edc85.svg",
+      "rotationCenterX": 213.88000522759995,
+      "rotationCenterY": 163.22921914998088
+    },
+    {
+      "name": "Emo gray",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f4392f64fab80e622ecf9fc6ce1f94f4",
+      "md5ext": "f4392f64fab80e622ecf9fc6ce1f94f4.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 104
+    },
+    {
+      "name": "vineria lore",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "665d5085d35e533df83b3e2a7a4a1657",
+      "md5ext": "665d5085d35e533df83b3e2a7a4a1657.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 155.8216715520287
+    },
+    {
+      "name": "mustard sprunki (Mard)",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "62a7a2bbdd9f8dc08b0fdb4593ea4da4",
+      "md5ext": "62a7a2bbdd9f8dc08b0fdb4593ea4da4.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 133.61248999999998
+    },
+    {
+      "name": "sprunki if it was peak",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "ac712de8b90e427387c18635a915e83d",
+      "md5ext": "ac712de8b90e427387c18635a915e83d.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 133.61249500000002
+    },
+    {
+      "name": "phase2section",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "0307d946424564c44fffb4e8e674e86f",
+      "md5ext": "0307d946424564c44fffb4e8e674e86f.svg",
+      "rotationCenterX": 222.50000000000009,
+      "rotationCenterY": 34.5
+    },
+    {
+      "name": "old black sprite",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "c18e378c743a9f50088f01f3934f2ed7",
+      "md5ext": "c18e378c743a9f50088f01f3934f2ed7.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 133.61248999999998
+    },
+    {
+      "name": "boowomp",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "9df21913d03c5ef1fefc96a0972170cf",
+      "md5ext": "9df21913d03c5ef1fefc96a0972170cf.svg",
+      "rotationCenterX": 91.41664499999999,
+      "rotationCenterY": 142.02432
+    },
+    {
+      "name": "The creature",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "d10c7e9fab05a09f0fb9d60e0f17a282",
+      "md5ext": "d10c7e9fab05a09f0fb9d60e0f17a282.png",
+      "rotationCenterX": 258,
+      "rotationCenterY": 263
+    },
+    {
+      "name": "Meme",
+      "bitmapResolution": 2,
+      "dataFormat": "jpg",
+      "assetId": "146ae618e9b3284708c6d4a8303cd599",
+      "md5ext": "146ae618e9b3284708c6d4a8303cd599.jpg",
+      "rotationCenterX": 306,
+      "rotationCenterY": 334
+    },
+    {
+      "name": "i dont feel like vectoring this",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "91510e1f6e84596471e6036b36cb431b",
+      "md5ext": "91510e1f6e84596471e6036b36cb431b.png",
+      "rotationCenterX": 354,
+      "rotationCenterY": 281
+    },
+    {
+      "name": "official black but normal sprite (unfortunately not canon)",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b5ce42feb95dc4eab88a16f3ee036712",
+      "md5ext": "b5ce42feb95dc4eab88a16f3ee036712.svg",
+      "rotationCenterX": 231.50000000000003,
+      "rotationCenterY": 141.52878146576495
+    },
+    {
+      "name": "Meme2",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "1561e4fdf028c10b79de42c884134b8f",
+      "md5ext": "1561e4fdf028c10b79de42c884134b8f.png",
+      "rotationCenterX": 398,
+      "rotationCenterY": 360
+    },
+    {
+      "name": "Meme3",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "6ca00e31dbadd40afc1a63fe1ff9f6df",
+      "md5ext": "6ca00e31dbadd40afc1a63fe1ff9f6df.png",
+      "rotationCenterX": 480,
+      "rotationCenterY": 360
+    },
+    {
+      "name": "pinki inspiration",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "23d4b3d431a31284dd6701244afd4f40",
+      "md5ext": "23d4b3d431a31284dd6701244afd4f40.svg",
+      "rotationCenterX": 203.5,
+      "rotationCenterY": 171.30473933225866
+    },
+    {
+      "name": "sprunki if it was peak2 (from neester's discord)",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f41ff7c0bb64cd7579ffff1b4b0998ec",
+      "md5ext": "f41ff7c0bb64cd7579ffff1b4b0998ec.svg",
+      "rotationCenterX": 240,
+      "rotationCenterY": 89
+    },
+    {
+      "name": "Meme4",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "d8e043124d0c84a16ad97f98c13d2545",
+      "md5ext": "d8e043124d0c84a16ad97f98c13d2545.png",
+      "rotationCenterX": 268,
+      "rotationCenterY": 360
+    },
+    {
+      "name": "WHY ARE YOU SO DUMB",
+      "bitmapResolution": 2,
+      "dataFormat": "jpg",
+      "assetId": "979c75612fa001e4c16e29d137569bda",
+      "md5ext": "979c75612fa001e4c16e29d137569bda.jpg",
+      "rotationCenterX": 480,
+      "rotationCenterY": 360
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 40,
+  "visible": false,
+  "x": 0,
+  "y": -30,
+  "size": 80,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

@@ -1,0 +1,95 @@
+{
+  "target": "Gallery",
+  "target_index": 42,
+  "script_count": 3,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/42-Gallery/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "~-U`}O4HxVYOtNTWs1vS",
+      "line_blocks": {
+        "10": [
+          "~-U`}O4HxVYOtNTWs1vS"
+        ],
+        "11": [
+          "Z}rPo]Y(}1ZhvEExz-N8",
+          "`K!j$8a*aQAmWY~Q^dFu"
+        ],
+        "12": [
+          "k2k];)vag(:I@z8dOj^N",
+          "og*S.2`s88wm*[BlcUCQ"
+        ],
+        "13": [
+          "EdJCnRn=.7|f!L5r,.A1",
+          "YaFw1s:lxMhskChO+|{L"
+        ],
+        "14": [
+          "!L-8Z4[f7YDM[-byUA89",
+          "V?9+MF(ccCa!yfrPtn}$"
+        ],
+        "15": [
+          "!Tvlhbm%`34{dsU~TT:2",
+          "EXxT;(BC(GX7QQF}_NEi"
+        ],
+        "16": [
+          "!W5Sy7KPU*k-`U8i-v4c"
+        ],
+        "17": [
+          "Vsj8,IEFN#jdD8flm;cM"
+        ],
+        "18": [
+          "5oqidG]=Xru$j=U2373g"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "M9YuDbOby~+ACVGE0sCk"
+      ]
+    },
+    "002_when_I_receive_close.scr": {
+      "path": "src/42-Gallery/scripts/002_when_I_receive_close.scr",
+      "title": "when I receive close",
+      "category": "broadcast hat",
+      "root_block_id": "=~5bsp)H##3mE`qY*HO6",
+      "line_blocks": {
+        "10": [
+          "=~5bsp)H##3mE`qY*HO6"
+        ],
+        "11": [
+          "|@BsBW.l-!4OSPv7VdC3"
+        ],
+        "12": [
+          "8oFTa96E%CvVS7-dp_fo"
+        ],
+        "13": [
+          "KEAeq`[el}47~oXbR/0T"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_gallery.scr": {
+      "path": "src/42-Gallery/scripts/003_when_I_receive_gallery.scr",
+      "title": "when I receive gallery",
+      "category": "broadcast hat",
+      "root_block_id": "P`f-(qmJlacpBIWS??9T",
+      "line_blocks": {
+        "10": [
+          "P`f-(qmJlacpBIWS??9T"
+        ],
+        "11": [
+          "F/kjWbu]yRVrBoWq=MeV"
+        ],
+        "12": [
+          "q`yGG4j55E1OK1Ab^tWR"
+        ],
+        "13": [
+          "/IN}dRf7pD?7cSVa6j!."
+        ],
+        "14": [
+          "3Gzi7fR65r:Cs_XU=zSD"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

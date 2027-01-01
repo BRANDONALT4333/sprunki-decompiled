@@ -1,0 +1,14 @@
+# Target: Mute Buttons (Sprite)
+# Script 013 | custom block definition
+# Entry: define Solo (Select)
+# Root Scratch block ID: i|72#cAdNOk{yh^/Hf)8
+# Workspace position: (x=-1360, y=2993)
+# Code blocks in script: 6 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Solo (Select)  # warp: run without screen refresh
+    delete all of @("Enabled List")
+    repeat (7) times:
+        add (0) to @("Enabled List")
+    replace item (`Buttons Numba`) of @("Enabled List") with (1)

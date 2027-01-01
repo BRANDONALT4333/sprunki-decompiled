@@ -1,0 +1,453 @@
+{
+  "target": "Black?",
+  "target_index": 20,
+  "script_count": 13,
+  "scripts": {
+    "001_define_Switch_Costume_arg.scr": {
+      "path": "src/20-Black/scripts/001_define_Switch_Costume_arg.scr",
+      "title": "define Switch Costume %s",
+      "category": "custom block definition",
+      "root_block_id": "~fNo0hF])Fa.yHB@pnJ%",
+      "line_blocks": {
+        "10": [
+          "/5nrOff.Kpwyx+sqe5i`",
+          "~fNo0hF])Fa.yHB@pnJ%"
+        ],
+        "11": [
+          "/5nrOff.Kpwyx+sqe5i`",
+          "oMo)z!uQ^O)dZSmU;OR*",
+          "q;:uvi3j*K9}mpb67-dm",
+          "s!Sqo8iljm@qc4{kcNy1"
+        ],
+        "12": [
+          ".{fF0{B#,70zLi#i3;aL",
+          "Mbjv.#^*k(%N-u)5yBgb"
+        ],
+        "13": [
+          "s!Sqo8iljm@qc4{kcNy1"
+        ],
+        "14": [
+          "9RWLq:{~`/Kurqf5tHq!",
+          "zDjnX)lQ.OJHzG)EPZ7h"
+        ],
+        "15": [
+          "R]rK^NTeso@t#M3t|ynB",
+          "gFBA=S_,MPrcA#,8a13v"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "H]XS(y=_y1XbonnSYms@",
+        "h0h10`q9|Ktius53fqr6"
+      ]
+    },
+    "002_define_play_loop_arg.scr": {
+      "path": "src/20-Black/scripts/002_define_play_loop_arg.scr",
+      "title": "define play loop %s",
+      "category": "custom block definition",
+      "root_block_id": "qb",
+      "line_blocks": {
+        "10": [
+          "qb",
+          "qd"
+        ],
+        "11": [
+          "?ch0rzKr69#(*^7}Hc^}",
+          "qd",
+          "|HPtAldv=0!i!DIq#RVb"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "KI"
+      ]
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/20-Black/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "Kx",
+      "line_blocks": {
+        "10": [
+          "Kx"
+        ],
+        "11": [
+          "Ky"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_I_receive_Kill_someone.scr": {
+      "path": "src/20-Black/scripts/004_when_I_receive_Kill_someone.scr",
+      "title": "when I receive Kill someone",
+      "category": "broadcast hat",
+      "root_block_id": "xyR#].}oX(`@al[@EZKK",
+      "line_blocks": {
+        "10": [
+          "xyR#].}oX(`@al[@EZKK"
+        ],
+        "11": [
+          ".+)DHTx{:J1Q%MfB67@*",
+          "nZpsYRxOf,;Qj^6A41)S"
+        ],
+        "12": [
+          "`LnK@`IHJRiwh-RawHr:"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_define_function.scr": {
+      "path": "src/20-Black/scripts/005_define_function.scr",
+      "title": "define function",
+      "category": "custom block definition",
+      "root_block_id": "DR=yA*2!H!9a!X?dVq,Z",
+      "line_blocks": {
+        "10": [
+          "DR=yA*2!H!9a!X?dVq,Z",
+          "f!#n}WpJ~MM4[0EGVCH,"
+        ],
+        "11": [
+          "f!#n}WpJ~MM4[0EGVCH,",
+          "|aPT8]LY3u9|81Ocvi_A"
+        ],
+        "12": [
+          "H^8fw)SxPK3fi3:P`0jg"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "006_when_I_receive_Start_Polo.scr": {
+      "path": "src/20-Black/scripts/006_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "v^)Xz@nB{?+)KJiD-mp(",
+      "line_blocks": {
+        "10": [
+          "v^)Xz@nB{?+)KJiD-mp("
+        ],
+        "11": [
+          "tCeA:aT}mw[cNcod!/dk"
+        ],
+        "12": [
+          "7v#p1?I5t07yf10kPx=*",
+          "?=[~Qm20qNBufmbI78W~",
+          "eGs@F9Qv.P*XN;]ICBeX",
+          "r!eCFU:qr/[jqWR)xz7E",
+          "z{O~4a:E%-j5RK}~hM3K"
+        ],
+        "13": [
+          "7m715MK31MuPdk@Cy+?{",
+          "==0fTT-eyh.0c8UY,pB;",
+          "[lmX?!F4xgsBskr4z2Z3"
+        ],
+        "14": [
+          "%i!_)ll^RE-,5bt*@)?,"
+        ],
+        "15": [
+          "}ST-}BXkDVII86lv4PM_"
+        ],
+        "16": [
+          ";l]|94~q4SgO%;ukyp$!",
+          "Uc}0{*zAh%|(L]~cT@iV"
+        ],
+        "17": [
+          "/u9M1ONvW`X+6k!cd]%k",
+          "U5sc@h,sJ`u08%[p{sh+"
+        ],
+        "18": [
+          "==0fTT-eyh.0c8UY,pB;"
+        ],
+        "19": [
+          ")j:m!qsId*Gt`rn,TJ)t"
+        ],
+        "20": [
+          "glza0y=DDGW!x|:kSG@Z"
+        ],
+        "21": [
+          "eGs@F9Qv.P*XN;]ICBeX"
+        ],
+        "22": [
+          "q9KN#o%1T`91Q7n4w4g8"
+        ],
+        "23": [
+          "6y|]`cem2TlP*i9,Jdyg",
+          "g)mo![lWH^B4`.#`=Tm%",
+          "j}X~|`;R[6QzG+4-Tseg"
+        ],
+        "24": [
+          "|_IwC%7YhQaa]:O~WE5-"
+        ],
+        "25": [
+          "ZT72}it*HQS+Ui0n^3dw",
+          "l{XwR!aigz]w{cAn:XMV"
+        ],
+        "26": [
+          "{_h6t)3~qMp)7*xk{ffP",
+          "|,kG^`JoOC{-Ru~/iOYZ"
+        ],
+        "27": [
+          "g)mo![lWH^B4`.#`=Tm%"
+        ],
+        "28": [
+          "9]kR0jFH6QxIUC^QaKKA"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "007_when_I_receive_Start_Polo.scr": {
+      "path": "src/20-Black/scripts/007_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "Kz",
+      "line_blocks": {
+        "10": [
+          "Kz"
+        ],
+        "11": [
+          "KA",
+          "d`"
+        ],
+        "12": [
+          "Yvy=`J2Pw={Kx2%{Y*s."
+        ],
+        "13": [
+          "3_p4XmxC+/+Ii8-bx!4:"
+        ],
+        "14": [
+          ";",
+          "KB"
+        ],
+        "15": [
+          "p}"
+        ],
+        "16": [
+          "KD",
+          "d{"
+        ],
+        "17": [
+          "p~"
+        ],
+        "18": [
+          "KE",
+          "d|"
+        ],
+        "19": [
+          "qa"
+        ],
+        "20": [
+          ":6B!F^HGt*ao?=kruACM",
+          "kC^Hzf;7f]g0TVPU8n;i"
+        ],
+        "21": [
+          "A[$|q~~NfH(g{w[$nz6M"
+        ],
+        "22": [
+          "4|iJ*fH,~^xtZ}%X03%o"
+        ],
+        "23": [
+          "L6)}6~aZpfIs|;d_88^m"
+        ],
+        "24": [
+          "KG"
+        ],
+        "25": [
+          ":6B!F^HGt*ao?=kruACM"
+        ],
+        "26": [
+          "d}"
+        ],
+        "27": [
+          "KF"
+        ],
+        "28": [
+          "d~"
+        ],
+        "29": [
+          "KH"
+        ],
+        "30": [
+          "/.?ZOP-HRlHl1$Lj*19W"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "KC"
+      ]
+    },
+    "008_when_I_receive_Loop_1.scr": {
+      "path": "src/20-Black/scripts/008_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "KS",
+      "line_blocks": {
+        "10": [
+          "KS"
+        ],
+        "11": [
+          "KU",
+          "ec",
+          "qi"
+        ],
+        "12": [
+          "e^}Wzq{Tb0ggK+k|TNLh"
+        ],
+        "13": [
+          "KT"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_when_I_receive_Loop_2.scr": {
+      "path": "src/20-Black/scripts/009_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "KV",
+      "line_blocks": {
+        "10": [
+          "KV"
+        ],
+        "11": [
+          "KX",
+          "ed",
+          "qj"
+        ],
+        "12": [
+          "QR~(Tq+i{NQb]TLsnURo"
+        ],
+        "13": [
+          "KW"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_define_Stuff_arg.scr": {
+      "path": "src/20-Black/scripts/010_define_Stuff_arg.scr",
+      "title": "define Stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "XvM`7iKQ1`I%lu)yQH^e",
+      "line_blocks": {
+        "10": [
+          "XvM`7iKQ1`I%lu)yQH^e",
+          "~aBOH6I3FyUfFHVeI?w`"
+        ],
+        "11": [
+          "F31%e81I:2I-.kWY-FjF",
+          "L@vSX8yN^qm-eqTQzZ(;",
+          "jv_4GdJZ*P)CB_-Amfo?",
+          "~aBOH6I3FyUfFHVeI?w`"
+        ],
+        "12": [
+          "r}sNh}q]V2GF9%8pcP@c"
+        ],
+        "13": [
+          ":p~!9hS9B[]c~fSn8iKo"
+        ],
+        "14": [
+          "L@vSX8yN^qm-eqTQzZ(;"
+        ],
+        "15": [
+          "bSx[=f#GhZ]J|N8CJmQH"
+        ],
+        "16": [
+          "]G;hFu{8lEmTF+9xset#"
+        ],
+        "17": [
+          "./Flz+YVy!qjh`{735r`",
+          "nY:mv_D}o;U`B0O|s=BO"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "c%7M(qlL~xT7]*9Jw]Z[",
+        "iX,qkVKutk1SyWby}2CK"
+      ]
+    },
+    "011_when_this_sprite_clicked.scr": {
+      "path": "src/20-Black/scripts/011_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "KN",
+      "line_blocks": {
+        "10": [
+          "KN"
+        ],
+        "11": [
+          "KO"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "012_when_I_receive_Restart.scr": {
+      "path": "src/20-Black/scripts/012_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "KP",
+      "line_blocks": {
+        "10": [
+          "KP"
+        ],
+        "11": [
+          "KR",
+          "eb",
+          "qh"
+        ],
+        "12": [
+          "KQ"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_define_go_down.scr": {
+      "path": "src/20-Black/scripts/013_define_go_down.scr",
+      "title": "define go down",
+      "category": "custom block definition",
+      "root_block_id": "qk",
+      "line_blocks": {
+        "10": [
+          "KY",
+          "qk"
+        ],
+        "11": [
+          "IHN]N2nBTr7n.)qz[XzG",
+          "KY"
+        ],
+        "12": [
+          "?",
+          "K0",
+          "KZ",
+          "ee"
+        ],
+        "13": [
+          "K1",
+          "qm",
+          "qn"
+        ],
+        "14": [
+          "ql"
+        ],
+        "15": [
+          "K2",
+          "ef"
+        ],
+        "16": [
+          "qo"
+        ],
+        "17": [
+          "qp"
+        ],
+        "18": [
+          "qq"
+        ],
+        "19": [
+          "eg"
+        ],
+        "20": [
+          "qr"
+        ],
+        "21": [
+          "K4"
+        ],
+        "22": [
+          "K3"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Target: Icons (Sprite)
+# Script 005 | broadcast hat
+# Entry: when I receive Loop 1
+# Root Scratch block ID: ,,j@5fVL1fA7,=QibdIh
+# Workspace position: (x=1562, y=104)
+# Code blocks in script: 16 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 1"
+if (`Auto mode` = 1) then:
+    repeat until (item(@Polos, `Random Polo`) = 0):
+        set `Random Polo` to (random(1, 20))
+    repeat until (item(@Characters, `Random character`) = 0):
+        set `Random character` to (random(1, 20))
+    wait (`Delay` - 0.2) seconds
+    Start Polo (`Random Polo`) with Character (`Random character`)

@@ -1,0 +1,78 @@
+# Target: Tan (Tunner) (Sprite)
+# Script 010 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: o=
+# Workspace position: (x=568, y=839)
+# Code blocks in script: 79 | body lines: 69
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        uhhh
+        wait (0.8) seconds
+        Switch Costume ("anim7")
+        wait (0.1) seconds
+        Switch Costume ("anim8")
+        wait (0.2) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.2) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.5) seconds
+        Switch Costume ("anim9")
+        wait (0.1) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.4) seconds
+        Switch Costume ("anim10")
+        wait (0.1) seconds
+        Switch Costume ("anim11")
+        wait (0.2) seconds
+        Switch Costume ("anim8")
+        wait (0.2) seconds
+        Switch Costume ("anim11")
+    if (arg(loop) = 2) then:
+        uhhh
+        wait (0.8) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.2) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.4) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.2) seconds
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.2) seconds
+        Switch Costume ("anim7")
+        wait (0.1) seconds
+        Switch Costume ("anim8")
+        wait (0.4) seconds
+        Switch Costume ("anim11")
+        wait (0.1) seconds
+        Switch Costume ("anim12")
+    if (arg(loop) = 3) then:
+        anim whistle (1) (28)
+        anim whistle (4) (3)
+        anim whistle (7) (13)
+        anim whistle (1) (1)
+        anim whistle (7) (1)
+        anim whistle (10) (13)
+        anim whistle (7) (3)
+    if (arg(loop) = 4) then:
+        anim whistle (1) (28)
+        anim whistle (7) (3)
+        anim whistle (1) (15)
+        anim whistle (4) (18)

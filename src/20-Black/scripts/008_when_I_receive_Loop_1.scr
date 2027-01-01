@@ -1,0 +1,13 @@
+# Target: Black? (Sprite)
+# Script 008 | broadcast hat
+# Entry: when I receive Loop 1
+# Root Scratch block ID: KS
+# Workspace position: (x=677, y=746)
+# Code blocks in script: 6 | body lines: 4
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 1"
+if (item(@Characters, 20) = 1) then:
+    set `MuteEnable` to (1)
+    play loop (1)

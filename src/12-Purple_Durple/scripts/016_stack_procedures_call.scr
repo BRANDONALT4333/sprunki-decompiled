@@ -1,0 +1,34 @@
+# Target: Purple (Durple) (Sprite)
+# Script 016 | top-level stack (no event hat)
+# Entry: stack procedures_call
+# Root Scratch block ID: YaiziRDUS=[yQ3Vpp@67
+# Workspace position: (x=986, y=2005)
+# Code blocks in script: 24 | body lines: 25
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: unused new animation
+Switch Costume ("anim???")
+wait (0.1) seconds
+Switch Costume ("anim???2")
+wait (0.1) seconds
+Switch Costume ("anim???6")
+wait (0.1) seconds
+repeat (15) times:
+    Switch Costume ("anim???7")
+    wait (0) seconds
+    Switch Costume ("anim???8")
+    wait (0) seconds
+Switch Costume ("anim???9")
+wait (0) seconds
+Switch Costume ("anim???11")
+wait (0) seconds
+Switch Costume ("anim???10")
+wait (0) seconds
+Switch Costume ("anim???12")
+wait (0) seconds
+repeat (14) times:
+    Switch Costume ("anim???4")
+    wait (0) seconds
+    Switch Costume ("anim???5")
+    wait (0) seconds

@@ -1,0 +1,12 @@
+# Target: Bars (Sprite)
+# Script 001 | broadcast hat
+# Entry: when I receive start
+# Root Scratch block ID: N?
+# Workspace position: (x=48, y=64)
+# Code blocks in script: 3 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "start"
+broadcast ("Layer 1")
+show

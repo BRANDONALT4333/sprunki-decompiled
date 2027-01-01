@@ -1,0 +1,91 @@
+{
+  "target": "other controller",
+  "target_index": 40,
+  "script_count": 2,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/40-other_controller/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "4v*z.Z!?Pa(C*X0~-{02",
+      "line_blocks": {
+        "10": [
+          "4v*z.Z!?Pa(C*X0~-{02"
+        ],
+        "11": [
+          "+YouJ6.pnxj|C`5:Kb(o"
+        ],
+        "12": [
+          "/i/Syl`TZsRH|hN2kTU,",
+          "OV|RI|DYmvp3]ao[0g[[",
+          "bqdD8mB:`.2_~[({O1mP"
+        ],
+        "13": [
+          "4ouV]%e))y/OJ;Q5~SLV"
+        ],
+        "14": [
+          "9@-_+Wi+Mz9h:yWR7MKD",
+          "zfiGo]NxHq2nHj9LF}84"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_green_flag_clicked.scr": {
+      "path": "src/40-other_controller/scripts/002_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "/J)-C6GIskC43{6sS/UU",
+      "line_blocks": {
+        "10": [
+          "/J)-C6GIskC43{6sS/UU"
+        ],
+        "11": [
+          "ZsJsaAiGmcqdl38nMeen"
+        ],
+        "12": [
+          "(It?DkmJ~mOH]UCX(yO!",
+          "/6s4EKqE:)F)m-U*bcJ*",
+          "1Kj!A-fsLkhcTM=(ang*",
+          "1lLcK_//7BmS[?+D#Y1c",
+          "2PQ,{U!JX`nYakVPkN6T",
+          "5O)oNG=6JzZm3/+QN^]n",
+          "7FbV{zQ%?)hYNs(pDT+W",
+          "7pQ1v6K}yHTs0hv8gwCL",
+          "8^@}1AGI=8x:b)|+dw`)",
+          "?AQQ?C:kpX3wX+v;3|Z,",
+          "B.m.YAQ/PojefWm|-%r}",
+          "E-IW_5xh(#/ju{4.Cmh`",
+          "F`YL!S|R~}gt~/RW!;IU",
+          "H7F[vm*QI)U%Eil:JG+.",
+          "HIqF8hg7Dl,3NBdbvv7v",
+          "Jm!#~r!bTaH6enH|iFC^",
+          "K5p)T#MhS/uiO)kyZi!8",
+          "O%aU{I{AeCr2d|itURTG",
+          "Px`2)5H[AN*ID7D*sKyn",
+          "Q9qiV{(Hjf[Ybc+(,d(L",
+          "QCfKM?#@/BRu|*W2Kd8J",
+          "Ym1AuP*?OjLRNu+9g`)w",
+          "Ym]Hy2=b.u@xg8qY~_pV",
+          "^8o`]_=5a!uQYrB;%8~V",
+          "`GP~zoVI{~5}Cq|(t(^%",
+          "`Ga/9:3x+U`/P#I8)u}{",
+          "aj3W0%kbXmTXssM)1h9_",
+          "i6LjxFtt:ui~rXm,Rf`G",
+          "ic7#BqXpnZgHvA]q7z3(",
+          "ifsWT]V!RR/Q89HtT2Dt",
+          "kb]D^`iIhvl~RB8//[NF",
+          "mCU:|*RgIM0B`SO:/t`L",
+          "mw]V=NVA(,R)^7Esvvkv",
+          "r}BeGw%,lg3?]#^P?wik",
+          "vJs_7!SZ~5h5cQI[!OE*",
+          "z0FkXd?kFXhnLqkb){a9",
+          "z?KmKU;7M*st6rSR19u5",
+          "{2~-BH8T5yT!`Aij@_Vt",
+          "}bCRIE^%FXMf8U@bBk{T",
+          "~[B4!.h##RHOn.+F4Wz*"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

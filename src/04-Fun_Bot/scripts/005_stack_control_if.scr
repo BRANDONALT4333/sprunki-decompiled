@@ -1,0 +1,13 @@
+# Target: Fun Bot (Sprite)
+# Script 005 | top-level stack (no event hat)
+# Entry: stack control_if
+# Root Scratch block ID: v5;9?7AV~Ra*Iw+Q`{aH
+# Workspace position: (x=2134, y=229)
+# Code blocks in script: 8 | body lines: 4
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+if (`Freeze Muted Polos?` = 1) then:
+    switch costume to ("idle")
+if (`Freeze Muted Polos?` = 1) then:
+    switch costume to ("idle")

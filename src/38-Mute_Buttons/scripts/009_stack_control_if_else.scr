@@ -1,0 +1,14 @@
+# Target: Mute Buttons (Sprite)
+# Script 009 | top-level stack (no event hat)
+# Entry: stack control_if_else
+# Root Scratch block ID: +#[R}89~r14@dww:l!wF
+# Workspace position: (x=1937, y=2304)
+# Code blocks in script: 13 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+if ("") then:
+    wait until ((timer > (`Delay` - -.01)) or ((timer > 0) and (timer < 1)))
+    remove function for non-x button users
+else:
+    remove function for non-x button users

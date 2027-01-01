@@ -1,0 +1,11 @@
+# Target: Polo 7 (Sprite)
+# Script 005 | broadcast hat
+# Entry: when I receive Phase 2
+# Root Scratch block ID: yT=7^Mir}z7*TRI^.y*C
+# Workspace position: (x=1157, y=2331)
+# Code blocks in script: 3 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Phase 2"
+switch costume to ("13")

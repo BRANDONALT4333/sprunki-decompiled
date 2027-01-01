@@ -1,0 +1,28 @@
+# Target: Red (Raddy) (Sprite)
+# Script 017 | custom block definition
+# Entry: define go down
+# Root Scratch block ID: l|
+# Workspace position: (x=48, y=2024)
+# Code blocks in script: 27 | body lines: 19
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define go down
+    function
+    if (timer > (`Delay` - 1)) then:
+        wait until (timer < 1)
+    stop other scripts in sprite
+    if (`phase` = 2) then:
+        switch costume to ("idle2")
+    else:
+        switch costume to ("idle")
+    set volume to (0) %
+    set `Graphics`[id:db3Kn12G] to (0)
+    replace item (2) of @Characters with (0)
+    repeat (10) times:
+        if (`phase` = 2) then:
+            change `Graphics`[id:db3Kn12G] by (4)
+        else:
+            change `Graphics`[id:db3Kn12G] by (-4)
+        change y by (`Graphics`[id:db3Kn12G])
+    hide

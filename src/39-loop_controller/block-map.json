@@ -1,0 +1,113 @@
+{
+  "target": "loop controller",
+  "target_index": 39,
+  "script_count": 3,
+  "scripts": {
+    "001_when_I_receive_Start_loop.scr": {
+      "path": "src/39-loop_controller/scripts/001_when_I_receive_Start_loop.scr",
+      "title": "when I receive Start loop",
+      "category": "broadcast hat",
+      "root_block_id": "y5bVR4o)a~uFN1nnYcw|",
+      "line_blocks": {
+        "10": [
+          "y5bVR4o)a~uFN1nnYcw|"
+        ],
+        "11": [
+          "-FP?ZXFX2-dGJn_{d$F+",
+          "1}@EoIO(JbY1{nP;VLgA"
+        ],
+        "12": [
+          "2Dr?!CI67P8tQoHA3~zr"
+        ],
+        "13": [
+          "[[plgwn=0g.GWRs*^oEE"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Start_loop.scr": {
+      "path": "src/39-loop_controller/scripts/002_when_I_receive_Start_loop.scr",
+      "title": "when I receive Start loop",
+      "category": "broadcast hat",
+      "root_block_id": "cSPk?^E-AURYobT9UvxS",
+      "line_blocks": {
+        "10": [
+          "cSPk?^E-AURYobT9UvxS"
+        ],
+        "11": [
+          ".;wGMKo5pAsu9_*beV@."
+        ],
+        "12": [
+          "-Q9MP7;)RU%=P.GYTAHl",
+          ".+qOr.a^d5eTAYuN^SEz",
+          "S^L;_.(2zI{2X%?13KpB",
+          "g]O^Fq;O6Zk=wo]b)!dT",
+          "gwmm+WhVjqo)n=}hr/zU"
+        ],
+        "13": [
+          "2A@04{@LU{y90Y18,J]I"
+        ],
+        "14": [
+          "=9v74_1%OA=m#+?jG?{{",
+          "D{*`Idg_!jbOcdw%urcg"
+        ],
+        "15": [
+          ".AIP:r~,rxLEq@*4}05D",
+          "N0DqcS]@Eg2vjjXFki5T",
+          "w7xRk|@^iS1[%Abl;OeD"
+        ],
+        "16": [
+          "q-zMeYT`10uAg9Ab}HGT"
+        ],
+        "17": [
+          "a}aIe?C*+CsUlMdo13J1"
+        ],
+        "18": [
+          "%F{CLJSqDEh=G_.@GhV."
+        ],
+        "19": [
+          "(-4zPq6Pv4%,Ee5[GXz2",
+          "*%.kQgRTQ:AZBBi(`kvC",
+          "~c=:8DnJ?P{K;+P?0,KO"
+        ],
+        "20": [
+          "@!u|r)[-=tnd=Ko3|%Q6"
+        ],
+        "21": [
+          "w5o}oM@zN|Fl9|~*1Xxd"
+        ],
+        "22": [
+          "0]F+seQp{={KzpewJ-Ia"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_Phase_2.scr": {
+      "path": "src/39-loop_controller/scripts/003_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "|7RI__}-(6fNCp*K,q12",
+      "line_blocks": {
+        "10": [
+          "|7RI__}-(6fNCp*K,q12"
+        ],
+        "11": [
+          "%hxwnH]0i-Wh)hJt2U?x"
+        ],
+        "12": [
+          "|4_sTzoxucVPj@kn=}Pe"
+        ],
+        "13": [
+          "[~%qqWq$tibz7UR{_exy"
+        ],
+        "14": [
+          "UWvLO1f5nvpP|lpuDXW)"
+        ],
+        "15": [
+          "QtCy~*ex=8U!dK5r@.xS"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

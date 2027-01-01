@@ -1,0 +1,15 @@
+# Target: loop controller (Sprite)
+# Script 003 | broadcast hat
+# Entry: when I receive Phase 2
+# Root Scratch block ID: |7RI__}-(6fNCp*K,q12
+# Workspace position: (x=298, y=267)
+# Code blocks in script: 6 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Phase 2"
+reset timer
+stop other scripts in sprite
+stop all sounds
+wait (2) seconds
+broadcast ("Start loop")

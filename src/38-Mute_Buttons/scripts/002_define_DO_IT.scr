@@ -1,0 +1,38 @@
+# Target: Mute Buttons (Sprite)
+# Script 002 | custom block definition
+# Entry: define DO IT
+# Root Scratch block ID: 6whGmjJa*.}2hafqYjA9
+# Workspace position: (x=73, y=-572)
+# Code blocks in script: 37 | body lines: 29
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Generate Buttons
+# Scratch note: This instantly generates all of the buttons and also fills up the 2 lists up to their needed length.
+define DO IT  # warp: run without screen refresh
+    hide
+    delete all of @("Enabled List")
+    repeat (7) times:
+        add (0) to @("Enabled List")
+    delete all of @("Set of Buttons Enable List")
+    repeat (7) times:
+        add (0) to @("Set of Buttons Enable List")
+    go to x=(-192) y=(-40)
+    set `Buttons Numba` to (1)
+    repeat (7) times:
+        switch costume to ("Base")
+        create clone of (myself)
+        change x by (-16)
+        switch costume to ("Mute")
+        create clone of (myself)
+        change x by (16)
+        switch costume to ("Solo")
+        create clone of (myself)
+        change x by (16)
+        switch costume to ("Remove")
+        create clone of (myself)
+        change x by (-16)
+        change x by (64)
+        change `Buttons Numba` by (1)
+    switch costume to ("OG")
+    hide

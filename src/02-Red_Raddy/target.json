@@ -1,0 +1,263 @@
+{
+  "isStage": false,
+  "name": "Red (Raddy)",
+  "variables": {
+    "~db3K%n12^[Gz`vRu3|w": [
+      "Graphics",
+      -40
+    ],
+    "`Xsm{Rz6z,?ETGc^+F`}": [
+      "Polo Im On RN",
+      "2"
+    ],
+    "8_5~kIRnHZGgRnC1AyAe": [
+      "MuteEnable",
+      "1"
+    ],
+    "wO|F3|#kiLF}*!9XwTBS": [
+      "Graphics",
+      0
+    ],
+    "}ygT1=Hr(YK,2q~D:Dp1": [
+      "Polo Im On RN",
+      0
+    ],
+    "kfNIz-UbP[f(Yrfg!*o%": [
+      "MuteEnable",
+      0
+    ],
+    "UIKcIGt8|n=H,]eka@lo": [
+      "Graphics",
+      0
+    ],
+    "jow+X5YboB.E3NYpTw[U": [
+      "Polo Im On RN",
+      0
+    ],
+    "is1H06DQmSTWuR*{2Zr3": [
+      "MuteEnable",
+      0
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {
+    "~_8A1MR.c!0V%vCq!:V|": {
+      "blockId": "W}1yKbOXbYj:9Qc+i|P}",
+      "x": 969,
+      "y": 171,
+      "width": 183,
+      "height": 85,
+      "minimized": false,
+      "text": "Animation for loop 1"
+    },
+    "!4(Ixud6zMKZ=XPe;LLf": {
+      "blockId": "w^!Q|e!kLPDV[us]!Bbe",
+      "x": 979,
+      "y": 340,
+      "width": 180,
+      "height": 87,
+      "minimized": false,
+      "text": "Animation for loop 2"
+    },
+    "[]{Zfv*iP:{WU_UHDQu~": {
+      "blockId": ":xN%^Qr-=%CRe;)MC?wt",
+      "x": 2529,
+      "y": -191,
+      "width": 198,
+      "height": 137,
+      "minimized": false,
+      "text": "Constantly disables the polo if it is muted, or enables it if it is not muted."
+    },
+    "@8Hu@TN?+)jER-=?h*O5": {
+      "blockId": "BgJ(`-mHOc%I,oNdx;N{",
+      "x": 1789,
+      "y": -271,
+      "width": 200,
+      "height": 120,
+      "minimized": false,
+      "text": "Plays the sound for each loop, and disables the polo if it is muted."
+    },
+    "f(6aHg-RP}iAQ)WC7Xpi": {
+      "blockId": ")H8|67[Z+PoXyu+X$5vP",
+      "x": 1732,
+      "y": 940,
+      "width": 343,
+      "height": 158,
+      "minimized": false,
+      "text": "This is the code for the previously mentioned red block. First, it checks if the current polo that this sprite is located on is muted. Then it either sets this sprite to the specified costume, or sets it to the default."
+    },
+    "ei(`an@j*fVjQre`dMK^": {
+      "blockId": "@rWI9p9[|R~T)Nwt/|jX",
+      "x": 561,
+      "y": 2101,
+      "width": 237,
+      "height": 113,
+      "minimized": false,
+      "text": "When you remove a soloed character, the rest get unmuted"
+    },
+    "XaUz]B7G62v!QFj14td{": {
+      "blockId": "J#ih2w=SNd,,B*T~*A=U",
+      "x": 1841,
+      "y": 282,
+      "width": 340,
+      "height": 495,
+      "minimized": false,
+      "text": "--READ THIS PLEASE--\n(you can delete these 2 blocks after)\n\n- These 2 blocks do the same thing, but the red block will only change the costume if the polo is not muted. \n\n- Use the red block instead of the purple one when making animations. \n\n- If you don't use the red block, the polo will try to do it's animation while muted, and that will cause it to stutter\n\n- The only drawback to using the red block is that you have to type in the name of the costume instead of selecting it from the drop-down menu that the purple block has.\n\n- If you have any questions, ask me in the comments.\n\n↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓"
+    },
+    "LE+fHQ4(OiDTK4lVYkt=": {
+      "blockId": "mPuGuA6eay8_K%`1*-IF",
+      "x": 2104,
+      "y": 1998,
+      "width": 199,
+      "height": 120,
+      "minimized": false,
+      "text": "Update: change this to a  0 if you want to override the system above."
+    }
+  },
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "idle",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d7dc847b001632e8bdf1a390145f10ac",
+      "md5ext": "d7dc847b001632e8bdf1a390145f10ac.svg",
+      "rotationCenterX": 87.21560392781637,
+      "rotationCenterY": 132.41249
+    },
+    {
+      "name": "idle2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "217147c1bdbfca856acbcbbeaab0436d",
+      "md5ext": "217147c1bdbfca856acbcbbeaab0436d.svg",
+      "rotationCenterX": 84.84286499999999,
+      "rotationCenterY": 240.57809499999996
+    },
+    {
+      "name": "anim",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7a79a7bb6be5c36ba78dc5ea3e4076ee",
+      "md5ext": "7a79a7bb6be5c36ba78dc5ea3e4076ee.svg",
+      "rotationCenterX": 87.21560632294074,
+      "rotationCenterY": 132.41249
+    },
+    {
+      "name": "anim2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "82f9ed328ac6adedbe0c71a05fe86ce1",
+      "md5ext": "82f9ed328ac6adedbe0c71a05fe86ce1.svg",
+      "rotationCenterX": 87.21560088196048,
+      "rotationCenterY": 132.41249
+    },
+    {
+      "name": "anim3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "90825947579f9483a56b643ab2808742",
+      "md5ext": "90825947579f9483a56b643ab2808742.svg",
+      "rotationCenterX": 87.21560654343085,
+      "rotationCenterY": 132.41249
+    },
+    {
+      "name": "anim4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f496aca64564c8b04d91b2d492b7f1c5",
+      "md5ext": "f496aca64564c8b04d91b2d492b7f1c5.svg",
+      "rotationCenterX": 87.21560654343085,
+      "rotationCenterY": 132.41249
+    },
+    {
+      "name": "anim???",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "0e2fd1cfbb2945a3843a1733565a4b1f",
+      "md5ext": "0e2fd1cfbb2945a3843a1733565a4b1f.svg",
+      "rotationCenterX": 83.84286499999999,
+      "rotationCenterY": 240.578085
+    },
+    {
+      "name": "anim???2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "e06f929f494171aa6ba90bcf7986dca4",
+      "md5ext": "e06f929f494171aa6ba90bcf7986dca4.svg",
+      "rotationCenterX": 89.84286499999999,
+      "rotationCenterY": 240.578075
+    },
+    {
+      "name": "anim???3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "77b7ca46d5b9d15e73354a66e60bda3b",
+      "md5ext": "77b7ca46d5b9d15e73354a66e60bda3b.svg",
+      "rotationCenterX": 87.84286499999999,
+      "rotationCenterY": 240.578075
+    },
+    {
+      "name": "anim???4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "0d353a99139a9cccbe6d97973483242c",
+      "md5ext": "0d353a99139a9cccbe6d97973483242c.svg",
+      "rotationCenterX": 86.84286499999999,
+      "rotationCenterY": 240.578065
+    },
+    {
+      "name": "anim???5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "21dba1fb96be6f9de4b4456101954282",
+      "md5ext": "21dba1fb96be6f9de4b4456101954282.svg",
+      "rotationCenterX": 85.84286499999999,
+      "rotationCenterY": 240.57807499999998
+    }
+  ],
+  "sounds": [
+    {
+      "name": "snare",
+      "assetId": "ae111f7b2abb4ffe113d49e85cadcf7c",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 228218,
+      "md5ext": "ae111f7b2abb4ffe113d49e85cadcf7c.wav"
+    },
+    {
+      "name": "snare2",
+      "assetId": "ae111f7b2abb4ffe113d49e85cadcf7c",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 228218,
+      "md5ext": "ae111f7b2abb4ffe113d49e85cadcf7c.wav"
+    },
+    {
+      "name": "snare3",
+      "assetId": "dfc4e0e27b844fefd14c04892a578aa0",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 508922,
+      "md5ext": "dfc4e0e27b844fefd14c04892a578aa0.wav"
+    },
+    {
+      "name": "snare4",
+      "assetId": "dfc4e0e27b844fefd14c04892a578aa0",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 508922,
+      "md5ext": "dfc4e0e27b844fefd14c04892a578aa0.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 10,
+  "visible": true,
+  "x": -130,
+  "y": -0.8627338227404628,
+  "size": 55.00000000000001,
+  "direction": 89.5599898453753,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

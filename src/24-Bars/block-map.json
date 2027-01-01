@@ -1,0 +1,174 @@
+{
+  "target": "Bars",
+  "target_index": 24,
+  "script_count": 2,
+  "scripts": {
+    "001_when_I_receive_start.scr": {
+      "path": "src/24-Bars/scripts/001_when_I_receive_start.scr",
+      "title": "when I receive start",
+      "category": "broadcast hat",
+      "root_block_id": "N?",
+      "line_blocks": {
+        "10": [
+          "N?"
+        ],
+        "11": [
+          "LqSpBl|1n-Tun#t1/-RE"
+        ],
+        "12": [
+          "N@"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_green_flag_clicked.scr": {
+      "path": "src/24-Bars/scripts/002_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "NU",
+      "line_blocks": {
+        "10": [
+          "NU"
+        ],
+        "11": [
+          "r~"
+        ],
+        "12": [
+          "sa"
+        ],
+        "13": [
+          "sb"
+        ],
+        "14": [
+          "sd"
+        ],
+        "15": [
+          "NV",
+          "av"
+        ],
+        "16": [
+          "NW",
+          "se"
+        ],
+        "17": [
+          "av"
+        ],
+        "18": [
+          "NX",
+          "aw"
+        ],
+        "19": [
+          "NY",
+          "fi"
+        ],
+        "20": [
+          "sf"
+        ],
+        "21": [
+          "NZ",
+          "ax"
+        ],
+        "22": [
+          "N0"
+        ],
+        "23": [
+          "ax"
+        ],
+        "24": [
+          "N1"
+        ],
+        "25": [
+          "aw"
+        ],
+        "26": [
+          "N2",
+          "fj"
+        ],
+        "27": [
+          "N3",
+          "ay"
+        ],
+        "28": [
+          "sg"
+        ],
+        "29": [
+          "N4",
+          "az"
+        ],
+        "30": [
+          "N5"
+        ],
+        "31": [
+          "N6",
+          "aA"
+        ],
+        "32": [
+          "N7"
+        ],
+        "33": [
+          "N8",
+          "aB"
+        ],
+        "34": [
+          "N9"
+        ],
+        "35": [
+          "N!",
+          "aC"
+        ],
+        "36": [
+          "N#"
+        ],
+        "37": [
+          "N%",
+          "fk"
+        ],
+        "38": [
+          "N("
+        ],
+        "39": [
+          "ay"
+        ],
+        "40": [
+          "sh"
+        ],
+        "41": [
+          "N)",
+          "aD"
+        ],
+        "42": [
+          "N*"
+        ],
+        "43": [
+          "N+",
+          "aE"
+        ],
+        "44": [
+          "N,"
+        ],
+        "45": [
+          "N-",
+          "aF"
+        ],
+        "46": [
+          "N."
+        ],
+        "47": [
+          "N/",
+          "aG"
+        ],
+        "48": [
+          "N:"
+        ],
+        "49": [
+          "N;",
+          "fl"
+        ],
+        "50": [
+          "N="
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

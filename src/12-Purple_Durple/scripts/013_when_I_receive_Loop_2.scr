@@ -1,0 +1,11 @@
+# Target: Purple (Durple) (Sprite)
+# Script 013 | broadcast hat
+# Entry: when I receive Loop 2
+# Root Scratch block ID: HK
+# Workspace position: (x=55, y=1288)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 2"
+loop stuff (2)

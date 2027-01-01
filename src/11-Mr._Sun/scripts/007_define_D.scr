@@ -1,0 +1,28 @@
+# Target: Mr. Sun (Sprite)
+# Script 007 | custom block definition
+# Entry: define :D
+# Root Scratch block ID: @5zINv@[=w6P[-z`BG~#
+# Workspace position: (x=1104, y=139)
+# Code blocks in script: 20 | body lines: 19
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define :D
+    wait (0.2) seconds
+    repeat (4) times:
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("idle")
+        wait (0.2) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim6")
+        wait (0.1) seconds
+        Switch Costume ("idle")
+        wait (0.2) seconds

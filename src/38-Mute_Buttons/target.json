@@ -1,0 +1,199 @@
+{
+  "isStage": false,
+  "name": "Mute Buttons",
+  "variables": {
+    "`G|Y+{~`mhYFoNJ^FnkH": [
+      "Buttons Numba",
+      8
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {
+    "Xg]H^li]6re(sVJc.V*J": {
+      "blockId": "6whGmjJa*.}2hafqYjA9",
+      "x": 370.6129835408516,
+      "y": -566.3747468839947,
+      "width": 168.875732421875,
+      "height": 89.33602905273438,
+      "minimized": false,
+      "text": "Generate Buttons"
+    },
+    "AM,vF_JfJl!S|*pckUuI": {
+      "blockId": "lhD#{!kB;3v6[Jo#H?ou",
+      "x": 876.4444427490234,
+      "y": 876,
+      "width": 130.8349609375,
+      "height": 94.52337646484375,
+      "minimized": false,
+      "text": "Button Glow"
+    },
+    "INOS:7#TAlz*Q:v0^6^l": {
+      "blockId": "Ov+M)Gb$Fd=d3lP^cWcL",
+      "x": 549.0554013618325,
+      "y": 1441.0427635026897,
+      "width": 186.1669921875,
+      "height": 104.898193359375,
+      "minimized": false,
+      "text": "Button Functionality"
+    },
+    "CX:spgG@Q`Q)8E[Yl)#/": {
+      "blockId": "P]WDp7PZ|^+S(,oy{U-k",
+      "x": -251.45217417720414,
+      "y": 1808.9409170660717,
+      "width": 156.77197265625,
+      "height": 117.0020751953125,
+      "minimized": false,
+      "text": "Activates when solo pressed"
+    },
+    "Td#Z$;2Bd]_@zi3J{|M%": {
+      "blockId": "[IrI/genU{Y;i1H5(Ma%",
+      "x": -1375.2512942491933,
+      "y": 581.8550973875532,
+      "width": 256.62957763671875,
+      "height": 102.59442138671875,
+      "minimized": false,
+      "text": "Appearing and Disappearing"
+    },
+    "],ZBEsPmSL%:R|d:o|Bp": {
+      "blockId": "6whGmjJa*.}2hafqYjA9",
+      "x": 504.7777777777778,
+      "y": -567.8518518518518,
+      "width": 306.7264404296875,
+      "height": 132.41299438476562,
+      "minimized": false,
+      "text": "This instantly generates all of the buttons and also fills up the 2 lists up to their needed length."
+    },
+    "`k2.fN1I`((4UYmU%:A-": {
+      "blockId": "lhD#{!kB;3v6[Jo#H?ou",
+      "x": 875.0246887207031,
+      "y": 876,
+      "width": 207.4073486328125,
+      "height": 146.66668701171875,
+      "minimized": false,
+      "text": "Makes buttons glow when hovered over"
+    },
+    "gpM*}H1Gh%.2~~j~oN+4": {
+      "blockId": "[IrI/genU{Y;i1H5(Ma%",
+      "x": -2332.160496464482,
+      "y": 551.925925925926,
+      "width": 348.148193359375,
+      "height": 87.40744018554688,
+      "minimized": false,
+      "text": "Code for buttons appearing + disappearing. "
+    },
+    "e`;TQAtw)rgWm:Z2S7#T": {
+      "blockId": "Ov+M)Gb$Fd=d3lP^cWcL",
+      "x": 220.0987627947772,
+      "y": 1371.9259259259259,
+      "width": 216.2962646484375,
+      "height": 106.66665649414062,
+      "minimized": false,
+      "text": "Button Functionality"
+    },
+    "Q3tjmFE3Ywi25:Wt|_Wx": {
+      "blockId": "d}fABU@J^:3]k|n$aE[4",
+      "x": 494.3425908971716,
+      "y": 1530.5925925925926,
+      "width": 153.888916015625,
+      "height": 83.55557250976562,
+      "minimized": false,
+      "text": "Mute functionality"
+    },
+    "=$FRpVC*|6-f+qZkC/Mk": {
+      "blockId": "A~R]NcDegOE:*R#VUD.|",
+      "x": 513.6018501564308,
+      "y": 2134.1481481481483,
+      "width": 225.1851806640625,
+      "height": 77.03704833984375,
+      "minimized": false,
+      "text": "Solo button functionality"
+    },
+    "-DD:_s]E]jSam:h?g#2J": {
+      "blockId": "d}fABU@J^:3]k|n$aE[4",
+      "x": 470.6388871934679,
+      "y": 1532.0740740740741,
+      "width": 232.592529296875,
+      "height": 81.48153686523438,
+      "minimized": false,
+      "text": "Mute button functionality"
+    },
+    "{i]hq1K?4u%$Do5+;b.:": {
+      "blockId": "_2hf@[i#%p{(xq6bb`!B",
+      "x": 541.7499983045791,
+      "y": 2570.5925925925926,
+      "width": 232.592529296875,
+      "height": 81.48147583007812,
+      "minimized": false,
+      "text": "Remove button functionality"
+    }
+  },
+  "currentCostume": 4,
+  "costumes": [
+    {
+      "name": "Base",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "9803b5d3d73856f9961959093454b2b1",
+      "md5ext": "9803b5d3d73856f9961959093454b2b1.svg",
+      "rotationCenterX": 34.806555483678466,
+      "rotationCenterY": 11.13410873810085
+    },
+    {
+      "name": "Mute",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "73903442b0f1ccf295e8d77861b01931",
+      "md5ext": "73903442b0f1ccf295e8d77861b01931.svg",
+      "rotationCenterX": 6.50329548371036,
+      "rotationCenterY": 5.349956610882089
+    },
+    {
+      "name": "Solo",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7a86c3b3e1fd3e3bef80bb5cd5cd1df2",
+      "md5ext": "7a86c3b3e1fd3e3bef80bb5cd5cd1df2.svg",
+      "rotationCenterX": 5.654854764175099,
+      "rotationCenterY": 5.452198177227785
+    },
+    {
+      "name": "Remove",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "5d14b470589678ccbc9c5dd1e638aea9",
+      "md5ext": "5d14b470589678ccbc9c5dd1e638aea9.svg",
+      "rotationCenterX": 4.593035679600376,
+      "rotationCenterY": 4.5927587732227835
+    },
+    {
+      "name": "OG",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+      "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+      "rotationCenterX": 0,
+      "rotationCenterY": 0
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 29,
+  "visible": false,
+  "x": 240,
+  "y": -40,
+  "size": 80,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

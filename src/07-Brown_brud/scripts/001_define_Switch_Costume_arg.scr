@@ -1,0 +1,17 @@
+# Target: Brown (brud) (Sprite)
+# Script 001 | custom block definition
+# Entry: define Switch Costume %s
+# Root Scratch block ID: H(odyZ2Ptv;9@,h-S5a2
+# Workspace position: (x=1365, y=-320)
+# Code blocks in script: 13 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Switch Costume (cos)  # warp: run without screen refresh
+    if (item(@("Enabled List"), `Polo Im On RN`[id:9YD7LgA4]) = 1) then:
+        switch costume to (arg(cos))
+    else:
+        if (`phase` = 2) then:
+            switch costume to ("idle2")
+        else:
+            switch costume to ("idle")

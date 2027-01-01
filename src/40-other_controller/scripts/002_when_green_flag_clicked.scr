@@ -1,0 +1,12 @@
+# Target: other controller (Sprite)
+# Script 002 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: /J)-C6GIskC43{6sS/UU
+# Workspace position: (x=-169, y=364)
+# Code blocks in script: 42 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+forever:
+    set `Putted characters` to (item(@Characters, 1) + (item(@Characters, 2) + (item(@Characters, 3) + (item(@Characters, 4) + (item(@Characters, 5) + (item(@Characters, 6) + (item(@Characters, 7) + (item(@Characters, 8) + (item(@Characters, 9) + (item(@Characters, 10) + (item(@Characters, 11) + (item(@Characters, 12) + (item(@Characters, 13) + (item(@Characters, 14) + (item(@Characters, 15) + (item(@Characters, 16) + (item(@Characters, 17) + (item(@Characters, 18) + (item(@Characters, 19) + item(@Characters, 20))))))))))))))))))))

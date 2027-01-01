@@ -86,12 +86,14 @@ python3 tools/build_sb3.py --root . --output build/rebuilt.sb3
 node tools/verify_with_scratch_vm.js "Incredibox - Sprunki.sb3" build/rebuilt.sb3 verification/
 ```
 
-## 5. Reproduce all checks yourself
+Identical audio files appear multiple times in the original ZIP under different hash filenames. They are stored once on disk (deduplicated by SHA-256), and `project/manifest.json` maps **every** original `md5ext` member name to its content file so rebuilding restores every expected ZIP member name and byte sequence.
+
+## 4. Reproduce these checks yourself
 
 ```bash
-# Build and verify against a local original .sb3:
+# Build a runnable .sb3 into build/ and verify it against a local copy of the original:
 python3 tools/build_sb3.py --root . --output build/rebuilt.sb3 --original "Incredibox - Sprunki.sb3" --verify
 
-# Or download from Drive, regenerate, and verify in one command:
+# Or download the original from Drive, regenerate everything, and verify in one command:
 python3 tools/fetch_original.py
 ```

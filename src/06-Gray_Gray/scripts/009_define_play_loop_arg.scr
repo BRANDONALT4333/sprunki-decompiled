@@ -1,0 +1,72 @@
+# Target: Gray (Gray) (Sprite)
+# Script 009 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: m+
+# Workspace position: (x=688, y=338)
+# Code blocks in script: 73 | body lines: 63
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        me when same note
+        repeat (12) times:
+            Switch Costume ("anim")
+            wait (0) seconds
+            Switch Costume ("anim2")
+            wait (0) seconds
+        repeat (6) times:
+            Switch Costume ("anim8")
+            wait (0) seconds
+            Switch Costume ("anim9")
+            wait (0) seconds
+        repeat (3) times:
+            Switch Costume ("anim6")
+            wait (0) seconds
+            Switch Costume ("anim7")
+            wait (0) seconds
+        repeat (3) times:
+            Switch Costume ("anim8")
+            wait (0) seconds
+            Switch Costume ("anim9")
+            wait (0) seconds
+    if (arg(loop) = 2) then:
+        me when same note
+        repeat (12) times:
+            Switch Costume ("anim10")
+            wait (0) seconds
+            Switch Costume ("anim11")
+            wait (0) seconds
+        repeat (9) times:
+            Switch Costume ("anim6")
+            wait (0) seconds
+            Switch Costume ("anim7")
+            wait (0) seconds
+        repeat (3) times:
+            Switch Costume ("anim8")
+            wait (0) seconds
+            Switch Costume ("anim9")
+            wait (0) seconds
+    if (arg(loop) = 3) then:
+        repeat (34) times:
+            Switch Costume ("anim???")
+            wait (0) seconds
+            Switch Costume ("anim???2")
+            wait (0) seconds
+        repeat (34) times:
+            Switch Costume ("anim???3")
+            wait (0) seconds
+            Switch Costume ("anim???4")
+            wait (0) seconds
+    if (arg(loop) = 4) then:
+        repeat (34) times:
+            Switch Costume ("anim???5")
+            wait (0) seconds
+            Switch Costume ("anim???6")
+            wait (0) seconds
+        repeat (34) times:
+            Switch Costume ("anim???7")
+            wait (0) seconds
+            Switch Costume ("anim???8")
+            wait (0) seconds

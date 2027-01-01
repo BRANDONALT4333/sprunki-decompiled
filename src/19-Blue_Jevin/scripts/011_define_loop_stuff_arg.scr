@@ -1,0 +1,16 @@
+# Target: Blue (Jevin) (Sprite)
+# Script 011 | custom block definition
+# Entry: define loop stuff %s
+# Root Scratch block ID: 6VRtt^[}BAhD*!up{FT-
+# Workspace position: (x=-586, y=1027)
+# Code blocks in script: 13 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define loop stuff (loop)
+    if (item(@Characters, 19) = 1) then:
+        set `MuteEnable`[id:KAc6v3EN] to (1)
+        if (`phase` = 2) then:
+            play loop (arg(loop) + 2)
+        else:
+            play loop (arg(loop))

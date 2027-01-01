@@ -1,0 +1,14 @@
+# Target: Gallery (Sprite)
+# Script 003 | broadcast hat
+# Entry: when I receive gallery
+# Root Scratch block ID: P`f-(qmJlacpBIWS??9T
+# Workspace position: (x=44, y=44)
+# Code blocks in script: 5 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "gallery"
+wait (0.1) seconds
+set ghost effect to (0)
+go to front layer
+show

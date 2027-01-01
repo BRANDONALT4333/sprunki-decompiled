@@ -1,0 +1,63 @@
+# Target: Icons (Sprite)
+# Script 009 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: Mu
+# Workspace position: (x=963, y=1446)
+# Code blocks in script: 174 | body lines: 54
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I start as a clone
+show
+go to front layer
+forever:
+    if (((touching?(mouse-pointer) and mouse down?) and (not (letter_of(4, costume name) = "c"))) and ((`Window` = 0) and (`Icon taken?` = 0))) then:
+        set `X` to (x position)
+        set `Y` to (y position)
+        set `Icon taken?` to (1)
+        next costume
+        go to front layer
+        repeat until (not mouse down?):
+            go to (mouse-pointer)
+            change y by (10)
+        set `Icon taken?` to (0)
+        set `temp` to (costume name)
+        switch costume to ("hitbox")
+        if ((touching?("Polo 1") and (item(@Polos, 1) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+            switch costume to (`temp`)
+            Start Polo (1) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+            do functions
+        else:
+            if ((touching?("Polo 2") and (item(@Polos, 2) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                switch costume to (`temp`)
+                Start Polo (2) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                do functions
+            else:
+                if ((touching?("Polo 3") and (item(@Polos, 3) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                    switch costume to (`temp`)
+                    Start Polo (3) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                    do functions
+                else:
+                    if ((touching?("Polo 4") and (item(@Polos, 4) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                        switch costume to (`temp`)
+                        Start Polo (4) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                        do functions
+                    else:
+                        if ((touching?("Polo 5") and (item(@Polos, 5) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                            switch costume to (`temp`)
+                            Start Polo (5) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                            do functions
+                        else:
+                            if ((touching?("Polo 6") and (item(@Polos, 6) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                                switch costume to (`temp`)
+                                Start Polo (6) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                                do functions
+                            else:
+                                if ((touching?("Polo 7") and (item(@Polos, 7) = 0)) and ((y position > -45) and (`Place taken` = 0))) then:
+                                    switch costume to (`temp`)
+                                    Start Polo (7) with Character (join(letter_of(1, costume name), letter_of(2, costume name)))
+                                    do functions
+                                else:
+                                    switch costume to (`temp`)
+                                    switch costume to (costume number - 1)
+                                    glide (0.3) secs to x=(`X`) y=(`Y`)

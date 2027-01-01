@@ -1,0 +1,15 @@
+# Target: Polo 6 (Sprite)
+# Script 005 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: Vx
+# Workspace position: (x=484, y=2339)
+# Code blocks in script: 13 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+repeat until (`phase` = 2):
+    if ((`Is active?` = 0) and (`Icon taken?` = 0)) then:
+        wait (random(1, 10)) seconds
+        if (`phase` = 1) then:
+            eye animation (random(1, 5))

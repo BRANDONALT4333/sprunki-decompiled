@@ -1,0 +1,16 @@
+# Target: Green (Vineria) (Sprite)
+# Script 015 | custom block definition
+# Entry: define loop stuff %s
+# Root Scratch block ID: .LalrE!=2(h8}*r8a1en
+# Workspace position: (x=-448, y=1198)
+# Code blocks in script: 13 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define loop stuff (loop)
+    if (item(@Characters, 5) = 1) then:
+        set `MuteEnable`[id:HgghjUWd] to (1)
+        if (`phase` = 2) then:
+            play loop (arg(loop) + 2)
+        else:
+            play loop (arg(loop))

@@ -1,0 +1,11 @@
+# Target: Yellow (Simon) (Sprite)
+# Script 014 | click hat
+# Entry: when this sprite clicked
+# Root Scratch block ID: Ij
+# Workspace position: (x=41, y=1559)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when this sprite clicked
+go down

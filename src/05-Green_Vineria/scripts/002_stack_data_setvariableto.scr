@@ -1,0 +1,10 @@
+# Target: Green (Vineria) (Sprite)
+# Script 002 | top-level stack (no event hat)
+# Entry: stack data_setvariableto
+# Root Scratch block ID: 5OzeTo-i@#d5x9Dm*nfZ
+# Workspace position: (x=-70, y=-216)
+# Code blocks in script: 1 | body lines: 1
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+set `MuteEnable`[id:HgghjUWd] to (0)

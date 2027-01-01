@@ -1,0 +1,12 @@
+# Target: Reset button (Sprite)
+# Script 005 | click hat
+# Entry: when this sprite clicked
+# Root Scratch block ID: K#
+# Workspace position: (x=48, y=1864)
+# Code blocks in script: 6 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when this sprite clicked
+if (not (timer = 0)) then:
+    broadcast ("Restart")

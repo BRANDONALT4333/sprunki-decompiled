@@ -1,0 +1,46 @@
+# Target: Pink (Pinki) (Sprite)
+# Script 006 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: pW
+# Workspace position: (x=729, y=208)
+# Code blocks in script: 47 | body lines: 37
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        ahhh
+        ahhh
+    if (arg(loop) = 2) then:
+        ahhh
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (1.1) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim6")
+    if (arg(loop) = 3) then:
+        right
+        left
+        right
+        left
+    if (arg(loop) = 4) then:
+        right
+        left
+        right
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        repeat (13) times:
+            Switch Costume ("anim???9")
+            wait (0) seconds
+            Switch Costume ("anim???10")
+            wait (0) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("idle2")

@@ -1,0 +1,12 @@
+# Target: Fun Bot (Sprite)
+# Script 006 | custom block definition
+# Entry: define function
+# Root Scratch block ID: _VC(!4Rvi,5EkGtxS[B)
+# Workspace position: (x=1091, y=342)
+# Code blocks in script: 4 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define function  # warp: run without screen refresh
+    set `Polo ded lol` to (`Polo Im On RN`[id:X8SBNnMZ])
+    broadcast ("Remove polo function but not from the button, from just clicking on them like a normal human being")

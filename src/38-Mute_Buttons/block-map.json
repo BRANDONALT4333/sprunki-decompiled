@@ -1,0 +1,830 @@
+{
+  "target": "Mute Buttons",
+  "target_index": 38,
+  "script_count": 15,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/38-Mute_Buttons/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "O-DGW+le37R5yOg?Qs/]",
+      "line_blocks": {
+        "10": [
+          "O-DGW+le37R5yOg?Qs/]"
+        ],
+        "11": [
+          "xH*h6N^!6fX=//]-%Rrx"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_define_DO_IT.scr": {
+      "path": "src/38-Mute_Buttons/scripts/002_define_DO_IT.scr",
+      "title": "define DO IT",
+      "category": "custom block definition",
+      "root_block_id": "6whGmjJa*.}2hafqYjA9",
+      "line_blocks": {
+        "10": [
+          "6whGmjJa*.}2hafqYjA9"
+        ],
+        "11": [
+          "6whGmjJa*.}2hafqYjA9"
+        ],
+        "12": [
+          "6whGmjJa*.}2hafqYjA9",
+          "OCQt/#7$j%pydST3l@4;"
+        ],
+        "13": [
+          "*J(v#sAh=cIrZ%:8SqvJ",
+          "OCQt/#7$j%pydST3l@4;"
+        ],
+        "14": [
+          "tg^U):eS`q@f5lC8*H3P"
+        ],
+        "15": [
+          "Pc6a(?jd-SXEj{IQ1mlc"
+        ],
+        "16": [
+          "N,:VY)UJehUgmFHgNEEh"
+        ],
+        "17": [
+          "MQ%$Q6h#Jw//eK)**($y"
+        ],
+        "18": [
+          "wxPO/TSUD,:],K.5iP4="
+        ],
+        "19": [
+          "^?[xA*9b{v]c-m[i/:kN"
+        ],
+        "20": [
+          "_{n3O/w|89)ZSq]Ik{Ew"
+        ],
+        "21": [
+          "-sp3qi{#xcN;wQU(4(*^"
+        ],
+        "22": [
+          "mVL:wo,YlMHBC1rC^Ej7"
+        ],
+        "23": [
+          "b#T^zRBA]1UaDeF-Eh}9",
+          "ih3n#H/xIi66XqtFlkH!"
+        ],
+        "24": [
+          "JnXJC4q2eGG#n))%MI.@",
+          "{~:4#aopBhBJo?{SZmK("
+        ],
+        "25": [
+          "p-z]5POGUW^Q8VryV}x{"
+        ],
+        "26": [
+          ";IkZkn=$8TY}.:gGfNnF",
+          "ZZ3R5c{(]LkP$Tf^Ld7U"
+        ],
+        "27": [
+          "Gf%9uT@QzoG:kh%^o#KT",
+          "rP-9)T_q5FLs$BA+HXn`"
+        ],
+        "28": [
+          "k#|suT[`{SWLQCI0cD:,"
+        ],
+        "29": [
+          ",%f/@OBxoIKsa0K3mgm7",
+          "JAI|A?X:9)h{-09NRn[9"
+        ],
+        "30": [
+          "%JYLsgXgIduDtzOsi^7G",
+          "xAaicye*q$T;PKfFH?Y*"
+        ],
+        "31": [
+          "WK4f00N[-PR1Jaht3)`K"
+        ],
+        "32": [
+          "G%B[$IC4sNupf8B/~ri^",
+          "_ERj[VOZOMZ(F1g#(R6j"
+        ],
+        "33": [
+          "({V/{a4nw{-~8#./R{{D",
+          "2+q`{BdSZ]M|^X}xvPw!"
+        ],
+        "34": [
+          "%t_C:=-u#Lm2~$Sqi$z}"
+        ],
+        "35": [
+          "QUFQ74!nde,b~{f2[h0o"
+        ],
+        "36": [
+          "cSZ_0q1M~8}D[V=f(%Oy"
+        ],
+        "37": [
+          ",0s$9*wE]/%hb#MVAjCj",
+          "c*A]+TzrBIc)@:iD@89G"
+        ],
+        "38": [
+          "mt_(9D2h^j^(c^]Dj_AJ"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_stack_sensing_mousey.scr": {
+      "path": "src/38-Mute_Buttons/scripts/003_stack_sensing_mousey.scr",
+      "title": "stack sensing_mousey",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "`{$~udWL)F25_Uw`:K2L",
+      "line_blocks": {
+        "10": [
+          "`{$~udWL)F25_Uw`:K2L"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_I_start_as_a_clone.scr": {
+      "path": "src/38-Mute_Buttons/scripts/004_when_I_start_as_a_clone.scr",
+      "title": "when I start as a clone",
+      "category": "clone hat",
+      "root_block_id": "[IrI/genU{Y;i1H5(Ma%",
+      "line_blocks": {
+        "10": [
+          "[IrI/genU{Y;i1H5(Ma%"
+        ],
+        "11": [
+          "[IrI/genU{Y;i1H5(Ma%"
+        ],
+        "12": [
+          "[IrI/genU{Y;i1H5(Ma%"
+        ],
+        "13": [
+          "{QmMNvbcTH.S)#:O*Dut"
+        ],
+        "14": [
+          "ga)TGeDb_mv5m.jwIs4V"
+        ],
+        "15": [
+          ",GSQhZS^L_r|H;cn{:j0",
+          "ZvgNuv)DKkXMibpA2v;T",
+          "uP=2W9`.1Q{m`O*(K9MC"
+        ],
+        "16": [
+          "py8aFW.ZZ}bxm/1[SZT5"
+        ],
+        "17": [
+          "#]lbF?Ss4x#V2-LIE=K0",
+          "([%|2,*]rQ}ww]Gm[o/l",
+          ",MFK+hH$?C0li+?#fE2z",
+          "./zl3U_iDy~ED0p!B;Cr",
+          ".Ea#b$k~:25Uu46N:+!l",
+          "2`n96b1FG1Lw*6/27|VX",
+          "4VRNB_EN(8_F^KOSG[1Q",
+          "=,X:{Nxtfpqwcn;A.~iN",
+          "={Y]`qCAfrP=_y37x/17",
+          "Iu95ap%ju2,~_vC`wSf9",
+          "Jv?d4htNzL_*(C1nVxQs",
+          "K[RRf(4m1}sxDl9LYDof",
+          "X#fdbOd+}eQ7;M[=o1$e",
+          "f5e)y^|!1m[Jk5e5@rp3",
+          "fO9)UJ1,OsF{f3fX_gaE",
+          "jY,3R(c)Z|.iqn.,[w@%",
+          "k6Y[f$CZ:B4[bs~ddyWW",
+          "kfN!*@pfW7ZtuuALRxrk",
+          "li{yq5wO{}odAQWuIb5g",
+          "y%qG9akAOpQ?NcTujd}$",
+          "}kS1SrAc/Xqm(:z}RzNT"
+        ],
+        "18": [
+          "?NHzRCs]uyHttr?.2iom"
+        ],
+        "19": [
+          "5Ev=5/}z(KZN*^.uuRB*"
+        ],
+        "20": [
+          "B/@.:8w2b9rY^a:2zk3R"
+        ],
+        "21": [
+          "*Cn!Y.i+%BX,Z2]CVx+n",
+          "*bu3aMpJy!KKx,Jc8;mH",
+          "+f{6FLE7O~FFy9i*ojWB",
+          "/Bo:-x10AwOGMo^[2TP;",
+          ";gr5)zv6QN,7b|i|C#5w",
+          "@K_iPZn/FpK#pBw4*2lV",
+          "D;@Rg|n8zm:R+Gvw2A/$",
+          "MMU8~W{]C+`M|;?GZwcT",
+          "Q$lo$~tA~0Ee{ar3Dc|n",
+          "QgeE@L/,RcjXe6#4RjB,",
+          "RU0nR;OGA#]2Y3|U=t-L",
+          "T.T2[GmCeHzzHbZcsp4r",
+          "U`.Ve$Z~jL1LeP$Pxw!V",
+          "ZcBHt,V@Nb={=j(a`.av",
+          "[(b:e:|(g}5EpKi?b8ef",
+          "]?K8h$%I[uTI}DZF|NCG",
+          "]X*pLjA1?a?keKCxym7d",
+          "_rVf(Ywu%)jxUjff,tjS",
+          "c|{~a+]d|UZ=`ChpJ1Ne",
+          "f3cR,dFG2ag9!((op_fl",
+          "h!_RwQ,0?8-w,@X@)3$1",
+          "o2,f4@myx#5$x|0f}J|@"
+        ],
+        "22": [
+          ";B18x-+llc6#X?j8REXo"
+        ],
+        "23": [
+          "[k.?#^;88()$OX*|VAdH"
+        ],
+        "24": [
+          "1),%YpgdUn?;~qEnTKJ/"
+        ],
+        "25": [
+          "ZvgNuv)DKkXMibpA2v;T"
+        ],
+        "26": [
+          "|e|2y`$6u@1r_QH~TzfI"
+        ],
+        "27": [
+          "2pPtdoHf8A;qiGuaz!Jz",
+          "I0}`g-+m9v{[`mz1-rT$",
+          "M%4s{?l}hxr]1=dpw1*;"
+        ],
+        "28": [
+          "h-+v=m;iS*_0$nHIb]k/"
+        ],
+        "29": [
+          "`R/^VOm;{`TNR:5s9G;L"
+        ],
+        "30": [
+          "[/K7.r/{;)MOfnj1*p9%",
+          "uXHsU/#w6u#GYsLM%@R9",
+          "zY3eXN+;IB6XtyEW0X(+"
+        ],
+        "31": [
+          "RYgKy$M#3`7etZ(u.)GK"
+        ],
+        "32": [
+          "`k}+O?4jVcp;=B2+f`~S"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_when_I_start_as_a_clone.scr": {
+      "path": "src/38-Mute_Buttons/scripts/005_when_I_start_as_a_clone.scr",
+      "title": "when I start as a clone",
+      "category": "clone hat",
+      "root_block_id": "lhD#{!kB;3v6[Jo#H?ou",
+      "line_blocks": {
+        "10": [
+          "lhD#{!kB;3v6[Jo#H?ou"
+        ],
+        "11": [
+          "lhD#{!kB;3v6[Jo#H?ou"
+        ],
+        "12": [
+          "lhD#{!kB;3v6[Jo#H?ou"
+        ],
+        "13": [
+          ".Dv2R(j=/G+3oKWE7YH*",
+          "6TA|P5yZ:J?Xl}gekle`",
+          "Bm|:2vq%Df[lw{WZ+Cft",
+          "DR8@p4aLW@6X|yzLuB0D"
+        ],
+        "14": [
+          "R@-5bBP6O5^Uhi9BS`Zc"
+        ],
+        "15": [
+          "$#*R:I^KK;dRS1Tm-~5W",
+          "K1?}`JBs/a$(+,+vEaET",
+          "`cS|=9LO9K9B@dL^5=z3",
+          "{si-L6^czHvh}aMGu^M-"
+        ],
+        "16": [
+          "JB*bQ*{Ziqo*t[F;U)$p"
+        ],
+        "17": [
+          "`cS|=9LO9K9B@dL^5=z3"
+        ],
+        "18": [
+          "SjuVhhyqKI+:imHp0bQA"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "006_when_I_start_as_a_clone.scr": {
+      "path": "src/38-Mute_Buttons/scripts/006_when_I_start_as_a_clone.scr",
+      "title": "when I start as a clone",
+      "category": "clone hat",
+      "root_block_id": "Ov+M)Gb$Fd=d3lP^cWcL",
+      "line_blocks": {
+        "10": [
+          "Ov+M)Gb$Fd=d3lP^cWcL"
+        ],
+        "11": [
+          "Ov+M)Gb$Fd=d3lP^cWcL"
+        ],
+        "12": [
+          "Ov+M)Gb$Fd=d3lP^cWcL"
+        ],
+        "13": [
+          "d}fABU@J^:3]k|n$aE[4"
+        ],
+        "14": [
+          "d}fABU@J^:3]k|n$aE[4"
+        ],
+        "15": [
+          "(IYAWH7!jzZSuV,91AZU",
+          "d}fABU@J^:3]k|n$aE[4",
+          "i-o?;O|XjNS+cH[A9=_K"
+        ],
+        "16": [
+          "=F6_lHJt#HJ~.-:tjz.m"
+        ],
+        "17": [
+          "@uM5IkfbP9GRgEa_3e,N",
+          "E8c_LJ8l,1?SXV$8dcIO",
+          "PeB?$DZ|HvV}ep+jYOiw",
+          "S$Wh^LuLiWr[=ZbWb=u@",
+          "W*9b$zmA;X.SL6wX)(N%",
+          "oyR$gIAVm!?,0hX)n)|[",
+          "y_!O4;A#?!9N2YQb21]Y"
+        ],
+        "18": [
+          "R21ni~m.8.D[J}_?qGv{",
+          "U29m^8X|VYS:ZR][2GHF",
+          "^`G*2]9cfE$#jdkKKZlK",
+          "b0eoOcMW,BVN9pc_YEar",
+          "~5z615TZ8QqbOhwr+TB^",
+          "~HSQD|m3m7ZvnN0jjIH*",
+          "~`juD.@M*(cGr06[sVmD"
+        ],
+        "19": [
+          "/#]7$#GDoCE5iL0uy?|P",
+          ";N5VGt+.$t%o_pc09?I(",
+          "@]p+|tA49xIhj,w~bP;f",
+          "R~VHf2`~)(Kh2Wt)@-}@",
+          "c6F!AG0yVcM#EqBWoMvB",
+          "ub(ux|+Wr|;()#HphvYD",
+          "}VXfHy)AVF=yR%qc[bKF"
+        ],
+        "20": [
+          ")7$2K8=o]W_v0k19LOS|",
+          "leM|mX?@WWcWeQ3k+*e[",
+          "{i%nf11q;[dLs8W#2ssX"
+        ],
+        "21": [
+          "}TL7at}:kSpT/[0FROcE"
+        ],
+        "22": [
+          "leM|mX?@WWcWeQ3k+*e["
+        ],
+        "23": [
+          "yp}!R7T^Rx)-MHNzh#Ha"
+        ],
+        "24": [
+          "d}fABU@J^:3]k|n$aE[4"
+        ],
+        "25": [
+          "A~R]NcDegOE:*R#VUD.|"
+        ],
+        "26": [
+          "5oLDcc)9_{c[t,~I*b^|",
+          "A~R]NcDegOE:*R#VUD.|",
+          "~dKX[ff)Vf,~`iM=P-=~"
+        ],
+        "27": [
+          "X)31oGBG7v;X3,g;ZK/r"
+        ],
+        "28": [
+          "2)r2K-pCcGY6;(XF],Ta",
+          "A(Dedibc{$1V,P]lq~NT",
+          "Fur/{g;d,vQDLIs/%zJs",
+          "NtVG^s(o#zft0JYu00=z",
+          "[$NwRBxOzhfGFP%a3w{2",
+          "dQbUY,h5riX3#1P|KtW~",
+          "~F=xnA%z7]bIM]K*L{Id"
+        ],
+        "29": [
+          "7/W.WRNQ*+kfBY)[qs*.",
+          "DJ}A[rejb#l.nsflxuNU",
+          "Es8?9{m-%TcqLMWJv6mv",
+          "M,!!%V`ugqy0Uu#A5GNy",
+          "SnXSy%A2d]=DqB8zFU*-",
+          "^Xu.MX[s{gQQF]K#@}o.",
+          "|73T+[@cUamF2zs:Vfz6"
+        ],
+        "30": [
+          "%6`EOJjjp2gF1wEi$`R`",
+          "MuzmyFhxVl6_,${Ra}LS",
+          "T@rrYO~Ut#:V{Dw02#qb",
+          "`=FzZE|:|DB5aZH~2`/Q",
+          "gG?hy~H@39`{~ZvG-?*]",
+          "sI*;QFmk@YDyd~)H[tq_",
+          "zR~C[%|`?hp=H|Sa~7hp"
+        ],
+        "31": [
+          "L]LAP|I/;lG.|O;uPpd5"
+        ],
+        "32": [
+          "A~R]NcDegOE:*R#VUD.|"
+        ],
+        "33": [
+          "_2hf@[i#%p{(xq6bb`!B"
+        ],
+        "34": [
+          "+?N4ohlApoJv.YM73S`F",
+          "8KYXzIN##08nPI[:bSc-",
+          "_2hf@[i#%p{(xq6bb`!B"
+        ],
+        "35": [
+          "(Z_[:/Gxj(L29YMW)Ae#"
+        ],
+        "36": [
+          "SQGY8zg-de,u6fCkJ$c=",
+          "[eq=^=e{pn,ThaCQ|-g.",
+          "ipX4!Gjs~A10/f[kDrQo",
+          "jS.DR2#+rVk2g)jt]hQE",
+          "mbS-a(d.oTB3K_Sy|[j2",
+          "v[V;R-K@3P[ic6#EVuTq",
+          "weyFCU.Q+W!vh-R[:/$/"
+        ],
+        "37": [
+          "E4F!lK,@s1g-$!G_Z^$]",
+          "GDuR(|@c*]ys#$p7COKa",
+          "Gn-H8J|xcW=?yy@BGkU4",
+          "Nh3:0ld..ZKs6bh8!SCx",
+          "Svvuwd)tI!#Ou[F@%ff%",
+          "n=qu{@7g0fURb~ZN6L0B",
+          "{9*(W#!?%UYcx:-aA@]."
+        ],
+        "38": [
+          "(p3rqXmzX4Rl%O#egBuP",
+          "-Hmj}{!}%RGgZw=T5!.n",
+          ".+Q1ol|F1pAFCcH)8yp_",
+          "=HgD$GkcJ_tt^?g.n_Iu",
+          "Spp:4)`{)5K=rG3Jr:|?",
+          "b;LSc]j[fe{%J#}BJ.B~",
+          "{KZbyXp8Lgt2{*X!*6f0"
+        ],
+        "39": [
+          "G^C})fdj`i^XXE4uNONm",
+          "Y7Md`[WLdZ3l-%*K%uO-",
+          "v8p9H,S0]mhid^XBD-j_",
+          "{h4mJxUs;odm*M),Ex;="
+        ],
+        "40": [
+          "#R]Qr3+Q@DFd~g-n9GLH",
+          "%s7,[QwMo+iY=C.n_voT",
+          "3r5R$cx#Y#C};rNH+D8T",
+          "67%VlQd]HTOg.9Qg|EwZ",
+          "EvhF:a=a~f0:wqKb$.Bf",
+          "OgCXQ6*u8M.o~^~x[wi9",
+          "a--W3CZpsc,vKTQn5}Qg",
+          "hSqr{Y2W{YBU66NP/A9W",
+          "pjB69P;hM~dD+Vdi8`xu",
+          "zlozjVtU|2f^drnZtfzI"
+        ],
+        "41": [
+          "Nb56~AGI}}KhC#HN3uNb"
+        ],
+        "42": [
+          "G^C})fdj`i^XXE4uNONm"
+        ],
+        "43": [
+          "?~HrLaVQ{Ko^o]Z$:M]d"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "007_stack_data_replaceitemoflist.scr": {
+      "path": "src/38-Mute_Buttons/scripts/007_stack_data_replaceitemoflist.scr",
+      "title": "stack data_replaceitemoflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "GCWUL3~_aiPy0Wy-ikws",
+      "line_blocks": {
+        "10": [
+          "GCWUL3~_aiPy0Wy-ikws"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "008_stack_data_itemoflist.scr": {
+      "path": "src/38-Mute_Buttons/scripts/008_stack_data_itemoflist.scr",
+      "title": "stack data_itemoflist",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "u9PRH1{solQ`KixE3%.a",
+      "line_blocks": {
+        "10": [
+          "u9PRH1{solQ`KixE3%.a"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_stack_control_if_else.scr": {
+      "path": "src/38-Mute_Buttons/scripts/009_stack_control_if_else.scr",
+      "title": "stack control_if_else",
+      "category": "top-level stack (no event hat)",
+      "root_block_id": "+#[R}89~r14@dww:l!wF",
+      "line_blocks": {
+        "10": [
+          "+#[R}89~r14@dww:l!wF"
+        ],
+        "11": [
+          "#6$nF_)Cd}}60{^8e8;`",
+          "$MFWfF@z`Ft)K$Hg-#EP",
+          ",3-^q-c3T7r!uD52lm]v",
+          "369Pzi_cl%pq1XkfXq[7",
+          "4;z{hFM@@]R)ty=)XR:r",
+          "F`.7c?_M4mdvV$8V)CW+",
+          "I|~sli=kvxat4=j3lmH*",
+          "fJ*,$`)2F^$d!!uM^RCk",
+          "h?(ZU;$w}z3VAp3z.#SH",
+          "j#5=?o^$f=_|$K~xv8t)"
+        ],
+        "12": [
+          "0En5+md;!:NPvJn6V`uv"
+        ],
+        "13": [
+          "+#[R}89~r14@dww:l!wF"
+        ],
+        "14": [
+          "a/P0B2%agfuTxWwzr0x+"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_define_Solo_Function.scr": {
+      "path": "src/38-Mute_Buttons/scripts/010_define_Solo_Function.scr",
+      "title": "define Solo Function",
+      "category": "custom block definition",
+      "root_block_id": "P]WDp7PZ|^+S(,oy{U-k",
+      "line_blocks": {
+        "10": [
+          "P]WDp7PZ|^+S(,oy{U-k"
+        ],
+        "11": [
+          "P]WDp7PZ|^+S(,oy{U-k",
+          "Yps7SGS_ml2{hq$a=p$f"
+        ],
+        "12": [
+          ":Ob=_Ak7e1G)A%=7faA.",
+          "Yps7SGS_ml2{hq$a=p$f",
+          "a9%G]SLM@hzD@u!fPmC~"
+        ],
+        "13": [
+          ";v|S0Gv,IXOGC?!Z,lrj"
+        ],
+        "14": [
+          "3A57{BW/Gd.zrXP+ffG_",
+          "Shoi9{wOf!.=.O@?%:5h",
+          "X[_w*9bwF9^C|s7t=Ex8"
+        ],
+        "15": [
+          "v)A@6h3i~PO;lCm9,+Ks"
+        ],
+        "16": [
+          "1^[HVXiI[51zq?QzNR4C",
+          "L8!emDf@hI}~|?B?66cn",
+          "O?#SdUz~LoxIaAnuci~9",
+          "RO7g1@Kib2eJ2lk/%Eir"
+        ],
+        "17": [
+          "%OodEyXN`pN#R_{?]^SM",
+          ")^=nJwI)qy~k1d+z`K`s",
+          "4{K,ArxefM31_M5NRXC4",
+          "7G0|z=X~R4UU}k}Azz-;",
+          "L{{JG+2v]D{^6g_.[/Ri",
+          "Q@MX2Pgmm]t}6(v6sH:p",
+          "T11t[Oyj,*^sL{5frHp-",
+          "_66`%Ri],kG,3l74bVWK",
+          "i2DMot{OPel1Ctfo(|}?",
+          "~zaX./fm+Z0.zms~.N6~"
+        ],
+        "18": [
+          "KFrCxPOr4i:U_-%cMa3h"
+        ],
+        "19": [
+          "RO7g1@Kib2eJ2lk/%Eir"
+        ],
+        "20": [
+          "|_m~_4d`vKA+}5mQB=Od"
+        ],
+        "21": [
+          "3A57{BW/Gd.zrXP+ffG_"
+        ],
+        "22": [
+          "):rSwRM4`u;5SSF7%y]Z"
+        ],
+        "23": [
+          "a9%G]SLM@hzD@u!fPmC~"
+        ],
+        "24": [
+          "IYfF7_8T,z(3lR(tS+pL",
+          "n~C=qLeL7s]8R7[yLV?Y",
+          "wfa9ECU!y|}`ISP1Hifl",
+          "zWZU?.``lM{`#+gkt[SO"
+        ],
+        "25": [
+          ")F40)OD(+c=dqvW^Q:^Q",
+          "-1J.vI?Uwl+]*:/}dvz-",
+          "6r3U*BJivWfm[z4L+-:B",
+          "Ags~f+l`;:8PgtgfOki0",
+          "TwlzX+b!qJMYF7WREW4E",
+          "afVZmOcfWZ4yj-rS==}V",
+          "dBUV9;WBL_rOX8Qd0j|l",
+          "iW)q?8#WJp2I=F7T2.l*",
+          "lhPZ.|uBPQQil[.V9,ZA",
+          "v}=nR808AX141qSU@::m"
+        ],
+        "26": [
+          "7PBF=UeY-_:ln,dxw=%("
+        ],
+        "27": [
+          "n~C=qLeL7s]8R7[yLV?Y"
+        ],
+        "28": [
+          "{Xzp8{FD~cAAprGsFw;%"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_define_Solo_Unmute.scr": {
+      "path": "src/38-Mute_Buttons/scripts/011_define_Solo_Unmute.scr",
+      "title": "define Solo (Unmute)",
+      "category": "custom block definition",
+      "root_block_id": "g(b2#iIm_C;S#ac{*Vd]",
+      "line_blocks": {
+        "10": [
+          "cIQ)@?Zh^QBVK5Z8^x(M",
+          "g(b2#iIm_C;S#ac{*Vd]"
+        ],
+        "11": [
+          "XF[dD04YuEt}V5kXn{^%",
+          "cIQ)@?Zh^QBVK5Z8^x(M"
+        ],
+        "12": [
+          "3_FbZ}*si-~97HqYY!^Z"
+        ],
+        "13": [
+          "Sc9_3(uLbi2k4J4Z:gkD"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "012_when_I_receive_Remove_polo_function_but_not_from_c97e8a.scr": {
+      "path": "src/38-Mute_Buttons/scripts/012_when_I_receive_Remove_polo_function_but_not_from_c97e8a.scr",
+      "title": "when I receive Remove polo function but not from the button, from just clicking on them like a normal human being",
+      "category": "broadcast hat",
+      "root_block_id": "%U%I(m+=2JrzOc1Ah{Wc",
+      "line_blocks": {
+        "10": [
+          "%U%I(m+=2JrzOc1Ah{Wc"
+        ],
+        "11": [
+          "3IVE,t^N!4*Ao`+`EnN2",
+          "p,~@(F`O7XOtZV%l?~DA",
+          "qGM`TOI|IBz!?-bSZ18k",
+          "~)qXsnd!YJC7aODBjZa/"
+        ],
+        "12": [
+          "(_zVk]2BzQ+kCF/#Bobr",
+          "*Q?0f8~a7AbMaRX1`2Ue",
+          ",lcE2o^;`R64NK#,2Nq%",
+          "JxdmOw!2*]ud|}z):}4*",
+          "O`p):GWV;tEBqOk1Kt5s",
+          "WK,1fiHLFgE--DGvfbgT",
+          "cuJeAU.fX(MP{_-P`rwS",
+          "f{)kL+58u$U[47|kQ``5",
+          "v@N]VL[(/pSM8z%GEXNy",
+          "{V);$R_jb|W3~3Ijm*:t"
+        ],
+        "13": [
+          "i][^98|h9E`8{grT!7~m"
+        ],
+        "14": [
+          "p,~@(F`O7XOtZV%l?~DA"
+        ],
+        "15": [
+          "xf?Jj4Km[E_yRoS+3z9L"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_define_Solo_Select.scr": {
+      "path": "src/38-Mute_Buttons/scripts/013_define_Solo_Select.scr",
+      "title": "define Solo (Select)",
+      "category": "custom block definition",
+      "root_block_id": "i|72#cAdNOk{yh^/Hf)8",
+      "line_blocks": {
+        "10": [
+          "S6:aYy(D,V4.?m*;*kor",
+          "i|72#cAdNOk{yh^/Hf)8"
+        ],
+        "11": [
+          "S6:aYy(D,V4.?m*;*kor",
+          "w^Np%*H@Dtr0.h3s|O[:"
+        ],
+        "12": [
+          "X@bT{a]^`h]zSbNiO.?^"
+        ],
+        "13": [
+          "V9avSAGipR8_d!e-`-_%"
+        ],
+        "14": [
+          "9ZZRYX.cUWu(n,qV#mSc"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_define_remove_function_for_non-x_button_users.scr": {
+      "path": "src/38-Mute_Buttons/scripts/014_define_remove_function_for_non-x_button_users.scr",
+      "title": "define remove function for non-x button users",
+      "category": "custom block definition",
+      "root_block_id": "O-)U4G5+~y4mDkU}3X)/",
+      "line_blocks": {
+        "10": [
+          "O-)U4G5+~y4mDkU}3X)/",
+          "p/K55H#y~`4s^h_@a4FX"
+        ],
+        "11": [
+          "`d=#]QGgy6_WqXHHfa8j",
+          "l?eapTeOlbzluTm(SiGj",
+          "p/K55H#y~`4s^h_@a4FX",
+          "rBG+(VG2?Rgi;}!H7?PJ"
+        ],
+        "12": [
+          ",7^#cA/2Maclv6I7h-v(",
+          "SuyiE#CdSy#OU/ufz5FK",
+          "wgN/y`-`~T,@~w)8!Mn4"
+        ],
+        "13": [
+          "*+n,AZ,/Q.IT`OkEVL]v"
+        ],
+        "14": [
+          ",7^#cA/2Maclv6I7h-v("
+        ],
+        "15": [
+          "$al?nqnv]iJG6NX#:JIr"
+        ],
+        "16": [
+          "Z+LK,1l+VyQm{g]?YEk@"
+        ],
+        "17": [
+          "u-Fm@u@I85vp|k56hdJ/"
+        ],
+        "18": [
+          "70GKeE,2|3sYca=MJu{n",
+          "X0;M{+!msM..Sx4RAMAf",
+          "^-j*q57@bbkM%81+X0up"
+        ],
+        "19": [
+          "i5F3W}?o@rJFC_gU;Zrs"
+        ],
+        "20": [
+          "G61l:f?1~WEGZ~#`9b-E"
+        ],
+        "21": [
+          "bj!NF8m7|N@rL3-:x[NC"
+        ],
+        "22": [
+          "IUL;iHZ,OeQ)-8G7nP2P",
+          "aAFIenmkQJtELbxquUG?"
+        ],
+        "23": [
+          "jeS9f|XW]S-:SNjsP2X="
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_define_Remove_Function.scr": {
+      "path": "src/38-Mute_Buttons/scripts/015_define_Remove_Function.scr",
+      "title": "define Remove Function",
+      "category": "custom block definition",
+      "root_block_id": "5~?%_^xUevVmo(s64i*}",
+      "line_blocks": {
+        "10": [
+          "5~?%_^xUevVmo(s64i*}",
+          "fZ^Sa_#xPSsKV:gor{e*"
+        ],
+        "11": [
+          "fZ^Sa_#xPSsKV:gor{e*",
+          "s$Jk=I{Eck?SMtF|0C,)"
+        ],
+        "12": [
+          "ZS667tY_GSj)*XllMv#h"
+        ],
+        "13": [
+          "B)g94Q6q=I=ol?!(g[@z",
+          "YTpHf6UVL/S(zpRgXgek",
+          "jP9d|i=02g=yzPkUao#}"
+        ],
+        "14": [
+          "c}$hvG2U2Eo=9hjU@;:z"
+        ],
+        "15": [
+          "K-r@@bQYj[R?plJbko.J"
+        ],
+        "16": [
+          "r`S^]h[Dt`irpkm:t[~,"
+        ],
+        "17": [
+          "S3Gp(G^+`4-6dn~?9v97"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

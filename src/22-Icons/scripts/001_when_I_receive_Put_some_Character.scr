@@ -1,0 +1,11 @@
+# Target: Icons (Sprite)
+# Script 001 | broadcast hat
+# Entry: when I receive Put some Character
+# Root Scratch block ID: }[_hRe.}x-:;ZqaR1bO#
+# Workspace position: (x=1662, y=-135)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Put some Character"
+Start Polo (`Random Polo`) with Character (`Random character`)

@@ -1,0 +1,21 @@
+# Target: Red (Raddy) (Sprite)
+# Script 007 | custom block definition
+# Entry: define same
+# Root Scratch block ID: Vv`Oa1HednO9}@@oB|e|
+# Workspace position: (x=1090, y=373)
+# Code blocks in script: 13 | body lines: 12
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define same
+    repeat (3) times:
+        wait (0.5) seconds
+        pssh
+        wait (0.1) seconds
+    wait (0.5) seconds
+    pssh
+    Switch Costume ("anim2")
+    wait (0.1) seconds
+    Switch Costume ("anim4")
+    wait (0.1) seconds
+    Switch Costume ("idle")

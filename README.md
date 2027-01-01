@@ -1,107 +1,107 @@
 # Sprunki: Decompiled
 
-Readable decompilation, source tree, and unpacking tools for **`Incredibox - Sprunki.sb3`** (Scratch 3 project, 50,303,613 bytes, SHA-256 `58d973bd7ecc38ae6bd13aad08da57ce3ec096da623179a39112156d244af840`).
+Readable, organized decompilation and complete unpacked source tree of **`Incredibox - Sprunki.sb3`** (Scratch 3 `.sb3`).
 
-> **Repository visibility:** Created **private**, as requested. Please read **[`NOTICE.md`](NOTICE.md)** before making it public.
+> **Repository status:** Created **private**. Please read **[NOTICE.md](NOTICE.md)** before making it public — Sprunki and Incredibox assets remain under their respective creators' copyrights, and public mirrors of Sprunki have historically faced takedowns.
 
-## Current state of this GitHub repository
+## At a glance
 
-This initial commit contains:
-- **Complete `tools/`** — the decompiler, `.sb3` builder/verifier, Google Drive fetcher, Scratch VM load tester, and full-tree GitHub uploader.
-- **Complete `src/00-Stage/`** — every decompiled Stage script (17 `.scr` files plus `scripts.md`, `README.md`, `target.json`, `block-map.json`). Stage holds the global variables/lists and master broadcasts.
-- **All 21 decompiled scripts for Oren (`src/01-Orange_Oren/scripts/`)** as a complete character example.
-- **`docs/SYNTAX.md` and `docs/VERIFICATION.md`**, **`NOTICE.md`**, and **`tests/test_roundtrip.py`**.
+| Metric | Value |
+|---|---:|
+| Targets | **46** (1 Stage + 45 sprites) |
+| Scratch blocks (block IDs) | **8,406** |
+| Block IDs accounted for in decompiled tree | **8,406 / 8,406** (0 unaccounted) |
+| `topLevel` scripts/stacks in original | **510** |
+| `.scr` script/stack files written | **510** (includes loose/detached stacks recovered for completeness) |
+| Custom block definitions / call sites | **190** definitions / **938** calls |
+| Distinct opcodes used | **82** (vanilla Scratch 3; `extensions = []`) |
+| Unknown / unhandled opcodes hit | **0** |
+| Non-shadow blocks rendered in `.scr` code | **7203 / 7203** |
+| Original ZIP asset members / unique files on disk | **596** ZIP members / **596** unique files (0 identical duplicates deduplicated) |
+| Original Scratch comments preserved | **54** |
+| Round-trip `.sb3` verification | **PASS** (`project.json` deep-equal; **596/596** assets byte-identical) |
 
-The **complete 46-target source tree (`src/` for all 45 sprites), cross-reference docs, and all 596 binary media files (~50 MB of WAV/SVG/PNG) are already decompiled and verified locally**, but GitHub's OAuth token connected here cannot create Actions workflows (missing `workflow` scope) and its file API accepts text only. Two one-step ways to put **everything** on GitHub are below.
+Original archive SHA-256: `58d973bd7ecc38ae6bd13aad08da57ce3ec096da623179a39112156d244af840` (50,303,613 bytes).
 
-### Option A — Have me finish it automatically (no terminal)
+## Start reading here
 
-Reconnect the **GitHub** plugin in Kimi with the **`workflow`** permission scope enabled, then reply **"finish the upload to sprunki-decompiled"**. I will push a GitHub Actions workflow that fetches the `.sb3` from your Drive link, unpacks all 596 media files and all 510 decompiled scripts, verifies them, and commits everything to this private repo.
+1. **[`src/00-Stage/scripts.md`](src/00-Stage/scripts.md)** — **Stage scripts on one page** (global state, tempo/delay, phase switching, reset, settings, gallery control).
+2. **[`SOURCE_TREE.md`](SOURCE_TREE.md)** — annotated directory layout and links to **all 46 target folders**.
+3. **[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)** — data-derived overview of how the game is wired: broadcasts, BPM/`Delay`, `Phase 2` horror transition, performers vs. Polo slots, and original author notes.
+4. **[`docs/BROADCASTS.md`](docs/BROADCASTS.md)** — every broadcast message with clickable links to each sender line and receiver script.
+5. **[`docs/SYNTAX.md`](docs/SYNTAX.md)** — how to read `.scr` notation (5-minute reference).
+6. **[`docs/VERIFICATION.md`](docs/VERIFICATION.md)** — proof that the round-trip `.sb3` and block accounting are lossless.
 
-### Option B — One command on your own machine (works right now)
+Each target folder under `src/` contains:
+- **`scripts/*.scr`** — clean, indented scripts (one per top-level stack) with original Scratch author notes as `# Scratch note:` comments.
+- **`scripts.md`** — all of that target's scripts on one GitHub page.
+- **`README.md`** — properties, variables (with exact IDs and disambiguated labels), lists, custom blocks, script index, costumes, sounds, and original comments.
+- **`target.json`** — the original target's exact metadata/variables/lists/costumes/sounds/comments (only the bulky `blocks` map omitted here because it is preserved in full in `project/project.json`).
+- **`block-map.json`** — maps every emitted line back to its exact Scratch block IDs.
 
-Using git already logged into your GitHub account (for example in your Crostini Debian terminal):
+## Decompiler notation cheat sheet
+
+```text
+when I receive "Loop 1"                          # hat
+    if (`MuteEnable` = 0) then:                # `name` = variable
+        switch costume to ("idle")               # "..." = string / costume / sound name
+        start sound ("1")                        # start sound = non-blocking sound_play
+        repeat (4) times:
+            play loop (arg(loop))                # custom block call; arg(x) = procedure parameter
+
+define play loop (loop)  # warp: run without screen refresh
+    ...
+```
+
+Full rules (lists `@Name`, `item(@List, i)`, `touching?(...)`, variable `[id:…]` suffixes for duplicate names, warp behavior, and shadow fallbacks) are in **[`docs/SYNTAX.md`](docs/SYNTAX.md)**.
+
+## Rebuild a runnable `.sb3`
+
+Requires **Python 3.9+ only** (no pip packages needed).
 
 ```bash
-git clone https://github.com/BRANDONALT4333/sprunki-decompiled.git
-cd sprunki-decompiled
+python3 tools/build_sb3.py --root . --output build/sprunki-rebuilt.sb3
+```
+
+Then open `build/sprunki-rebuilt.sb3` in **TurboWarp** (`turbowarp.org`) or a **Scratch 3** editor that supports importing `.sb3` files. All original scripts, costumes, sounds, monitors, variables, and lists come from `project/project.json` and `assets/`.
+
+To rebuild **and** verify byte-for-byte against a local copy of the original `.sb3`:
+
+```bash
+python3 tools/build_sb3.py --root . --output build/sprunki-rebuilt.sb3   --original "Incredibox - Sprunki.sb3" --verify
+```
+
+## Re-decompile from the original `.sb3` (or restore missing binary assets)
+
+If you downloaded this repository as a partial git checkout without binary media, or just want to regenerate everything from scratch:
+
+```bash
+# Uses the source Google Drive link and verifies SHA-256:
+python3 tools/fetch_original.py
+
+# Or run the decompiler directly on a local .sb3:
+python3 tools/decompile_sb3.py "Incredibox - Sprunki.sb3" --out .
+```
+
+Regeneration is **deterministic** — running it twice produces byte-identical text files.
+
+## Upload the complete tree (with all binary assets) to GitHub
+
+If your git clone currently has the code/docs/tools but not the binary media (or if you want a local commit containing everything):
+
+```bash
 python3 tools/push_full_tree.py
 ```
 
-`push_full_tree.py` automatically detects that this checkout is partial, downloads the `.sb3` from the Drive link, runs the decompiler, verifies coverage and asset SHA-256 hashes, expands `tools/decompile_sb3.py` to plain source, commits all `src/`, `docs/`, `project/`, and `assets/`, and pushes to `main` using your local git login.
+That script downloads the original `.sb3` (if needed), regenerates/verifies the complete tree, commits `src/`, `docs/`, `project/`, and `assets/`, and pushes using **your own local git credentials** (so no extra OAuth scopes on an MCP token are needed).
 
-Or, to generate everything **locally without pushing** and open the full tree in an editor:
+## Why `.sb3` "decompilation" looks like this
 
-```bash
-python3 tools/fetch_original.py
-```
+An `.sb3` is a ZIP archive containing a serialized Scratch VM block graph (`project.json`) plus hash-named media files. It is not native machine code — its "source" is the block graph itself. This project turns that graph into:
 
-## What the source is
+- idiomatic, indented control-flow text with resolved variable/argument/broadcast names,
+- separated sprite-by-sprite directories and indexes,
+- preserved author comments and exact asset links, and
+- the **untouched canonical `project.json` + original assets**, so you never have to choose between readability and a working `.sb3`.
 
-An `.sb3` is a ZIP archive containing a Scratch 3 block graph (`project.json`) and hash-named media. This is not native machine code — its native source is Scratch blocks. The decompiler converts those block graphs into readable, indented `.scr` text while preserving the **untouched block graph** in `project/project.json` and original media bytes in `assets/` so you can always rebuild a runnable `.sb3`.
-
-### Stats (verified)
-
-- **46 targets** (1 Stage + 45 sprites), pure Scratch 3 (`extensions: []`)
-- **8,406 block entries** in `project.json` — **8,406/8,406 accounted**, **0 unaccounted**
-- **7,203/7,203 non-shadow blocks** (all scripts/statements/active reporters) rendered directly in `.scr` text
-- **510 top-level scripts/stacks** -> **510 `.scr` files**, **190 custom block definitions**, **938 custom block calls**
-- **82 distinct opcodes**, all mapped; **0 unknown/unhandled opcodes**; **0 warnings**
-- **54 original Scratch comments** preserved inline as `# Scratch note:` comments
-- **596 media payloads**: 514 SVGs, 9 PNG payloads (6 `.png` + 3 PNG bytes labeled `.jpg` in Gallery), 73 WAVs
-- **Round-trip rebuild PASS**: rebuilt `project.json` deep-equal to original and **596/596 assets byte-identical**
-- **Official `scratch-vm` load test PASS**: original and rebuilt produce identical runtime summaries (46 targets, all 8,406 JSON block IDs present, 45 monitor records loaded)
-
-## Browse what's live now
-
-### Stage (complete)
-
-- [Stage overview, variables, lists, costumes, and script index](src/00-Stage/README.md)
-- [All Stage scripts](src/00-Stage/scripts.md)
-- Custom tempo helper: [`004_define_Set_Delay_arg.scr`](src/00-Stage/scripts/004_define_Set_Delay_arg.scr)
-- Horror mode: [`002_when_I_receive_Phase_2.scr`](src/00-Stage/scripts/002_when_I_receive_Phase_2.scr)
-- Restart: [`016_when_I_receive_Restart.scr`](src/00-Stage/scripts/016_when_I_receive_Restart.scr)
-- Reset procedure: [`012_define_reset_characters.scr`](src/00-Stage/scripts/012_define_reset_characters.scr)
-- Start: [`005_when_I_receive_start.scr`](src/00-Stage/scripts/005_when_I_receive_start.scr)
-
-### Oren (`Orange (Oren)`) — all 21 scripts
-
-- [`scripts/`](src/01-Orange_Oren/scripts/) folder (links below go straight to key scripts)
-- Loop 1 receiver: [`009_when_I_receive_Loop_1.scr`](src/01-Orange_Oren/scripts/009_when_I_receive_Loop_1.scr)
-- Loop dispatcher: [`006_define_play_loop_arg.scr`](src/01-Orange_Oren/scripts/006_define_play_loop_arg.scr)
-- Mute/phase loop logic: [`008_define_loop_stuff_arg.scr`](src/01-Orange_Oren/scripts/008_define_loop_stuff_arg.scr)
-- Phase 2 handler: [`017_when_I_receive_Phase_2.scr`](src/01-Orange_Oren/scripts/017_when_I_receive_Phase_2.scr)
-
-### Sample decompiled code
-
-```text
-define loop stuff (loop)
-    if (item(@Characters, 1) = 1) then:
-        set `MuteEnable` to (1)
-        if (`phase` = 2) then:
-            play loop (arg(loop) + 2)
-        else:
-            play loop (arg(loop))
-```
-
-- `` `name` `` = variable (`[id:…]` suffix only when a target has duplicate names or local/global collisions)
-- `@Name` = list; `arg(x)` = custom block parameter
-- `# Scratch note: …` = original comment left in the Scratch project
-- Full notation guide: **[`docs/SYNTAX.md`](docs/SYNTAX.md)** · Verification proof: **[`docs/VERIFICATION.md`](docs/VERIFICATION.md)**
-
-## Tools and rebuilding
-
-Requires Python 3.9+ (standard library only for decompiling, fetching, and rebuilding):
-
-```bash
-# Fetch the original .sb3 from Drive and generate/restore the full local source tree + verify:
-python3 tools/fetch_original.py
-
-# Build a runnable .sb3 from project/ + assets/ (after fetch_original.py or full push):
-python3 tools/build_sb3.py --root . --output build/sprunki.sb3
-
-# Run structural tests:
-python3 -m unittest discover -s tests -v
-```
-
-Once built, open `build/sprunki.sb3` in **TurboWarp** (`turbowarp.org`) or a Scratch 3 editor via "Load from your computer".
+Original BPM note left by the project's author on the Stage: *"The default BPM is 120."*

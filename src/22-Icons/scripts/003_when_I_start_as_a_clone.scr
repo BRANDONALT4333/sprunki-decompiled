@@ -1,0 +1,15 @@
+# Target: Icons (Sprite)
+# Script 003 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: NL
+# Workspace position: (x=48, y=64)
+# Code blocks in script: 6 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I start as a clone
+forever:
+    if (`phase` = 2) then:
+        set brightness effect to (-20)
+    else:
+        set brightness effect to (0)

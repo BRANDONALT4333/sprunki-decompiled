@@ -1,0 +1,67 @@
+# Target: Fun Bot (Sprite)
+# Script 011 | custom block definition
+# Entry: define blabla
+# Root Scratch block ID: 0n!y2oXoes~Fgd8RDfGA
+# Workspace position: (x=1384, y=928)
+# Code blocks in script: 59 | body lines: 58
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define blabla
+    repeat (2) times:
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.1) seconds
+        Switch Costume ("anim???7")
+        wait (0) seconds

@@ -1,0 +1,10 @@
+# Target: Mute Buttons (Sprite)
+# Script 003 | top-level stack (no event hat)
+# Entry: stack sensing_mousey
+# Root Scratch block ID: `{$~udWL)F25_Uw`:K2L
+# Workspace position: (x=-640, y=581)
+# Code blocks in script: 1 | body lines: 1
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Standalone reporter/shadow expression: mouse y

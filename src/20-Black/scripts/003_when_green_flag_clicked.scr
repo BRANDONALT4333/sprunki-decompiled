@@ -1,0 +1,11 @@
+# Target: Black? (Sprite)
+# Script 003 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: Kx
+# Workspace position: (x=-173, y=-3)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+hide

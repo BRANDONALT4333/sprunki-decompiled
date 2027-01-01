@@ -1,0 +1,12 @@
+# Target: gallery screen + button (Sprite)
+# Script 001 | key hat
+# Entry: when right arrow key pressed
+# Root Scratch block ID: ~z#(g^z%,.t_$2r@SbWX
+# Workspace position: (x=-638, y=-509)
+# Code blocks in script: 6 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when right arrow key pressed
+if ((`clone id` = 0) and (`allow key?` = 1)) then:
+    change page by (1)

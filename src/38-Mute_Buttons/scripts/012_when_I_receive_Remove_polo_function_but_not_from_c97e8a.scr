@@ -1,0 +1,15 @@
+# Target: Mute Buttons (Sprite)
+# Script 012 | broadcast hat
+# Entry: when I receive Remove polo function but not from the button, from just clicking on them like a normal human being
+# Root Scratch block ID: %U%I(m+=2JrzOc1Ah{Wc
+# Workspace position: (x=1338, y=2809)
+# Code blocks in script: 17 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Remove polo function but not from the button, from just clicking on them like a normal human being"
+if (timer > (`Delay` - 1)) then:
+    wait until ((timer > (`Delay` - .01)) or ((timer > 0) and (timer < 1)))
+    remove function for non-x button users
+else:
+    remove function for non-x button users

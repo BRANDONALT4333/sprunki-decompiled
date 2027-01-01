@@ -1,0 +1,32 @@
+# Target: Mute Buttons (Sprite)
+# Script 004 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: [IrI/genU{Y;i1H5(Ma%
+# Workspace position: (x=-2616, y=618)
+# Code blocks in script: 67 | body lines: 23
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Appearing and Disappearing
+# Scratch note: Code for buttons appearing + disappearing.
+when I start as a clone
+set ghost effect to (100)
+show
+if (costume number = 1) then:
+    forever:
+        wait until (((((mouse x > (x position - 32)) and (mouse x < (x position + 32))) and ((mouse y > -58) and (mouse y < 100))) and (item(@Polos, `Buttons Numba`) = 1)) and (`Icon taken?` = 0))
+        replace item (`Buttons Numba`) of @("Set of Buttons Enable List") with (1)
+        repeat (2) times:
+            change ghost effect by (-50)
+        wait until (not (((((mouse x > (x position - 32)) and (mouse x < (x position + 32))) and ((mouse y > -58) and (mouse y < 100))) and (item(@Polos, `Buttons Numba`) = 1)) and (`Icon taken?` = 0)))
+        replace item (`Buttons Numba`) of @("Set of Buttons Enable List") with (0)
+        repeat (2) times:
+            change ghost effect by (50)
+else:
+    forever:
+        wait until (item(@("Set of Buttons Enable List"), `Buttons Numba`) = 1)
+        repeat (2) times:
+            change ghost effect by (-50)
+        wait until (item(@("Set of Buttons Enable List"), `Buttons Numba`) = 0)
+        repeat (2) times:
+            change ghost effect by (50)

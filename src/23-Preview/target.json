@@ -1,0 +1,77 @@
+{
+  "isStage": false,
+  "name": "Preview",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {
+    "Xg": {
+      "blockId": null,
+      "x": 25,
+      "y": -171,
+      "width": 307,
+      "height": 137,
+      "minimized": false,
+      "text": "Create a preview art so people could be interested in your project. To make it visible, just stop the project and save it before leaving."
+    },
+    "jwd,[B#3e1f99W|3k5Yp": {
+      "blockId": null,
+      "x": 559,
+      "y": 217,
+      "width": 262,
+      "height": 84,
+      "minimized": false,
+      "text": "Like this project if you like men"
+    }
+  },
+  "currentCostume": 1,
+  "costumes": [
+    {
+      "name": "Preview2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "01513b5210eea10fabbebdb6f569415b",
+      "md5ext": "01513b5210eea10fabbebdb6f569415b.svg",
+      "rotationCenterX": 253.0566,
+      "rotationCenterY": 192.01201000000012
+    },
+    {
+      "name": "Preview3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b88c5b3e8d1c043a7a27127c5f2004a3",
+      "md5ext": "b88c5b3e8d1c043a7a27127c5f2004a3.svg",
+      "rotationCenterX": 326.284565,
+      "rotationCenterY": 188.43844
+    },
+    {
+      "name": "Preview4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "352914da1129e8b5ff07a2a6bd0b9f2f",
+      "md5ext": "352914da1129e8b5ff07a2a6bd0b9f2f.svg",
+      "rotationCenterX": 326.284515,
+      "rotationCenterY": 188.43844
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 45,
+  "visible": true,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

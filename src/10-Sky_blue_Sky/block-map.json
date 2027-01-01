@@ -1,0 +1,792 @@
+{
+  "target": "Sky blue (Sky)",
+  "target_index": 10,
+  "script_count": 16,
+  "scripts": {
+    "001_define_function.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/001_define_function.scr",
+      "title": "define function",
+      "category": "custom block definition",
+      "root_block_id": "|V58A0m]AqgyD|/W}|hn",
+      "line_blocks": {
+        "10": [
+          "?yb5DBe`+sJlquNbFI4T",
+          "|V58A0m]AqgyD|/W}|hn"
+        ],
+        "11": [
+          ".D/cO^0mtLK9SrCGd|)k",
+          "?yb5DBe`+sJlquNbFI4T"
+        ],
+        "12": [
+          "mLal(?X_BrjB+|J;ys_}"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Kill_someone.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/002_when_I_receive_Kill_someone.scr",
+      "title": "when I receive Kill someone",
+      "category": "broadcast hat",
+      "root_block_id": "VIdBGAa)eMy7qBmpjjci",
+      "line_blocks": {
+        "10": [
+          "VIdBGAa)eMy7qBmpjjci"
+        ],
+        "11": [
+          "N/.Ig|/#|5kKx2{[*~L[",
+          "qBn=/I69gM|CgoR2GP#t"
+        ],
+        "12": [
+          "x2+!6I~Mhyk6c4)Ru0p/"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_Phase_2.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/003_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "fcvO+^,iD}!rFJe`|oT4",
+      "line_blocks": {
+        "10": [
+          "fcvO+^,iD}!rFJe`|oT4"
+        ],
+        "11": [
+          ",gq=uu!6abR|tqN=J}-!",
+          ",xdP)a]`LLmL[V;TJSE?",
+          "15iLeIXZ7S7n)=!0b`iD"
+        ],
+        "12": [
+          "%/=H@(*/heK@PVWO4d49"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_green_flag_clicked.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/004_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "GF",
+      "line_blocks": {
+        "10": [
+          "GF"
+        ],
+        "11": [
+          "GG"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_define_Switch_Costume_arg.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/005_define_Switch_Costume_arg.scr",
+      "title": "define Switch Costume %s",
+      "category": "custom block definition",
+      "root_block_id": "nVEuIL8q/Flzl)XycBh?",
+      "line_blocks": {
+        "10": [
+          "5SS.X1LylhF9srhQw^ZQ",
+          "nVEuIL8q/Flzl)XycBh?"
+        ],
+        "11": [
+          "5SS.X1LylhF9srhQw^ZQ",
+          "8VWSZ2Snsj~?Yg_FZsi6",
+          "HJB(#?3,9-p@ztBR@K(Y",
+          "k|jUNtGo3nO6#Zx~t|yD"
+        ],
+        "12": [
+          "VJyrXnt{g{uk4de-O0op",
+          "o`Xcy:^msD`6ETn0:@O^"
+        ],
+        "13": [
+          "8VWSZ2Snsj~?Yg_FZsi6"
+        ],
+        "14": [
+          "LwPnWJdM]yE(N(~68^(F",
+          "u|38EZWb1a?NFwULyjqF"
+        ],
+        "15": [
+          "?Tg;lzszIMD+7xOgKao;",
+          "}HETbOPCwl0emB:Xv{Ii"
+        ],
+        "16": [
+          ";/}^EI}V#B?S6Ga85F/9",
+          "hSaZ!a:s+~^XCJXV}}T%"
+        ],
+        "17": [
+          "?Tg;lzszIMD+7xOgKao;"
+        ],
+        "18": [
+          "BH0Xh27h1naB8e]SekPh",
+          "o`rfz8M@+~/U0s|@=BbA"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "Ufz|PZBX1RCaa9x}1|EM",
+        "a1Nc%}6Wj5*A=MV|W3vd"
+      ]
+    },
+    "006_when_I_receive_Start_Polo.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/006_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "GH",
+      "line_blocks": {
+        "10": [
+          "GH"
+        ],
+        "11": [
+          "GI",
+          "cX"
+        ],
+        "12": [
+          "F4KMXyR~.@)n}AGysZ#8"
+        ],
+        "13": [
+          ",=6^H}HzI:|ZqZ9-FOUr"
+        ],
+        "14": [
+          "GJ",
+          "S"
+        ],
+        "15": [
+          "n6"
+        ],
+        "16": [
+          "%-LBNA.cY1ek-VAx6-(N",
+          "Wg`z5SROzTcq2r9s?!z~"
+        ],
+        "17": [
+          "kH8cctRl43@YdYt8_j%q",
+          "s$!)Yb9}0,Mig)XH}RmW"
+        ],
+        "18": [
+          "%-LBNA.cY1ek-VAx6-(N"
+        ],
+        "19": [
+          "20L^EEvQgC9rTLzVDBwp",
+          "]VugwSsuRW#1oRB$|l%."
+        ],
+        "20": [
+          "n7"
+        ],
+        "21": [
+          "GM",
+          "cZ"
+        ],
+        "22": [
+          "n8"
+        ],
+        "23": [
+          "c0"
+        ],
+        "24": [
+          "GN"
+        ],
+        "25": [
+          "c1"
+        ],
+        "26": [
+          "GP"
+        ],
+        "27": [
+          "GO"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "GK"
+      ]
+    },
+    "007_define_play_loop_arg.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/007_define_play_loop_arg.scr",
+      "title": "define play loop %s",
+      "category": "custom block definition",
+      "root_block_id": "n9",
+      "line_blocks": {
+        "10": [
+          "n#",
+          "n9"
+        ],
+        "11": [
+          "FMw{B5A=D^{#%HcI9~o}",
+          "n#",
+          "wL:tPZEJPAY4#Zj]N7#}"
+        ],
+        "12": [
+          "6;PV2tB7LOC[q_X1U9^D",
+          "9#%a1.6oZYX6uAI,:Tk]",
+          "SGI^diJ@8KK:YZ@f1qIM"
+        ],
+        "13": [
+          "3+$%Co+_=N#Qmf1FV=F?"
+        ],
+        "14": [
+          "ad=P=nB?=8z`preMFBf-"
+        ],
+        "15": [
+          "#[bekX47tf54SsYpq!ZM"
+        ],
+        "16": [
+          "KIwpb=YlRWOy1o;y?k)}"
+        ],
+        "17": [
+          "{Y8tnZj[(@vtMLt,x2T+"
+        ],
+        "18": [
+          "ei[E3/?bc|!b?AvBq7@l"
+        ],
+        "19": [
+          "]RP1Ie$sNRB/+ipA%EhW"
+        ],
+        "20": [
+          "^;+psa.%cAVan-9-ywgc"
+        ],
+        "21": [
+          "56!2+B1!^Mh?GmO8A_nD"
+        ],
+        "22": [
+          "Lj2+Wh[j|Ve1cPo*;UgV"
+        ],
+        "23": [
+          "xd`b1!:DB2ua,_}xcoYi"
+        ],
+        "24": [
+          "!NMD9@UTm_22ASDI]dzS"
+        ],
+        "25": [
+          "bK%|fvgXuL2k-GTklPf@"
+        ],
+        "26": [
+          "C/0:n*!W[(qTaFWRLagQ"
+        ],
+        "27": [
+          "(;W?J~E3Ed5JDEqKJ1:l"
+        ],
+        "28": [
+          "yE6,A+bwCdCtK#Vdo]WP"
+        ],
+        "29": [
+          "WK,7o_{Z~IoCFzT?X94P"
+        ],
+        "30": [
+          "-[UB^5nx2K5jdb,K*31L"
+        ],
+        "31": [
+          "(1vsiZ?ms6I30Mr{Ucz4"
+        ],
+        "32": [
+          "hw$C|6FNNG@$i`mXuurt"
+        ],
+        "33": [
+          ",34w6swT~K?F(IY@:H^i"
+        ],
+        "34": [
+          "hYu#0W;6J?jE?tQpaMQm"
+        ],
+        "35": [
+          "-,UYjonkNpQlp/y.@q/I"
+        ],
+        "36": [
+          ")Bt?bK(ns83Uc#mUelZg"
+        ],
+        "37": [
+          "~VH_!/1VH^5TIi5eh~)M"
+        ],
+        "38": [
+          "l[+xz60s|.GGLOVder+y"
+        ],
+        "39": [
+          "USt(,pvgzVP5SRgl@WSF"
+        ],
+        "40": [
+          "LrSw(l?-|)HaF/X0P+%n"
+        ],
+        "41": [
+          "+Kd9^R]%v=_BPcv+Un6[",
+          "bE*UWQHvnqExzPVwO6Om",
+          "lyu1@Fq2wz#|B_=A(cFe"
+        ],
+        "42": [
+          "hiP|!Nb@+kOt`}z(fQjO"
+        ],
+        "43": [
+          "zOAcE3U00iuFXllxjnX6"
+        ],
+        "44": [
+          "K?NBt5EU-c,0np{2F={2"
+        ],
+        "45": [
+          ".AE-r3fFXXdsJV)JV`]C"
+        ],
+        "46": [
+          "0xY$+|VQa5TaOif]6{={"
+        ],
+        "47": [
+          "ME%d#[zkK:=w5YKp9):6"
+        ],
+        "48": [
+          "15!pNLZ/Q`D#vf_2zU-k"
+        ],
+        "49": [
+          "C$ogHDJn2aRkI_J-u~Xd"
+        ],
+        "50": [
+          "C~!WXP!]qb4g?Nl~ba7}"
+        ],
+        "51": [
+          "D3kOgPV1I7y:ydLRa9`G"
+        ],
+        "52": [
+          "X$zJBj;tp4]=Zi^huY;r"
+        ],
+        "53": [
+          "uRj1B3#y)^^,pV+Lpb46"
+        ],
+        "54": [
+          "%6j1]8(^ER?~g$/${kp("
+        ],
+        "55": [
+          ":=6V=G=~(a%A{2YUFHP."
+        ],
+        "56": [
+          "q#m^ByR)mfEKDbp^ZiWO"
+        ],
+        "57": [
+          "HZe}UsD?gV%E%LoTvIW+"
+        ],
+        "58": [
+          "IA_?vl)ON[BQW`2=(mpm"
+        ],
+        "59": [
+          "=rLI?)Xd}]%4_GAWmSr)"
+        ],
+        "60": [
+          "iNmr]SCh@[yPwhb`*3YI"
+        ],
+        "61": [
+          "B3LVtZMg0GWc!J#NmTP~"
+        ],
+        "62": [
+          "dE2zCp(K)Dijvh|YQc8m"
+        ],
+        "63": [
+          "EJFL+45HWrmH@RIhGfQE"
+        ],
+        "64": [
+          "fFiv~:$}K~ry]D#}+eLl"
+        ],
+        "65": [
+          "qFR2yZzxDY6ZdN=vGdsY"
+        ],
+        "66": [
+          "Q`[))!!^m^l|9OkMLQHC"
+        ],
+        "67": [
+          "g9x%zj_Q!r2(mB1+U4F+"
+        ],
+        "68": [
+          "G*;hNwXFC_{O75^BGNLM"
+        ],
+        "69": [
+          "+*_T=tNZ*{F2uRzvo14T"
+        ],
+        "70": [
+          ",L18o8*I76G6]YwZ!P;u",
+          "WOz8{(I.3fhhp9pjmp~_",
+          "p^hfgB8jH54=aHyGVm:8"
+        ],
+        "71": [
+          "N!6k4GJty`#msD@;aM_e"
+        ],
+        "72": [
+          "nA4Kt?cBf$C#%W46:;B-",
+          "tEq@A/(YQ+RVLh*7J+Hq",
+          "u(cz]|}`^NnfHt3HHV_W"
+        ],
+        "73": [
+          "[)8|IGs(6%Q$AK=0.k?M"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "GQ"
+      ]
+    },
+    "008_define_Stuff_arg.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/008_define_Stuff_arg.scr",
+      "title": "define Stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "x``YPlViVLaHqY3}8btg",
+      "line_blocks": {
+        "10": [
+          "x``YPlViVLaHqY3}8btg",
+          "|pr=KRDW;p@!0)eJe-oB"
+        ],
+        "11": [
+          ")O/8HGPJs;xK(1o#1W|Q",
+          "EiI.Hmt)?9-vTQAX[?.h",
+          "a8iIK~Td)j#=m}WqNH@M",
+          "|pr=KRDW;p@!0)eJe-oB"
+        ],
+        "12": [
+          "GGFuUGkn+H)nb.?*@R2-"
+        ],
+        "13": [
+          "ZZ;Z/*yjpA{?t:vyw/+0"
+        ],
+        "14": [
+          "a8iIK~Td)j#=m}WqNH@M"
+        ],
+        "15": [
+          "A-pHPqOGc-GK)RUY:do{"
+        ],
+        "16": [
+          "S[E3THk%OGpL9yBQ)pmT"
+        ],
+        "17": [
+          "Q8`H=;;O{-;uux]Jx^CX",
+          "c1*~yYS=V/3)|*v^207{"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "u?X}S1sl|7wzcB27=:m7",
+        "}0hLyTs}mw2oUXk)1]h9"
+      ]
+    },
+    "009_when_I_receive_Start_Polo.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/009_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "68pN:TISeH%^?9/?RhZ,",
+      "line_blocks": {
+        "10": [
+          "68pN:TISeH%^?9/?RhZ,"
+        ],
+        "11": [
+          "Eo|AH7]|zP!JlHc?Qj7Z"
+        ],
+        "12": [
+          "6v-0jH;[1i^yIcoj6H@7",
+          "=n4ka2~@+=@4]V{F)`n/",
+          "J[Rr#8H#NK.Y%Zn]]dUB",
+          "^p^Rv@C_]_T(_|V-i+}-",
+          "eO-]AFbyV-;bx[Rz%0qv"
+        ],
+        "13": [
+          "Ad9T`=DMsqM}Y.Bt4AUT",
+          "SO1?{rHI?atN[N{9{{_X",
+          "bw?(qq/]F?b7GTj}S8u?"
+        ],
+        "14": [
+          "0Rt/gmHlSds?|(C@gur["
+        ],
+        "15": [
+          "~5w|/t6(Nj8()wb]@nLK"
+        ],
+        "16": [
+          "+keJ?`syy%K+%-+*wLzw",
+          "}Zb:]{k|LddBq}flVar`"
+        ],
+        "17": [
+          "9].;0]c*~1(}M[8^.%^.",
+          "breQ|h[*dcxuJMWT]XSE"
+        ],
+        "18": [
+          "$dA?Ge7Z{8p|CX`)R=ZV",
+          "Bh;hMqU,AH^M9?1i3!4j"
+        ],
+        "19": [
+          "breQ|h[*dcxuJMWT]XSE"
+        ],
+        "20": [
+          "HA5aIn1+~C%//X`WoGke",
+          "v$I%Y#8(0#[Xq{be/e^l"
+        ],
+        "21": [
+          "SO1?{rHI?atN[N{9{{_X"
+        ],
+        "22": [
+          "/FmBS-@Vh64FeC^-[9mh"
+        ],
+        "23": [
+          "!D02s5@p]#Ny_Y!#bD.3"
+        ],
+        "24": [
+          "J[Rr#8H#NK.Y%Zn]]dUB"
+        ],
+        "25": [
+          "]N^2~TCrm9sQ,;6~kO)Q"
+        ],
+        "26": [
+          "eN}9RXua`8SI`u*yMJ,5",
+          "}-PnwKsI4/,Y2?N2P)Dz",
+          "~DU5CLtJ+L!l{6ov|/rR"
+        ],
+        "27": [
+          "g*8Y_af6f8w^2N]^+I},"
+        ],
+        "28": [
+          ",/Sldgi]AtYWDwb6,TA3",
+          "sEWn(yISj5=TZ_=dTt,`"
+        ],
+        "29": [
+          "Z5MHzA/uNeTZoQ`!t0v9",
+          "mdjZ$@NJYQi]vzZikKyk"
+        ],
+        "30": [
+          ",31wY*V=}X%nCZB$:3;6",
+          "R.X}PI0hMz;M%l$~tAJm"
+        ],
+        "31": [
+          "mdjZ$@NJYQi]vzZikKyk"
+        ],
+        "32": [
+          "SGkUJ#1Esf2u1O]oy,?u",
+          "|!cQDTPgW]Q=UD_?4?Jc"
+        ],
+        "33": [
+          "eN}9RXua`8SI`u*yMJ,5"
+        ],
+        "34": [
+          "U9Gs{)+%usc3K@wK~V8T"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_define_loop_stuff_arg.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/010_define_loop_stuff_arg.scr",
+      "title": "define loop stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "{F+G;8Gy-e}nN-6zc)v/",
+      "line_blocks": {
+        "10": [
+          "=5(9+J_zowfpAa/AyE?Y",
+          "{F+G;8Gy-e}nN-6zc)v/"
+        ],
+        "11": [
+          "3~GzjN4HdcZBfMOR)R[~",
+          "=5(9+J_zowfpAa/AyE?Y",
+          "b(;kH.:.^V0[leor=@Yy",
+          "sOmZTBuCwUzF9ngp/@2K"
+        ],
+        "12": [
+          "}bDV+VJ^G)pQj3+q{]*r"
+        ],
+        "13": [
+          "FkJIdj:f:;m@_)@9Ldv+",
+          "Y%nUCAX?Y/=-0cg{].#^"
+        ],
+        "14": [
+          ":^~0uPSu?N-`VtC#5/P5",
+          ";x]pkK,g;I(5%]AuhF7j",
+          "@elnnP+J@|%5(|7,B,Uk"
+        ],
+        "15": [
+          "FkJIdj:f:;m@_)@9Ldv+"
+        ],
+        "16": [
+          "#2}q{cxRbVoUr?NkwuZ8",
+          "iW3e+`dXY)QmH*mC@]B-"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "9DK,l=Am5Od~%9D.@vyK"
+      ]
+    },
+    "011_when_I_receive_Loop_1.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/011_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "G0",
+      "line_blocks": {
+        "10": [
+          "G0"
+        ],
+        "11": [
+          "CQ0CH4ozUsZD@!p~O]*e"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "012_when_I_receive_Loop_2.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/012_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "G3",
+      "line_blocks": {
+        "10": [
+          "G3"
+        ],
+        "11": [
+          "7WbLzor=LnoEhR[HmDuz"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_define_mmmm.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/013_define_mmmm.scr",
+      "title": "define mmmm",
+      "category": "custom block definition",
+      "root_block_id": "b+_CaDsK1V@%EE$msl{~",
+      "line_blocks": {
+        "10": [
+          "Lu3XjdCV)%.6x-91:Nfj",
+          "b+_CaDsK1V@%EE$msl{~"
+        ],
+        "11": [
+          "Lu3XjdCV)%.6x-91:Nfj",
+          "Q=$amM0bzM;A#$2tMu9g"
+        ],
+        "12": [
+          "ZPI=]RR%g7Iu;ojk.C$("
+        ],
+        "13": [
+          "GHY$.KUXIH)sfXN.)BJG"
+        ],
+        "14": [
+          "XEV!HXg7rWq1bX56XpaC"
+        ],
+        "15": [
+          "Ehio(3itW~sl[-Id8mQ]"
+        ],
+        "16": [
+          "EV0kz9Y4,D!c*S7Dh/E~"
+        ],
+        "17": [
+          "eKN.*xP4fo%i8H[O{Oh6"
+        ],
+        "18": [
+          "q{jUJc3Wi*Ur`9qI]N~N"
+        ],
+        "19": [
+          "**/%aEp=OIPwQLiua.`s"
+        ],
+        "20": [
+          "g;^|YEf0M_@vh~?~!Urp"
+        ],
+        "21": [
+          ".,%bE0l0DW+k@hpCiK*u"
+        ],
+        "22": [
+          "J83#WQ%w*vv@AKnxD-:l"
+        ],
+        "23": [
+          "DBM=cS,za]KqI8NerU~?"
+        ],
+        "24": [
+          "HRR-:2`HBL^$@Eivi}14"
+        ],
+        "25": [
+          "iO2V2Y]B5z`rU)eEkZWw"
+        ],
+        "26": [
+          "a6i14KLL2j}F[-03Jm}g"
+        ],
+        "27": [
+          "hO{1uMdO(}d}Xq3Je{F*"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_when_this_sprite_clicked.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/014_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "GV",
+      "line_blocks": {
+        "10": [
+          "GV"
+        ],
+        "11": [
+          "GW"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_when_I_receive_Restart.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/015_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "GX",
+      "line_blocks": {
+        "10": [
+          "GX"
+        ],
+        "11": [
+          "GZ",
+          "c3",
+          "n*"
+        ],
+        "12": [
+          "GY"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "016_define_go_down.scr": {
+      "path": "src/10-Sky_blue_Sky/scripts/016_define_go_down.scr",
+      "title": "define go down",
+      "category": "custom block definition",
+      "root_block_id": "n-",
+      "line_blocks": {
+        "10": [
+          "G6",
+          "n-"
+        ],
+        "11": [
+          "G6",
+          "p62!q:U{ic]=Q/JZR/i3"
+        ],
+        "12": [
+          "G7",
+          "G8",
+          "U",
+          "c6"
+        ],
+        "13": [
+          "G9",
+          "n/",
+          "n:"
+        ],
+        "14": [
+          "n."
+        ],
+        "15": [
+          "DFNpnYsg5)9`@i%7]#XS",
+          "}]R)nb,Bl^FV#u,=17h|"
+        ],
+        "16": [
+          "`6-q*]~qz,2J022Xhko#",
+          "oTa?cGtzNRI.E!d?rx+X"
+        ],
+        "17": [
+          "}]R)nb,Bl^FV#u,=17h|"
+        ],
+        "18": [
+          "48HF_W;VQY:T:wmH|Z%c",
+          "y^^M6{=~JiE9.:oBiJ`c"
+        ],
+        "19": [
+          "n;"
+        ],
+        "20": [
+          "n="
+        ],
+        "21": [
+          "n?"
+        ],
+        "22": [
+          "c8"
+        ],
+        "23": [
+          "n@"
+        ],
+        "24": [
+          "G%"
+        ],
+        "25": [
+          "G#"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

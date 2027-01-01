@@ -1,0 +1,94 @@
+{
+  "isStage": false,
+  "name": "Accent color",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "0",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "41e6619bfcae93ba11e1f2f4e71cb049",
+      "md5ext": "41e6619bfcae93ba11e1f2f4e71cb049.svg",
+      "rotationCenterX": 42.157565000000176,
+      "rotationCenterY": 15.02647186148289
+    },
+    {
+      "name": "1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f8cda370a9f3cc10e2c08e8a0ff2dbe5",
+      "md5ext": "f8cda370a9f3cc10e2c08e8a0ff2dbe5.svg",
+      "rotationCenterX": 42.15756500000015,
+      "rotationCenterY": 15.026471861482861
+    },
+    {
+      "name": "2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "415bbfec1e3d615acace1fafee55c356",
+      "md5ext": "415bbfec1e3d615acace1fafee55c356.svg",
+      "rotationCenterX": 42.157565000000034,
+      "rotationCenterY": 15.026470000000046
+    },
+    {
+      "name": "3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d1f208e45c216cfadf8d46e3ed308f64",
+      "md5ext": "d1f208e45c216cfadf8d46e3ed308f64.svg",
+      "rotationCenterX": 42.15756500000015,
+      "rotationCenterY": 15.026471861482861
+    },
+    {
+      "name": "4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "353fd3043180af4eab336fcf9d2e21d2",
+      "md5ext": "353fd3043180af4eab336fcf9d2e21d2.svg",
+      "rotationCenterX": 42.157565000000176,
+      "rotationCenterY": 15.02647273830965
+    },
+    {
+      "name": "5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "3d254339d044bfad8749e2492130ea3c",
+      "md5ext": "3d254339d044bfad8749e2492130ea3c.svg",
+      "rotationCenterX": 42.15756500000015,
+      "rotationCenterY": 15.026471861482861
+    },
+    {
+      "name": "6",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "5af61d61e21e07ad6bd21d6028fd8374",
+      "md5ext": "5af61d61e21e07ad6bd21d6028fd8374.svg",
+      "rotationCenterX": 42.157535000000024,
+      "rotationCenterY": 15.02646999999999
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 43,
+  "visible": false,
+  "x": 183,
+  "y": 39,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

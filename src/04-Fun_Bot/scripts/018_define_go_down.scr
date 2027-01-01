@@ -1,0 +1,25 @@
+# Target: Fun Bot (Sprite)
+# Script 018 | custom block definition
+# Entry: define go down
+# Root Scratch block ID: mL
+# Workspace position: (x=48, y=2024)
+# Code blocks in script: 24 | body lines: 16
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define go down
+    function
+    if (timer > (`Delay` - 1)) then:
+        wait until (timer < 1)
+    stop other scripts in sprite
+    if (`phase` = 2) then:
+        switch costume to ("idle2")
+    else:
+        switch costume to ("idle")
+    set volume to (0) %
+    set `Graphics`[id:KuoF00XU] to (0)
+    replace item (4) of @Characters with (0)
+    repeat (10) times:
+        change `Graphics`[id:KuoF00XU] by (-4)
+        change y by (`Graphics`[id:KuoF00XU])
+    hide

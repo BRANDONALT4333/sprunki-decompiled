@@ -1,0 +1,17 @@
+# Target: Black? (Sprite)
+# Script 010 | custom block definition
+# Entry: define Stuff %s
+# Root Scratch block ID: XvM`7iKQ1`I%lu)yQH^e
+# Workspace position: (x=1625, y=1362)
+# Code blocks in script: 11 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Stuff (loop)  # warp: run without screen refresh
+    if (item(@("Enabled List"), `Polo Im On RN`) = 0) then:
+        set volume to (0) %
+        set brightness effect to (-85)
+    else:
+        set brightness effect to (-50)
+        set volume to (100) %
+    start sound (arg(loop))

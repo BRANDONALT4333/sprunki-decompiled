@@ -1,0 +1,19 @@
+# Target: Brown (brud) (Sprite)
+# Script 009 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: nb
+# Workspace position: (x=607, y=462)
+# Code blocks in script: 20 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        same
+    if (arg(loop) = 2) then:
+        same
+    if (arg(loop) = 3) then:
+        gwah
+    if (arg(loop) = 4) then:
+        gwah

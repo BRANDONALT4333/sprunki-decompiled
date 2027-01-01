@@ -1,0 +1,27 @@
+# Target: White (Wenda) (Sprite)
+# Script 019 | custom block definition
+# Entry: define yadayadayada %s %s
+# Root Scratch block ID: },48e~nED9nO_:GnKN4c
+# Workspace position: (x=1529, y=2220)
+# Code blocks in script: 36 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define yadayadayada (ya delay) (repeat)
+    repeat (arg(repeat)) times:
+        Switch Costume ("anim???9")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???10")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???7")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???8")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???11")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???12")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???7")
+        wait (arg(ya delay) / 2) seconds
+        Switch Costume ("anim???8")
+        wait (arg(ya delay) / 2) seconds

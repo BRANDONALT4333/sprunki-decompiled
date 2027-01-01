@@ -1,0 +1,15 @@
+# Target: Mr. Tree (Sprite)
+# Script 008 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: oJ
+# Workspace position: (x=569, y=327)
+# Code blocks in script: 12 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        same
+    if (arg(loop) = 2) then:
+        same

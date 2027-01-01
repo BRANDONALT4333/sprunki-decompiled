@@ -1,0 +1,47 @@
+# Target: Blue (Jevin) (Sprite)
+# Script 007 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: p+
+# Workspace position: (x=624, y=268)
+# Code blocks in script: 48 | body lines: 38
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim7")
+        wait (1.6) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim8")
+        wait (0.4) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim9")
+        wait (2) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim8")
+    if (arg(loop) = 2) then:
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim7")
+        wait (1.6) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("anim9")
+        wait (0.4) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim8")
+        wait (1.2) seconds
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim7")
+    if (arg(loop) = 3) then:
+        same again
+    if (arg(loop) = 4) then:
+        same again

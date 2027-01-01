@@ -1,0 +1,17 @@
+# Target: Tan (Tunner) (Sprite)
+# Script 017 | custom block definition
+# Entry: define anim whistle %s %s
+# Root Scratch block ID: 5,~_#{C/AYA0r7^2;dV}
+# Workspace position: (x=995, y=2165)
+# Code blocks in script: 18 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define anim whistle (costume) (loop)
+    Switch Costume (join("anim???", arg(costume)))
+    wait (0.1) seconds
+    repeat (arg(loop)) times:
+        Switch Costume (join("anim???", (arg(costume) + 1)))
+        wait (0) seconds
+        Switch Costume (join("anim???", (arg(costume) + 2)))
+        wait (0) seconds

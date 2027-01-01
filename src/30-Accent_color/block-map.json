@@ -1,0 +1,146 @@
+{
+  "target": "Accent color",
+  "target_index": 30,
+  "script_count": 5,
+  "scripts": {
+    "001_when_I_receive_Phase_2.scr": {
+      "path": "src/30-Accent_color/scripts/001_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "as+_mkQmi%dj*D9sQ{n:",
+      "line_blocks": {
+        "10": [
+          "as+_mkQmi%dj*D9sQ{n:"
+        ],
+        "11": [
+          "9i2E*f~TeXfno*}9UwbL"
+        ],
+        "12": [
+          "B4]b3nbp;|jz}vk{VZ0j",
+          "uO{8OI1HgBV+k:!x[S6z"
+        ],
+        "13": [
+          "2!_6y^V.:#_ej`_t;GzS"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_green_flag_clicked.scr": {
+      "path": "src/30-Accent_color/scripts/002_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "W^",
+      "line_blocks": {
+        "10": [
+          "W^"
+        ],
+        "11": [
+          "W_",
+          "lA"
+        ],
+        "12": [
+          "Cr"
+        ],
+        "13": [
+          "Cs"
+        ],
+        "14": [
+          "Ct"
+        ],
+        "15": [
+          "W`",
+          "lB"
+        ],
+        "16": [
+          "Cu",
+          "W}",
+          "bb"
+        ],
+        "17": [
+          "W{"
+        ],
+        "18": [
+          "bb"
+        ],
+        "19": [
+          "W|"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_settings.scr": {
+      "path": "src/30-Accent_color/scripts/003_when_I_receive_settings.scr",
+      "title": "when I receive settings",
+      "category": "broadcast hat",
+      "root_block_id": "W~",
+      "line_blocks": {
+        "10": [
+          "W~"
+        ],
+        "11": [
+          "Cv"
+        ],
+        "12": [
+          "Cw"
+        ],
+        "13": [
+          "Cx"
+        ],
+        "14": [
+          "Xa"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_this_sprite_clicked.scr": {
+      "path": "src/30-Accent_color/scripts/004_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "Xb",
+      "line_blocks": {
+        "10": [
+          "Xb"
+        ],
+        "11": [
+          "/k!ol=y/fYP,R/++(5v?",
+          "4=H@(h(c[)wmj#`AeMLM",
+          "Adlu:[}?2W8@K.{PVXgq",
+          "eFftlM;=]tF!)WN~;Gl4"
+        ],
+        "12": [
+          "Xc"
+        ],
+        "13": [
+          "(I(G#WNn0f/$!$PC@[cv",
+          "(V[5%L04I9sip4|=DuqK",
+          "aWG{B:HU=lP}h5Sfy[pA"
+        ],
+        "14": [
+          "l,vZPrL[s6?[gR8D8~r*"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_when_I_receive_close.scr": {
+      "path": "src/30-Accent_color/scripts/005_when_I_receive_close.scr",
+      "title": "when I receive close",
+      "category": "broadcast hat",
+      "root_block_id": "Xd",
+      "line_blocks": {
+        "10": [
+          "Xd"
+        ],
+        "11": [
+          "lC"
+        ],
+        "12": [
+          "Xf"
+        ],
+        "13": [
+          "Xe"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Target: Mr. Sun (Sprite)
+# Script 009 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: n_
+# Workspace position: (x=708, y=281)
+# Code blocks in script: 20 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        :D
+    if (arg(loop) = 2) then:
+        :D
+    if (arg(loop) = 3) then:
+        (o) (0.09)
+    if (arg(loop) = 4) then:
+        (o) (0.09)

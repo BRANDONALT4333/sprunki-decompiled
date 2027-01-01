@@ -1,0 +1,12 @@
+# Target: Mr. Tree (Sprite)
+# Script 003 | broadcast hat
+# Entry: when I receive Kill someone
+# Root Scratch block ID: lD4Irv]+0R2C#:nu;.Tj
+# Workspace position: (x=-442, y=15)
+# Code blocks in script: 4 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Kill someone"
+if (`Remove Polo` = `Polo Im On RN`) then:
+    go down

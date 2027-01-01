@@ -1,0 +1,27 @@
+# Target: gallery button (Sprite)
+# Script 004 | broadcast hat
+# Entry: when I receive start
+# Root Scratch block ID: @=7TJVKDwowQSrW+L._i
+# Workspace position: (x=557, y=416)
+# Code blocks in script: 20 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "start"
+show
+forever:
+    go to x=(-166) y=(153)
+    if (touching?(mouse-pointer)) then:
+        if (`Dark mode` = 0) then:
+            set brightness effect to (-5)
+        else:
+            set brightness effect to (5)
+    else:
+        set brightness effect to (0)
+    if (`Auto mode` = 1) then:
+        hide
+    else:
+        if (x position > 240) then:
+            hide
+        else:
+            show

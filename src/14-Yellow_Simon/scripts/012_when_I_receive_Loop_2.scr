@@ -1,0 +1,11 @@
+# Target: Yellow (Simon) (Sprite)
+# Script 012 | broadcast hat
+# Entry: when I receive Loop 2
+# Root Scratch block ID: Ir
+# Workspace position: (x=202, y=1335)
+# Code blocks in script: 2 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 2"
+loop stuff (2)

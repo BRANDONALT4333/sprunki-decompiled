@@ -1,0 +1,12 @@
+# Target: Red (Raddy) (Sprite)
+# Script 018 | custom block definition
+# Entry: define function
+# Root Scratch block ID: ,P2co4PSK}M]46L{Mp?`
+# Workspace position: (x=624, y=2250)
+# Code blocks in script: 4 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define function  # warp: run without screen refresh
+    set `Polo ded lol` to (`Polo Im On RN`[id:XsmRz6zE])
+    broadcast ("Remove polo function but not from the button, from just clicking on them like a normal human being")

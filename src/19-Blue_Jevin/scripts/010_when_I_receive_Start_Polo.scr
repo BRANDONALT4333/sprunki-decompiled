@@ -1,0 +1,34 @@
+# Target: Blue (Jevin) (Sprite)
+# Script 010 | broadcast hat
+# Entry: when I receive Start Polo
+# Root Scratch block ID: K)/KLZI0]]NN=a!RkY(s
+# Workspace position: (x=1534, y=676)
+# Code blocks in script: 36 | body lines: 25
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start Polo"
+forever:
+    if ((item(@Characters, 19) = 1) and (`MuteEnable`[id:KAc6v3EN] = 1)) then:
+        if (item(@("Enabled List"), `Polo Im On RN`[id:HVkhUnUC]) = 0) then:
+            set volume to (0) %
+            set brightness effect to (-35)
+            if (`Freeze Muted Polos?` = 1) then:
+                if (`phase` = 2) then:
+                    switch costume to ("idle2")
+                else:
+                    switch costume to ("idle")
+        else:
+            set brightness effect to (0)
+            set volume to (100) %
+    else:
+        set volume to (0) %
+        if (item(@("Enabled List"), `Polo Im On RN`[id:HVkhUnUC]) = 0) then:
+            set brightness effect to (-35)
+            if (`Freeze Muted Polos?` = 1) then:
+                if (`phase` = 2) then:
+                    switch costume to ("idle2")
+                else:
+                    switch costume to ("idle")
+        else:
+            set brightness effect to (0)

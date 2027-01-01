@@ -1,0 +1,22 @@
+# Target: Pink (Pinki) (Sprite)
+# Script 011 | custom block definition
+# Entry: define right
+# Root Scratch block ID: 15qXXwE%6MjWC:AB0p@o
+# Workspace position: (x=1446, y=694)
+# Code blocks in script: 14 | body lines: 13
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define right
+    Switch Costume ("anim???")
+    wait (0.1) seconds
+    Switch Costume ("anim???2")
+    wait (0.1) seconds
+    Switch Costume ("anim???3")
+    wait (1) seconds
+    Switch Costume ("anim???2")
+    wait (0.1) seconds
+    Switch Costume ("anim???")
+    wait (0.1) seconds
+    Switch Costume ("idle2")
+    wait (0.1) seconds

@@ -1,0 +1,21 @@
+# Target: gallery screen + button (Sprite)
+# Script 009 | custom block definition
+# Entry: define setup
+# Root Scratch block ID: ;RuGemZNZ*iv-xfWsRkw
+# Workspace position: (x=447, y=806)
+# Code blocks in script: 15 | body lines: 12
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define setup  # warp: run without screen refresh
+    set `allow key?` to (1)
+    go to x=(0) y=(0)
+    set `clone id` to (0)
+    switch costume to ("prev")
+    repeat (2) times:
+        change `clone id` by (1)
+        create clone of (myself)
+        next costume
+    switch costume to (`Dark mode`)
+    go backward (2) layers
+    set `clone id` to (0)

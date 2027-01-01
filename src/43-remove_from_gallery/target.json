@@ -1,0 +1,40 @@
+{
+  "isStage": false,
+  "name": "remove from gallery",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "susprunki",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "8e89a55f1acaee656feb243e8f8fa791",
+      "md5ext": "8e89a55f1acaee656feb243e8f8fa791.svg",
+      "rotationCenterX": 65.16005000000001,
+      "rotationCenterY": 133.61249
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 32,
+  "visible": false,
+  "x": 36,
+  "y": 28,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

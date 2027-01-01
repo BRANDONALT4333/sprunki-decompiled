@@ -1,0 +1,677 @@
+{
+  "target": "Silver (Clukr)",
+  "target_index": 3,
+  "script_count": 17,
+  "scripts": {
+    "001_when_I_receive_Kill_someone.scr": {
+      "path": "src/03-Silver_Clukr/scripts/001_when_I_receive_Kill_someone.scr",
+      "title": "when I receive Kill someone",
+      "category": "broadcast hat",
+      "root_block_id": "xkCE5?i{w;YrpO~F#m3R",
+      "line_blocks": {
+        "10": [
+          "xkCE5?i{w;YrpO~F#m3R"
+        ],
+        "11": [
+          "G9#g=oc[K8Vb#q=QKw6z",
+          "Oh?MPlG3P]R3?VK{17UC"
+        ],
+        "12": [
+          "=qMInd^q,B{4.fjis?_}"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Phase_2.scr": {
+      "path": "src/03-Silver_Clukr/scripts/002_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "jsBRa}?2HiG@,6dk(x*P",
+      "line_blocks": {
+        "10": [
+          "jsBRa}?2HiG@,6dk(x*P"
+        ],
+        "11": [
+          "!ZPrZhxq@X62K:im6w5E",
+          "1s.78(llD!P%Y6k#p/0@",
+          "~qLNgu]r|MnIsPie6z1]"
+        ],
+        "12": [
+          "HTAGZ3X}kgQ5DTP1TxzR"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_define_Stuff_arg.scr": {
+      "path": "src/03-Silver_Clukr/scripts/003_define_Stuff_arg.scr",
+      "title": "define Stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "O=KFctmB)`%4_KDQS[?R",
+      "line_blocks": {
+        "10": [
+          "O=KFctmB)`%4_KDQS[?R",
+          "Y!fGxFG;A7mX2PRam%A}"
+        ],
+        "11": [
+          "=MahYYVQmFJN1b,~eZ4s",
+          "Y!fGxFG;A7mX2PRam%A}",
+          "^wc{M4#Lp1#%|}{Lenuf",
+          "~:!1Q[E%#6x_ty%4l*di"
+        ],
+        "12": [
+          "/pY%1sBb#okjGeH(n:ww"
+        ],
+        "13": [
+          "91MQnZa_^s[kj^fNPQ]g"
+        ],
+        "14": [
+          "^wc{M4#Lp1#%|}{Lenuf"
+        ],
+        "15": [
+          "-B*H+zqy[Yrm4W1QpJ@w"
+        ],
+        "16": [
+          "Rq9!CigC4`U|xnMPEIz,"
+        ],
+        "17": [
+          "nd[5WM5fZK]~/xjEl!Zd",
+          "rlFqf,JicWBF;j7}tn0;"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "XuUQh942}#*IMgXl/SIp",
+        "feRu4j5^^4yRWZeX/Wfm"
+      ]
+    },
+    "004_when_green_flag_clicked.scr": {
+      "path": "src/03-Silver_Clukr/scripts/004_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "D2",
+      "line_blocks": {
+        "10": [
+          "D2"
+        ],
+        "11": [
+          "D3"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_define_Switch_Costume_arg.scr": {
+      "path": "src/03-Silver_Clukr/scripts/005_define_Switch_Costume_arg.scr",
+      "title": "define Switch Costume %s",
+      "category": "custom block definition",
+      "root_block_id": "DmZSKp[kUC{3gy6,o0Ny",
+      "line_blocks": {
+        "10": [
+          "DmZSKp[kUC{3gy6,o0Ny",
+          "Z2moP`4t*,pPVCu,l~q+"
+        ],
+        "11": [
+          "/aySk.IN[RLMKzTrW-)]",
+          "Z2moP`4t*,pPVCu,l~q+",
+          "fQ,LOcAT6bXh4W!a+)L5",
+          "sk~`Ku}yyy8/F6fd:t9p"
+        ],
+        "12": [
+          ")zuz+D)G0O_G!#TTx1We",
+          "@9/qvne9A]7|xoe,*z4j"
+        ],
+        "13": [
+          "/aySk.IN[RLMKzTrW-)]"
+        ],
+        "14": [
+          "B.|IW)iOZJlTaC(HU5{8",
+          "Y5x;%V!VAPrGqq#zNC8X"
+        ],
+        "15": [
+          "/jes%m=Ou}NUn)Q(ABb{",
+          "@2^T9OGgwa!bMEZ]i6Yg"
+        ],
+        "16": [
+          ";p5%D^M#-^`.-H4rR*QG",
+          "y$HtdK3@C$^n%M!vCU`e"
+        ],
+        "17": [
+          "/jes%m=Ou}NUn)Q(ABb{"
+        ],
+        "18": [
+          "P]h@#r}xnkGYa19r[oHV",
+          "V|;f3)hisSwODjG@)=uF"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "X?/IJW5!*9xm/JanFEu7",
+        "h,HVGk9D(ql.EZwM}9Cz"
+      ]
+    },
+    "006_when_I_receive_Start_Polo.scr": {
+      "path": "src/03-Silver_Clukr/scripts/006_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "D4",
+      "line_blocks": {
+        "10": [
+          "D4"
+        ],
+        "11": [
+          "D5",
+          "b0"
+        ],
+        "12": [
+          "f|0iaKodqwQ0U.C,s%Y7"
+        ],
+        "13": [
+          "QG]lhY%fUs0GJQ[u=#Z3"
+        ],
+        "14": [
+          "D6",
+          "x"
+        ],
+        "15": [
+          "mf"
+        ],
+        "16": [
+          "E$!CwaN*$YsxF-I7SZ4+",
+          "T+.5u52REw$UyqjGA1X4"
+        ],
+        "17": [
+          ")uv]t2eaP=KC6VedRmGb",
+          "W_V^{PQ/W#uCx]9{$3IK"
+        ],
+        "18": [
+          "T+.5u52REw$UyqjGA1X4"
+        ],
+        "19": [
+          "E#RL5n_Tf/-^v,vEX4O6",
+          "|-Gr5I81e2lw[~aY,Ifq"
+        ],
+        "20": [
+          "mg"
+        ],
+        "21": [
+          "D9",
+          "b2"
+        ],
+        "22": [
+          "mh"
+        ],
+        "23": [
+          "b3"
+        ],
+        "24": [
+          "D!"
+        ],
+        "25": [
+          "b4"
+        ],
+        "26": [
+          "D%"
+        ],
+        "27": [
+          "D#"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "D7"
+      ]
+    },
+    "007_define_play_loop_arg.scr": {
+      "path": "src/03-Silver_Clukr/scripts/007_define_play_loop_arg.scr",
+      "title": "define play loop %s",
+      "category": "custom block definition",
+      "root_block_id": "mi",
+      "line_blocks": {
+        "10": [
+          "mi",
+          "mk"
+        ],
+        "11": [
+          ")!q0zNUg7dZ-UxfDGZUf",
+          "6G58!DAIomZ9r:_14ufs",
+          "mk"
+        ],
+        "12": [
+          "9=O)o?[ev9v?8LEn*K5]",
+          "a%9U5c,;0Odps9+j-HgL",
+          "xIF+kale8}3ugrMG8K|X"
+        ],
+        "13": [
+          "`$K~0I|SM|gH*3[/}M*K"
+        ],
+        "14": [
+          "B59:K@X`-KRHJKI#L|Ko",
+          "e{vzTX5UZJhnNg0YRHqt",
+          "nocH)tl~b%QjOs?js[f7"
+        ],
+        "15": [
+          "Y2.k/{a;:cMszS[Q^_5Z"
+        ],
+        "16": [
+          "!4?i0Kq{56}`2rX?2J@8",
+          "DkldN+RRpUY=8IFJ|;9o",
+          "N-z|j9nt30j=]VMJl-6Y"
+        ],
+        "17": [
+          "pJa!KrjL-P]{s9D,!.{d"
+        ],
+        "18": [
+          "R=P@b{N`9nT!R~nu;G?V",
+          "VM_eW|r9@Qwmo0yRhm;Y",
+          "wvZ;1nAv%OW5?MbOGMQn"
+        ],
+        "19": [
+          "!|1=kWBGE6k#5[q3z!2R"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "D("
+      ]
+    },
+    "008_define_same.scr": {
+      "path": "src/03-Silver_Clukr/scripts/008_define_same.scr",
+      "title": "define same",
+      "category": "custom block definition",
+      "root_block_id": "f[v{F4.7j7$yTl{{wa.^",
+      "line_blocks": {
+        "10": [
+          "f[v{F4.7j7$yTl{{wa.^",
+          "j.}j/nL]Jjnu;S-qI!xN"
+        ],
+        "11": [
+          "/fBW|`^/3?_=q8Z!zqmL",
+          "j.}j/nL]Jjnu;S-qI!xN"
+        ],
+        "12": [
+          ")%$6O+=MztWj,~ZK70X^"
+        ],
+        "13": [
+          "vsfy5S;WXg.G%zr,KzVX"
+        ],
+        "14": [
+          "`b!H.OG0ea^5kPozld|4"
+        ],
+        "15": [
+          "]A7XeG/5ga0-!tw,gh*X"
+        ],
+        "16": [
+          "(PK;2[UrJj.7Y^F`Xf%b"
+        ],
+        "17": [
+          "A8zeMHyA0Xk,f7jz{SGX"
+        ],
+        "18": [
+          "}jZ._h~AM(#Yuus~Z#?L"
+        ],
+        "19": [
+          "4c`cW)f-#Y.*5[B=jBTV"
+        ],
+        "20": [
+          "A?heQ$pTgsjr/FwN+$9:"
+        ],
+        "21": [
+          ";KmCR:v(=!3FR8Mwh1xi"
+        ],
+        "22": [
+          "gh`SH^pf8?g36SHPf,`!"
+        ],
+        "23": [
+          "n,f`Hb.Pf`$C$g(rx]`S"
+        ],
+        "24": [
+          "ul.rWV4,S~hk}5^|{XmJ"
+        ],
+        "25": [
+          "0tnoREBh(ArA=[|:=,f;"
+        ],
+        "26": [
+          "26b|fBc[|4sEw9b(I0Lb"
+        ],
+        "27": [
+          "Lh)8#ZF;gzwq!21NeAO7"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_when_I_receive_Start_Polo.scr": {
+      "path": "src/03-Silver_Clukr/scripts/009_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "zdK5}co|_yzIH+/0eV7n",
+      "line_blocks": {
+        "10": [
+          "zdK5}co|_yzIH+/0eV7n"
+        ],
+        "11": [
+          "nw5uI|6T~|{pOwBrz-Eq"
+        ],
+        "12": [
+          "!y;o+IwR=d,-B#S%w([h",
+          "_tEnLD!k[Np|E,^i*8+T",
+          "gijD78_8k*yfae}]`M7N",
+          "h3U+3Ra[y^56S~+#+.yA",
+          "wATw1UmtkrmrF}tO`rnq"
+        ],
+        "13": [
+          "!E}I12r_}]ky2@m{E]~G",
+          "?Y.qI]~L2j{?b;.1KryO",
+          "G(Nz:Iol/jkxwKX(i/J("
+        ],
+        "14": [
+          "h?udtAagq(u-h)PyGZ1R"
+        ],
+        "15": [
+          "uVW{Cr|@|ZE}tJR~xx#)"
+        ],
+        "16": [
+          "aOd5aDs3:~(EaHmA:Zf-",
+          "q0L!pNYaT!`5%W+P~U24"
+        ],
+        "17": [
+          "()LtCKg*u4LnRd43C2Pf",
+          "ILlLe:mt%xzF8$!){+lp"
+        ],
+        "18": [
+          "ho-DZ*Hz;+L1_3V1=7K;",
+          "|M~wEdB*l3Lh(6CHAqDX"
+        ],
+        "19": [
+          "ILlLe:mt%xzF8$!){+lp"
+        ],
+        "20": [
+          "1cP%Redg/vdOm7%xKqY*",
+          "XQ8bmSJqwTbuP7nTI{N8"
+        ],
+        "21": [
+          "G(Nz:Iol/jkxwKX(i/J("
+        ],
+        "22": [
+          "ZTq*@|a}c0-L]*-R}2^6"
+        ],
+        "23": [
+          "jeSVjWyoWp{i2A6rCOKX"
+        ],
+        "24": [
+          "_tEnLD!k[Np|E,^i*8+T"
+        ],
+        "25": [
+          "=l3hl`e+t8o5~KW:lIC%"
+        ],
+        "26": [
+          "9rF/?gu^!kI=U/oPiLq1",
+          "A~_N|L{d`cIT]r5ipBCm",
+          "}WxlR4Gg5;kwRN{O,.Gg"
+        ],
+        "27": [
+          "pH(TNEuZ;ORtSQ=G5?n}"
+        ],
+        "28": [
+          "3f6OJv%3%=7`=d(v6kOu",
+          "XNLNSfkC$95Uac$gnCfo"
+        ],
+        "29": [
+          ",^vq9J.71@R`b(-JvB}G",
+          "RrK0?(:Wt9Jr9X?|q)qj"
+        ],
+        "30": [
+          "-uR)zzpD)MO2;=ZJXE(l",
+          "z5A_Req)~;6d9;{t9?E~"
+        ],
+        "31": [
+          "RrK0?(:Wt9Jr9X?|q)qj"
+        ],
+        "32": [
+          "maHpk,5dtO]WupB[2}6{",
+          "sBP{:xmf2-.b-R4F^6l("
+        ],
+        "33": [
+          "}WxlR4Gg5;kwRN{O,.Gg"
+        ],
+        "34": [
+          "(3F?K(A}Vama%kp30P5X"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_define_function.scr": {
+      "path": "src/03-Silver_Clukr/scripts/010_define_function.scr",
+      "title": "define function",
+      "category": "custom block definition",
+      "root_block_id": "HGY428{c*WuRq0b)B@Xp",
+      "line_blocks": {
+        "10": [
+          "GA}hm`v#{KV|t,i_g0~i",
+          "HGY428{c*WuRq0b)B@Xp"
+        ],
+        "11": [
+          "F;*_7})xb~9XPTt8E+:Y",
+          "GA}hm`v#{KV|t,i_g0~i"
+        ],
+        "12": [
+          "IvXfG;`4lB{SqyVT;rYT"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_define_loop_stuff_arg.scr": {
+      "path": "src/03-Silver_Clukr/scripts/011_define_loop_stuff_arg.scr",
+      "title": "define loop stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "_Z?|Xzv4DLx+,)ToU}Oi",
+      "line_blocks": {
+        "10": [
+          "Per~Ou;p878;{bQK,zai",
+          "_Z?|Xzv4DLx+,)ToU}Oi"
+        ],
+        "11": [
+          "M};wGe+:]qq)WUj9c!)t",
+          "Per~Ou;p878;{bQK,zai",
+          "ovo`cst@YUjzde:W}%J3",
+          "qrTyMx*a4zfZ{-phQ#h4"
+        ],
+        "12": [
+          "G%+I[^=wP@RJPMD{Fadt"
+        ],
+        "13": [
+          "3TQ!:9kVHxRE54W6?g%:",
+          "yV_iq3gICwtOUbgY2d6L"
+        ],
+        "14": [
+          "!uwb,EoX/9tI;q9X3n`I",
+          "[+(2-fL-Yx_W|pxD~0Mx",
+          "p0Ea0NL=sOYuw^htE^]O"
+        ],
+        "15": [
+          "3TQ!:9kVHxRE54W6?g%:"
+        ],
+        "16": [
+          "z^#iYWPoZHd_+k+D1i6G",
+          "{P#`*o-)?wJE.Mb.FXzp"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "Y{JnnZ%|^3.bl9=e;%`}"
+      ]
+    },
+    "012_define_knock_knock.scr": {
+      "path": "src/03-Silver_Clukr/scripts/012_define_knock_knock.scr",
+      "title": "define knock knock",
+      "category": "custom block definition",
+      "root_block_id": "ZZCmu|NuNkhOHY:R7tJV",
+      "line_blocks": {
+        "10": [
+          "ZZCmu|NuNkhOHY:R7tJV",
+          "dRTvm#J8r8mLm!4yWZ0#"
+        ],
+        "11": [
+          "dRTvm#J8r8mLm!4yWZ0#",
+          "u)-0G:1F6/3`oE1S:N|-"
+        ],
+        "12": [
+          "#h9%iPVA8[7i:fv|z%GH"
+        ],
+        "13": [
+          "y)Di=1z}cV;sw8#;Mw7K"
+        ],
+        "14": [
+          "%z}I0[4$iqdQsMGH%4W~"
+        ],
+        "15": [
+          ":Q_Gej3~5^kGGOG:tAMj"
+        ],
+        "16": [
+          "aY.bT9|u^$NoW0NO,%^c"
+        ],
+        "17": [
+          "t}bXMN6M9%5jSPn#oaB)"
+        ],
+        "18": [
+          "uD^)|LjAV{^-iKk=X%3?"
+        ],
+        "19": [
+          "}%3[xZLHGGNJLU8PI:=x"
+        ],
+        "20": [
+          "5V;,w[=~M|Z:wIT3Cz(f"
+        ],
+        "21": [
+          ".}I/*6`mn/@4Y+lTjT7y"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_when_I_receive_Loop_2.scr": {
+      "path": "src/03-Silver_Clukr/scripts/013_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "D[",
+      "line_blocks": {
+        "10": [
+          "D["
+        ],
+        "11": [
+          ")^lioRelKaTM)-fU6xu."
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_when_I_receive_Loop_1.scr": {
+      "path": "src/03-Silver_Clukr/scripts/014_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "D=",
+      "line_blocks": {
+        "10": [
+          "D="
+        ],
+        "11": [
+          "i%STO8,~E`x9SER]{GPL"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_when_I_receive_Restart.scr": {
+      "path": "src/03-Silver_Clukr/scripts/015_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "D/",
+      "line_blocks": {
+        "10": [
+          "D/"
+        ],
+        "11": [
+          "D;",
+          "b6",
+          "mo"
+        ],
+        "12": [
+          "D:"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "016_when_this_sprite_clicked.scr": {
+      "path": "src/03-Silver_Clukr/scripts/016_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "D-",
+      "line_blocks": {
+        "10": [
+          "D-"
+        ],
+        "11": [
+          "D."
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "017_define_go_down.scr": {
+      "path": "src/03-Silver_Clukr/scripts/017_define_go_down.scr",
+      "title": "define go down",
+      "category": "custom block definition",
+      "root_block_id": "mr",
+      "line_blocks": {
+        "10": [
+          "D_",
+          "mr"
+        ],
+        "11": [
+          "7?LG@*24[Rmr/R(CXXG|",
+          "D_"
+        ],
+        "12": [
+          "D`",
+          "D{",
+          "b9",
+          "z"
+        ],
+        "13": [
+          "D|",
+          "mt",
+          "mu"
+        ],
+        "14": [
+          "ms"
+        ],
+        "15": [
+          "Zq4F{9GqOV*N=v3xB6*,",
+          "h]Ng=T;!7]B|FG?{w)I+"
+        ],
+        "16": [
+          "Q)L_)7Ug{btATU1nui12",
+          "x3*tI^w$E!L(;Bp6=^+`"
+        ],
+        "17": [
+          "Zq4F{9GqOV*N=v3xB6*,"
+        ],
+        "18": [
+          ",s+,-y42@By~F]@}O8XD",
+          "kVj]aOOX6=5-TLKa/k9!"
+        ],
+        "19": [
+          "mv"
+        ],
+        "20": [
+          "mw"
+        ],
+        "21": [
+          "mx"
+        ],
+        "22": [
+          "b#"
+        ],
+        "23": [
+          "my"
+        ],
+        "24": [
+          "Ea"
+        ],
+        "25": [
+          "D~"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Target: Gray (Gray) (Sprite)
+# Script 005 | broadcast hat
+# Entry: when I receive Phase 2
+# Root Scratch block ID: T4p!HG0|[!xrndU:E8)`
+# Workspace position: (x=44, y=44)
+# Code blocks in script: 5 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Phase 2"
+if (touching?("Bars")) then:
+    go down

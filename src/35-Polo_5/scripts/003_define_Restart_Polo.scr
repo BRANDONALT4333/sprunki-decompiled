@@ -1,0 +1,35 @@
+# Target: Polo 5 (Sprite)
+# Script 003 | custom block definition
+# Entry: define Restart Polo
+# Root Scratch block ID: x(
+# Workspace position: (x=280, y=890)
+# Code blocks in script: 44 | body lines: 26
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Restart Polo
+    go to x=(65) y=(-100)
+    if (`phase` = 2) then:
+        switch costume to ("13")
+    else:
+        switch costume to ("0")
+    set size to (55) %
+    set ghost effect to (0)
+    show
+    Go up
+    repeat until (`Is active?` = 1):
+        if ((touching?(mouse-pointer) and (mouse y > -45)) and (mouse down? and (`Icon taken?` = 1))) then:
+            if (`phase` = 2) then:
+                switch costume to ("14")
+            else:
+                switch costume to ("1")
+        else:
+            if (`Animation playing` = 0) then:
+                if (`phase` = 2) then:
+                    switch costume to ("13")
+                else:
+                    switch costume to ("0")
+    set ghost effect to (100)
+    wait until (`Is active?` = 0)
+    wait (0.3) seconds
+    Restart Polo

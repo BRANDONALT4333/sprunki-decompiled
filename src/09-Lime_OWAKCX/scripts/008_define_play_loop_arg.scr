@@ -1,0 +1,57 @@
+# Target: Lime (OWAKCX) (Sprite)
+# Script 008 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: nP
+# Workspace position: (x=563, y=255)
+# Code blocks in script: 58 | body lines: 48
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.1) seconds
+        Switch Costume ("anim3")
+        wait (2) seconds
+        Switch Costume ("anim4")
+        wait (0.1) seconds
+        Switch Costume ("anim5")
+        wait (0.1) seconds
+        Switch Costume ("idle")
+        wait (0.1) seconds
+    if (arg(loop) = 2) then:
+        Switch Costume ("idle")
+        wait (3.6) seconds
+        Switch Costume ("anim6")
+        wait (0.2) seconds
+        Switch Costume ("anim7")
+        wait (0.2) seconds
+        Switch Costume ("anim8")
+        wait (0.2) seconds
+        Switch Costume ("anim9")
+        wait (0.2) seconds
+        Switch Costume ("anim10")
+    if (arg(loop) = 3) then:
+        twitchin (1)
+        twitchin (2)
+        twitchin (3)
+        twitchin (4)
+        twitchin (5)
+        twitchin (6)
+        twitchin (7)
+        twitchin (8)
+        repeat (4) times:
+            Switch Costume ("anim???9")
+            wait (0) seconds
+            Switch Costume ("idle2")
+            wait (0) seconds
+        repeat (4) times:
+            Switch Costume ("anim???10")
+            wait (0) seconds
+            Switch Costume ("idle2")
+            wait (0) seconds
+    if (arg(loop) = 4) then:
+        Switch Costume ("idle2")

@@ -1,0 +1,43 @@
+# Target: Mute Buttons (Sprite)
+# Script 006 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: Ov+M)Gb$Fd=d3lP^cWcL
+# Workspace position: (x=33, y=1478)
+# Code blocks in script: 98 | body lines: 34
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Button Functionality
+# Scratch note: Button Functionality
+when I start as a clone
+# Scratch note: Mute functionality
+# Scratch note: Mute button functionality
+if (costume number = 2) then:
+    forever:
+        wait until ((distance_to(mouse-pointer) < 8) and (not mouse down?))
+        wait until (mouse down? or (not (distance_to(mouse-pointer) < 8)))
+        if (mouse down? and ((`Window` = 0) and (item(@Polos, `Buttons Numba`) = 1))) then:
+            if (item(@("Enabled List"), `Buttons Numba`) = 1) then:
+                replace item (`Buttons Numba`) of @("Enabled List") with (0)
+            else:
+                replace item (`Buttons Numba`) of @("Enabled List") with (1)
+else:
+    # Scratch note: Solo button functionality
+    if (costume number = 3) then:
+        forever:
+            wait until ((distance_to(mouse-pointer) < 8) and (not mouse down?))
+            wait until (mouse down? or (not (distance_to(mouse-pointer) < 8)))
+            if (mouse down? and ((`Window` = 0) and (item(@Polos, `Buttons Numba`) = 1))) then:
+                Solo Function
+    else:
+        # Scratch note: Remove button functionality
+        if (costume number = 4) then:
+            forever:
+                wait until ((distance_to(mouse-pointer) < 8) and (not mouse down?))
+                wait until (mouse down? or (not (distance_to(mouse-pointer) < 8)))
+                if (mouse down? and ((`Window` = 0) and (item(@Polos, `Buttons Numba`) = 1))) then:
+                    if (timer > (`Delay` - 1)) then:
+                        wait until ((timer > (`Delay` - .01)) or ((timer > 0) and (timer < 1)))
+                        Remove Function
+                    else:
+                        Remove Function

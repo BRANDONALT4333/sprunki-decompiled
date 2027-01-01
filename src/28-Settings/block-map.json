@@ -1,0 +1,85 @@
+{
+  "target": "Settings",
+  "target_index": 28,
+  "script_count": 3,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/28-Settings/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "WZ",
+      "line_blocks": {
+        "10": [
+          "WZ"
+        ],
+        "11": [
+          "B]"
+        ],
+        "12": [
+          "B^"
+        ],
+        "13": [
+          "B_"
+        ],
+        "14": [
+          "B`"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_settings.scr": {
+      "path": "src/28-Settings/scripts/002_when_I_receive_settings.scr",
+      "title": "when I receive settings",
+      "category": "broadcast hat",
+      "root_block_id": "W1",
+      "line_blocks": {
+        "10": [
+          "W1"
+        ],
+        "11": [
+          "B{"
+        ],
+        "12": [
+          "B|"
+        ],
+        "13": [
+          "B}"
+        ],
+        "14": [
+          "B~"
+        ],
+        "15": [
+          "Ca"
+        ],
+        "16": [
+          "W2"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_close.scr": {
+      "path": "src/28-Settings/scripts/003_when_I_receive_close.scr",
+      "title": "when I receive close",
+      "category": "broadcast hat",
+      "root_block_id": "W3",
+      "line_blocks": {
+        "10": [
+          "W3"
+        ],
+        "11": [
+          "Cb"
+        ],
+        "12": [
+          "lv"
+        ],
+        "13": [
+          "W5"
+        ],
+        "14": [
+          "W4"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

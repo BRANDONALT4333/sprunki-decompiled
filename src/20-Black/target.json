@@ -1,0 +1,62 @@
+{
+  "isStage": false,
+  "name": "Black?",
+  "variables": {
+    "-c6?9Gd9AH1!zq#ka/J=": [
+      "Graphics",
+      -40
+    ],
+    "iY@x:9-akvVBr3xjgzNR": [
+      "Polo Im On RN",
+      "6"
+    ],
+    "nB)AW_-*E{9{N7gSr{x6": [
+      "MuteEnable",
+      "0"
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "idle",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "08bc20f75cb5b089296dc66c5418096c",
+      "md5ext": "08bc20f75cb5b089296dc66c5418096c.svg",
+      "rotationCenterX": 65.159985,
+      "rotationCenterY": 133.61248999999995
+    }
+  ],
+  "sounds": [
+    {
+      "name": "creepy1",
+      "assetId": "3b725f348a5b90f2190ff1c50709f1cd",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 572708,
+      "md5ext": "3b725f348a5b90f2190ff1c50709f1cd.wav"
+    },
+    {
+      "name": "creepy2",
+      "assetId": "f064ef28df9cde45030240be85bb9c0d",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 573693,
+      "md5ext": "f064ef28df9cde45030240be85bb9c0d.wav"
+    }
+  ],
+  "volume": 0,
+  "layerOrder": 27,
+  "visible": false,
+  "x": 130,
+  "y": -214.155456596781,
+  "size": 55.00000000000001,
+  "direction": 89.5599898453753,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

@@ -1,0 +1,87 @@
+# Target: White (Wenda) (Sprite)
+# Script 015 | custom block definition
+# Entry: define crazy %s
+# Root Scratch block ID: HQVB53I9{^u.XXg%ZFKX
+# Workspace position: (x=832, y=1373)
+# Code blocks in script: 113 | body lines: 78
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define crazy (delay)
+    Switch Costume ("anim???")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???2")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???3")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???4")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???5")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???6")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???3")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???4")
+    wait (arg(delay)) seconds
+    yadayadayada (arg(delay) + -0.005) (2)
+    Switch Costume ("anim???5")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???6")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???3")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???4")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???2")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???3")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???4")
+    wait (arg(delay)) seconds
+    yadayadayada (arg(delay) + 0) (2)
+    Switch Costume ("anim???")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???2")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???2")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???3")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???4")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???5")
+    wait (arg(delay)) seconds
+    Switch Costume ("anim???6")
+    wait (arg(delay)) seconds
+    repeat (2) times:
+        Switch Costume ("anim???")
+        wait (arg(delay)) seconds
+        Switch Costume ("anim???2")
+        wait (arg(delay)) seconds
+        Switch Costume ("anim???5")
+        wait (arg(delay)) seconds
+        Switch Costume ("anim???6")
+        wait (arg(delay)) seconds
+    yadayadayada (arg(delay) + -0.005) (3)
+    repeat (2) times:
+        Switch Costume ("anim???")
+        wait (0) seconds
+        Switch Costume ("anim???8")
+        wait (0) seconds
+        Switch Costume ("anim???5")
+        wait (0) seconds
+        Switch Costume ("anim???8")
+        wait (0) seconds
+        Switch Costume ("anim???9")
+        wait (0) seconds
+        Switch Costume ("anim???8")
+        wait (0) seconds
+        Switch Costume ("anim???11")
+        wait (0) seconds
+        Switch Costume ("anim???8")
+        wait (0) seconds

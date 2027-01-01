@@ -1,0 +1,49 @@
+{
+  "isStage": false,
+  "name": "Settings",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 1,
+  "costumes": [
+    {
+      "name": "0",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "74edf7c79b8280da826241fcd45eed3a",
+      "md5ext": "74edf7c79b8280da826241fcd45eed3a.svg",
+      "rotationCenterX": 245.5,
+      "rotationCenterY": 185.5
+    },
+    {
+      "name": "1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "bbf753c391a601ca9af4e6946adf7b60",
+      "md5ext": "bbf753c391a601ca9af4e6946adf7b60.svg",
+      "rotationCenterX": 245.5,
+      "rotationCenterY": 185.5
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 41,
+  "visible": false,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

@@ -1,0 +1,722 @@
+{
+  "target": "Red (Raddy)",
+  "target_index": 2,
+  "script_count": 18,
+  "scripts": {
+    "001_define_Switch_Costume_arg.scr": {
+      "path": "src/02-Red_Raddy/scripts/001_define_Switch_Costume_arg.scr",
+      "title": "define Switch Costume %s",
+      "category": "custom block definition",
+      "root_block_id": "(e4~zjaCSxi(8|k`zYBP",
+      "line_blocks": {
+        "10": [
+          "(e4~zjaCSxi(8|k`zYBP",
+          "/PN@(aO45dj{NYKH/%Pd"
+        ],
+        "11": [
+          "/PN@(aO45dj{NYKH/%Pd",
+          "D!uEI;1`Q^scB()]cbv9",
+          "Tri0nvI`5}S,(a0Z:3sm",
+          "dhuzSdj6-Fmb(ixv%3vT"
+        ],
+        "12": [
+          "UFnX8BLCf,^t7HT+r=Q|",
+          "m[MxUX7dC=]yS-n)d33)"
+        ],
+        "13": [
+          "D!uEI;1`Q^scB()]cbv9"
+        ],
+        "14": [
+          "/3Ze_$u$z/v.mumIB=,S",
+          "@{W`lqw@^;}|EOMpH!#x"
+        ],
+        "15": [
+          "$E*X=u0[E}YE+B)a/=KU",
+          "R9ptotm}tk+adWGE[=T]"
+        ],
+        "16": [
+          "NH;fj*B+Isk^ha#WMu+9",
+          "sSxr%2`7u{ihW/v7Gyy9"
+        ],
+        "17": [
+          "$E*X=u0[E}YE+B)a/=KU"
+        ],
+        "18": [
+          "E(9]#=,qyQ`AX4P(J?=N",
+          "Isz0Wqh0o_^;P{/uZn!)"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "F|m]RDohYQ{8;|oEB},n",
+        "{|vW8#=JyM^];-3uY/!:"
+      ]
+    },
+    "002_define_Stuff_arg.scr": {
+      "path": "src/02-Red_Raddy/scripts/002_define_Stuff_arg.scr",
+      "title": "define Stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "T6qFFaNa-5}|i@PV5+!(",
+      "line_blocks": {
+        "10": [
+          "T6qFFaNa-5}|i@PV5+!(",
+          "w{ou%!,-B1qT6{C?6wix"
+        ],
+        "11": [
+          "Dm]+~N+I#CWA7//Oqgwi",
+          "Tx)r`;E}Ykt#3Lj}FIT!",
+          "jP)6_kH@Mrooj:68Be-U",
+          "w{ou%!,-B1qT6{C?6wix"
+        ],
+        "12": [
+          "7:Aet4SKJa_hW/[md{SN"
+        ],
+        "13": [
+          "nWOKr1Bq])b.7wIYXX@5"
+        ],
+        "14": [
+          "Dm]+~N+I#CWA7//Oqgwi"
+        ],
+        "15": [
+          "/WEXHwK=Hy^9*}J]t6|,"
+        ],
+        "16": [
+          "_ARRnuM(bwfqZm]Se}!e"
+        ],
+        "17": [
+          "R}cV9[+bAk[bS[zq,%`e",
+          "[JR4pdyPG|w^ByBcVtka"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "+!U]@LdQz3{7sZnn_3%k",
+        "^IB:LeP5TUO^jzUh?Y6("
+      ]
+    },
+    "003_when_I_receive_Kill_someone.scr": {
+      "path": "src/02-Red_Raddy/scripts/003_when_I_receive_Kill_someone.scr",
+      "title": "when I receive Kill someone",
+      "category": "broadcast hat",
+      "root_block_id": ".?)hEg24wVBPB:;KDb#K",
+      "line_blocks": {
+        "10": [
+          ".?)hEg24wVBPB:;KDb#K"
+        ],
+        "11": [
+          "S2+?_KvS_~M*x(F=[Vn@",
+          "^My]K:1{S:skQu-3rD`_"
+        ],
+        "12": [
+          ".G+|.k-}Cv(QI.d9)V~U"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_I_receive_Phase_2.scr": {
+      "path": "src/02-Red_Raddy/scripts/004_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "SyheG|#^/a{*O`SW6Bp1",
+      "line_blocks": {
+        "10": [
+          "SyheG|#^/a{*O`SW6Bp1"
+        ],
+        "11": [
+          "%[|_j|]!?JIrD?g15p|M",
+          "5xlajgB0OJGD{zK%{goE",
+          "}(0bU#jiHq-sYPJIU~?!"
+        ],
+        "12": [
+          "S.)+u:nZ_uoQvu=g_}%L"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_when_green_flag_clicked.scr": {
+      "path": "src/02-Red_Raddy/scripts/005_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "Du",
+      "line_blocks": {
+        "10": [
+          "Du"
+        ],
+        "11": [
+          "Dv"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "006_when_I_receive_Start_Polo.scr": {
+      "path": "src/02-Red_Raddy/scripts/006_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "Dw",
+      "line_blocks": {
+        "10": [
+          "Dw"
+        ],
+        "11": [
+          "Dx",
+          "bO"
+        ],
+        "12": [
+          "P2~uyk1e+ol;1WUf%Do)"
+        ],
+        "13": [
+          "q6`Q(3ta.G,SQ`0T4K;P"
+        ],
+        "14": [
+          "Dy",
+          "u"
+        ],
+        "15": [
+          "l/"
+        ],
+        "16": [
+          "2$Nr(vdR7Js6D6j/5G-4",
+          "[8U|ab~Na+2@^J`cj[XA"
+        ],
+        "17": [
+          "c~A?aBd~B6jN=7ElR$1U",
+          "i%xVzL|(kdWADl(u-(iW"
+        ],
+        "18": [
+          "[8U|ab~Na+2@^J`cj[XA"
+        ],
+        "19": [
+          "#_WdCG.ZYkNT3s57xvzV",
+          ".f[!ZC~#Xbh%xg?j?uM8"
+        ],
+        "20": [
+          "l:"
+        ],
+        "21": [
+          "DB",
+          "bQ"
+        ],
+        "22": [
+          "l;"
+        ],
+        "23": [
+          "bR"
+        ],
+        "24": [
+          "DC"
+        ],
+        "25": [
+          "bS"
+        ],
+        "26": [
+          "DE"
+        ],
+        "27": [
+          "DD"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "Dz"
+      ]
+    },
+    "007_define_same.scr": {
+      "path": "src/02-Red_Raddy/scripts/007_define_same.scr",
+      "title": "define same",
+      "category": "custom block definition",
+      "root_block_id": "Vv`Oa1HednO9}@@oB|e|",
+      "line_blocks": {
+        "10": [
+          ":iWobcJjS)@$s.xCC_vM",
+          "Vv`Oa1HednO9}@@oB|e|"
+        ],
+        "11": [
+          ":iWobcJjS)@$s.xCC_vM",
+          "=[T{nTfg^Jb_xq,Flz#,"
+        ],
+        "12": [
+          "O{2W:eEsf@6fvB[+3TKo"
+        ],
+        "13": [
+          "/@aJxPEtxMm1~/ri^JIA"
+        ],
+        "14": [
+          "24!U@Q)mO[6|06N;(299"
+        ],
+        "15": [
+          "dr7s0OE#@TCaiwcA=Sfi"
+        ],
+        "16": [
+          "5Vx1s#VEK0Z*];_%@7%d"
+        ],
+        "17": [
+          "Q3n`%^b2bPh@aX.99FS+"
+        ],
+        "18": [
+          "Rt|G?r,(lP8(g.u4,m?6"
+        ],
+        "19": [
+          "g(YhT2n9^9qLCRGDquh$"
+        ],
+        "20": [
+          "=%sq(sVr9[=+9nP7i@h|"
+        ],
+        "21": [
+          "e107??|.dwp4{(:A/;J1"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "008_define_play_loop_arg.scr": {
+      "path": "src/02-Red_Raddy/scripts/008_define_play_loop_arg.scr",
+      "title": "define play loop %s",
+      "category": "custom block definition",
+      "root_block_id": "l=",
+      "line_blocks": {
+        "10": [
+          "l=",
+          "l@"
+        ],
+        "11": [
+          "NxU7Yv|9[cZzziciqU(!",
+          "iTJEcU/:HXssdlvCK;Xy",
+          "l@"
+        ],
+        "12": [
+          "Ma2S%QK,*Ez6^9-^zy5B",
+          "U5(nu]?7;G0psmi=gu*.",
+          "b|7H444hOl=Yw/wNI{aa"
+        ],
+        "13": [
+          "5l/9^M.!2(rw5:E^:)8_"
+        ],
+        "14": [
+          "Jec;[(nDH9:RM*~)a/.5",
+          "lF[:/](X,Bg(uFEPIMn}",
+          "m]m_,PdqO78.^)9?W^9A"
+        ],
+        "15": [
+          ",y5lh088H94Bu5!dkA0}"
+        ],
+        "16": [
+          "1`xh!sdYSs5mX/)8VldE",
+          "P=C]a$(W[%=k.0s!Dp3p",
+          "duOJGO4Ti;[Hf6G.S[Ma"
+        ],
+        "17": [
+          "CM.?]SAnh*}77^RlsU3*"
+        ],
+        "18": [
+          "Q:}I8GvIqkX7KqKVJIPP",
+          "dp3sF0APxDvxm#1yt/(p",
+          "~%Jm=vdIMrC~IJ)M[vKO"
+        ],
+        "19": [
+          "LpPNoA#54^J`}QLjmvSV"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "DF"
+      ]
+    },
+    "009_define_pssh.scr": {
+      "path": "src/02-Red_Raddy/scripts/009_define_pssh.scr",
+      "title": "define pssh",
+      "category": "custom block definition",
+      "root_block_id": "Lzguhg^k)8*Oa;pj1T2n",
+      "line_blocks": {
+        "10": [
+          "7vqbXuZ:C/sEH)f[;TMK",
+          "Lzguhg^k)8*Oa;pj1T2n"
+        ],
+        "11": [
+          "7vqbXuZ:C/sEH)f[;TMK",
+          "[=qFgP*nZH/61y:I6fN-"
+        ],
+        "12": [
+          "z6zE#.NzY+.3o$bCjZ+7"
+        ],
+        "13": [
+          "MG%NEVfhQkr{2VHF/Su`"
+        ],
+        "14": [
+          "WP1Mu8#t=@#Y[c/daTL1"
+        ],
+        "15": [
+          "5f:N_Suh:}-(wO?U7BxS"
+        ],
+        "16": [
+          "1gUQR3lsJa[afQlxje|m"
+        ],
+        "17": [
+          "v2z%e~Wrd,X{EYi*=m-!"
+        ],
+        "18": [
+          "*sg%i!{2iT9nSDXc,;Ea"
+        ],
+        "19": [
+          "(,TtsUne`~?LANC0G!@y"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_when_I_receive_Start_Polo.scr": {
+      "path": "src/02-Red_Raddy/scripts/010_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "MWA%{7.+CP(#Hm*aP7R5",
+      "line_blocks": {
+        "10": [
+          "MWA%{7.+CP(#Hm*aP7R5"
+        ],
+        "11": [
+          "=kNzPCK8-W{;BJggZnOd"
+        ],
+        "12": [
+          "=J+~_JY6QX++{Dwo?R},",
+          "@SE3:6I2DX!~WJ.:,HeV",
+          "[G[~B(I57L.z`9/_6wEF",
+          "[en^*isCBPctZ{__2{.r",
+          "^+y;n`@1nC_}xq-):?WZ"
+        ],
+        "13": [
+          "37=Hg5OQwEP5j5j1{PE2",
+          "Ig3SzNqah2bF4Up0bIFj",
+          "QPG,gVV5uXk@_pcs=9%D"
+        ],
+        "14": [
+          "eaD/_F?;)`wF)i#Q8{W2"
+        ],
+        "15": [
+          "P*DUZZA)Y3kVS:Px6@Tc"
+        ],
+        "16": [
+          "HPkv*nb7e,f(@Vh*N:EV",
+          "hxgd59vo3R`!(RQ+BrL;"
+        ],
+        "17": [
+          "RITeo=iZ=}`qz:nL#p[h",
+          "q6`6F;FP=PmCBPL:.^wU"
+        ],
+        "18": [
+          "b}YLc[x^Erd::gBL+[D-",
+          "ntZffqv.v|trl7VOGh[l"
+        ],
+        "19": [
+          "q6`6F;FP=PmCBPL:.^wU"
+        ],
+        "20": [
+          "pGe_6mYT$2cpZCkKF0l;",
+          "ph[LtEtw$*+P#j:MYq8q"
+        ],
+        "21": [
+          "37=Hg5OQwEP5j5j1{PE2"
+        ],
+        "22": [
+          "S33LDe~F2@8)_8e:?B[}"
+        ],
+        "23": [
+          "GYi5QoX#uEZZg;KQrgTM"
+        ],
+        "24": [
+          "[en^*isCBPctZ{__2{.r"
+        ],
+        "25": [
+          "BHsnWy|~_`HvXW_K`l)-"
+        ],
+        "26": [
+          ",-SkfTa|3++HW8!t(EA5",
+          ":|0bTmYW!QC;dP~fG{!+",
+          "{gM/naH}1e0CX9OCtOB/"
+        ],
+        "27": [
+          "Rq!Q|t5]hxK-_q1!?q9D"
+        ],
+        "28": [
+          "`GT7oeV1Ctdf9MGg1u+D",
+          "kmo{;xe+Vn@#snijPNE1"
+        ],
+        "29": [
+          "Ze6fU(w{=)rjFfk#O_W1",
+          "o3_ROgND4Mt46J~=a{$o"
+        ],
+        "30": [
+          "?O2`O08=*^F~sl.NWAyt",
+          "yD~viM5-oVcx(1S/%jq6"
+        ],
+        "31": [
+          "Ze6fU(w{=)rjFfk#O_W1"
+        ],
+        "32": [
+          "0!mfbLrL,+]K3S!;^X4x",
+          "SH6Ju-U7M{KSVj5wuKv}"
+        ],
+        "33": [
+          "{gM/naH}1e0CX9OCtOB/"
+        ],
+        "34": [
+          "4G#}e7z=yc3ITFMSZ9i["
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_define_loop_stuff_arg.scr": {
+      "path": "src/02-Red_Raddy/scripts/011_define_loop_stuff_arg.scr",
+      "title": "define loop stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "|K*G#dYesI1b/PHLF=k,",
+      "line_blocks": {
+        "10": [
+          "_3BbZ|ZQ(D/^e!e.7rlc",
+          "|K*G#dYesI1b/PHLF=k,"
+        ],
+        "11": [
+          "!ibr,pc5T:YxQ)_z^q,,",
+          "Zea_Tz1sde*afT6}AsmK",
+          "_3BbZ|ZQ(D/^e!e.7rlc",
+          "r;q2haAb0DOPim{-Znm`"
+        ],
+        "12": [
+          "81Bp^f:BtT(XvX9*I4I1"
+        ],
+        "13": [
+          "hfevx{-yBY!lecP]qYS#",
+          "zSu~wf_M(+0J[u`hw0eA"
+        ],
+        "14": [
+          "-%z8VMo9H(xBTb9cQAFn",
+          "S!J-{%Eb_46sU-haBSsv",
+          "c`G4omSY}-x#Yd7F?5W_"
+        ],
+        "15": [
+          "hfevx{-yBY!lecP]qYS#"
+        ],
+        "16": [
+          "n%2s`7x1z]/8y9]OK-XF",
+          "rwUt5lm*tQ~V/JrLvUp%"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "phVDr.rqf7)!=87NXc6X"
+      ]
+    },
+    "012_define_same_again.scr": {
+      "path": "src/02-Red_Raddy/scripts/012_define_same_again.scr",
+      "title": "define same again",
+      "category": "custom block definition",
+      "root_block_id": "(DiC#yMb93a%vLawY0y8",
+      "line_blocks": {
+        "10": [
+          "(DiC#yMb93a%vLawY0y8",
+          "D/j2pAsyI}W?$g?Y%?.,"
+        ],
+        "11": [
+          "D/j2pAsyI}W?$g?Y%?.,",
+          "Q06YcPjUg}4=,92u8X[="
+        ],
+        "12": [
+          ",IDu.NqCT6,e;eA1M:-|"
+        ],
+        "13": [
+          "9ir{e[Tz_TE)M^)!Q[?["
+        ],
+        "14": [
+          "R{MXpKo`gpEr_?@2j*6q"
+        ],
+        "15": [
+          "azUFFa^:D~)]8|tt3,Wp"
+        ],
+        "16": [
+          "fK_Acn=c)2yX|ZjJ-vlW"
+        ],
+        "17": [
+          "~.Fkp1^^hN?G+A$Q0E$5"
+        ],
+        "18": [
+          "F1!y)|/erq%#X`Hyv;lp"
+        ],
+        "19": [
+          "91Taajcv/4Pz6JGW@JY?"
+        ],
+        "20": [
+          "Sc~lEa}XbQJ;bIl#YjPM"
+        ],
+        "21": [
+          "C[I+fKmI^RJ5Gv0=#gui"
+        ],
+        "22": [
+          "APwQ~INri5U7Cr;@I~F`"
+        ],
+        "23": [
+          "y)IG?F`T#$rT:lTHJ-P_"
+        ],
+        "24": [
+          "zbktlr|%.*Kzk`k=He-Y"
+        ],
+        "25": [
+          "9aHeWu5-w0!m0/d-i]9B"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_when_I_receive_Loop_1.scr": {
+      "path": "src/02-Red_Raddy/scripts/013_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "DP",
+      "line_blocks": {
+        "10": [
+          "DP"
+        ],
+        "11": [
+          "5Ia8;*K-W^pq(]1zds*`"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_when_I_receive_Loop_2.scr": {
+      "path": "src/02-Red_Raddy/scripts/014_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "DS",
+      "line_blocks": {
+        "10": [
+          "DS"
+        ],
+        "11": [
+          "h@epp|@Q[?/*IRDIv!sn"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_when_this_sprite_clicked.scr": {
+      "path": "src/02-Red_Raddy/scripts/015_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "DK",
+      "line_blocks": {
+        "10": [
+          "DK"
+        ],
+        "11": [
+          "DL"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "016_when_I_receive_Restart.scr": {
+      "path": "src/02-Red_Raddy/scripts/016_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "DM",
+      "line_blocks": {
+        "10": [
+          "DM"
+        ],
+        "11": [
+          "DO",
+          "bU",
+          "l_"
+        ],
+        "12": [
+          "DN"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "017_define_go_down.scr": {
+      "path": "src/02-Red_Raddy/scripts/017_define_go_down.scr",
+      "title": "define go down",
+      "category": "custom block definition",
+      "root_block_id": "l|",
+      "line_blocks": {
+        "10": [
+          "DV",
+          "l|"
+        ],
+        "11": [
+          "DV",
+          "iuIaYsG,aMmq-nqZ!j)J"
+        ],
+        "12": [
+          "DW",
+          "DX",
+          "bX",
+          "w"
+        ],
+        "13": [
+          "DY",
+          "l~",
+          "ma"
+        ],
+        "14": [
+          "rD9:~O0GAug=02t.%dwO"
+        ],
+        "15": [
+          "TjauYN;_J~1aUf8tBV$;",
+          "w[p5w|*f=l(?aV;Uo#It"
+        ],
+        "16": [
+          "ROUi,@dB?VTS#;ya_jy#",
+          "S.94fM,66S6N29+7kJCa"
+        ],
+        "17": [
+          "w[p5w|*f=l(?aV;Uo#It"
+        ],
+        "18": [
+          "FKabQbDgC*2kg9hvzv(s",
+          "J+j~C(BogyEZ]^%5,o,y"
+        ],
+        "19": [
+          "mb"
+        ],
+        "20": [
+          "mc"
+        ],
+        "21": [
+          "md"
+        ],
+        "22": [
+          "bZ"
+        ],
+        "23": [
+          "IZ2,k#A.Z:gf[[m@_D7P",
+          "r/p94g~T3Vm4dL@uBrTs"
+        ],
+        "24": [
+          "me"
+        ],
+        "25": [
+          "r/p94g~T3Vm4dL@uBrTs"
+        ],
+        "26": [
+          "S9rglEllcwu1{B0=a6Zq"
+        ],
+        "27": [
+          "D1"
+        ],
+        "28": [
+          "D0"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "018_define_function.scr": {
+      "path": "src/02-Red_Raddy/scripts/018_define_function.scr",
+      "title": "define function",
+      "category": "custom block definition",
+      "root_block_id": ",P2co4PSK}M]46L{Mp?`",
+      "line_blocks": {
+        "10": [
+          ",P2co4PSK}M]46L{Mp?`",
+          "tqBt5t{iFjV7c`CZG^^i"
+        ],
+        "11": [
+          "33}skT1cDvr[noW[3,zh",
+          "tqBt5t{iFjV7c`CZG^^i"
+        ],
+        "12": [
+          "PVS|[^vi%S;e053[=Q@t"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

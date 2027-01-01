@@ -1,0 +1,23 @@
+# Target: Mute Buttons (Sprite)
+# Script 014 | custom block definition
+# Entry: define remove function for non-x button users
+# Root Scratch block ID: O-)U4G5+~y4mDkU}3X)/
+# Workspace position: (x=1740, y=3104)
+# Code blocks in script: 21 | body lines: 14
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define remove function for non-x button users  # warp: run without screen refresh
+    if (costume number = 5) then:
+        if (item(@("Enabled List"), `Polo ded lol`) = 1) then:
+            set `is removed polo active?` to (1)
+        else:
+            set `is removed polo active?` to (0)
+        set `Remove Polo` to (`Polo ded lol`)
+        replace item (`Polo ded lol`) of @("Enabled List") with (0)
+        if (not list_contains(@("Enabled List"), 1)) then:
+            delete all of @("Enabled List")
+            repeat (7) times:
+                add (1) to @("Enabled List")
+        if (`is removed polo active?` = 1) then:
+            replace item (`Polo ded lol`) of @("Enabled List") with (1)

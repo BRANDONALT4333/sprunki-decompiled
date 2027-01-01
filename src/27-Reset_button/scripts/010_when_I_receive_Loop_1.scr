@@ -1,0 +1,17 @@
+# Target: Reset button (Sprite)
+# Script 010 | broadcast hat
+# Entry: when I receive Loop 1
+# Root Scratch block ID: K)
+# Workspace position: (x=48, y=2680)
+# Code blocks in script: 11 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 1"
+switch costume to ("1")
+repeat (7) times:
+    wait (`Delay` / 8) seconds
+    if (`Putted characters` = 0) then:
+        switch costume to ("0")
+    else:
+        next costume

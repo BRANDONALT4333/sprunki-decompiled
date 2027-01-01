@@ -1,0 +1,18 @@
+# Target: Mute Buttons (Sprite)
+# Script 005 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: lhD#{!kB;3v6[Jo#H?ou
+# Workspace position: (x=361, y=868)
+# Code blocks in script: 12 | body lines: 9
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+# Scratch note: Button Glow
+# Scratch note: Makes buttons glow when hovered over
+when I start as a clone
+if (not (costume number = 1)) then:
+    forever:
+        if (distance_to(mouse-pointer) < 8) then:
+            set brightness effect to (100)
+        else:
+            set brightness effect to (0)

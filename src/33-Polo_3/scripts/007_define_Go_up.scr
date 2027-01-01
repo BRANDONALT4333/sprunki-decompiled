@@ -1,0 +1,14 @@
+# Target: Polo 3 (Sprite)
+# Script 007 | custom block definition
+# Entry: define Go up
+# Root Scratch block ID: u]
+# Workspace position: (x=20, y=2460)
+# Code blocks in script: 7 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Go up
+    repeat (5) times:
+        change y by (random(19.5, 26.7))
+    repeat (3) times:
+        change y by (-3)

@@ -1,0 +1,27 @@
+# Target: Gold (Garnold) (Sprite)
+# Script 014 | custom block definition
+# Entry: define idk
+# Root Scratch block ID: Q2Zk9VP5@Ymg^I{%hne/
+# Workspace position: (x=974, y=1397)
+# Code blocks in script: 19 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define idk
+    repeat (4) times:
+        Switch Costume ("anim???")
+        wait (0.1) seconds
+        Switch Costume ("anim???2")
+        wait (0.28) seconds
+        Switch Costume ("anim???3")
+        wait (0.1) seconds
+        Switch Costume ("anim???4")
+        wait (0.28) seconds
+        Switch Costume ("anim???5")
+        wait (0.1) seconds
+        Switch Costume ("anim???6")
+        wait (0.28) seconds
+        Switch Costume ("anim???7")
+        wait (0.1) seconds
+        Switch Costume ("anim???8")
+        wait (0.28) seconds

@@ -1,0 +1,312 @@
+{
+  "target": "Reset button",
+  "target_index": 27,
+  "script_count": 11,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/27-Reset_button/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "Ln",
+      "line_blocks": {
+        "10": [
+          "Ln"
+        ],
+        "11": [
+          "Lo"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_start.scr": {
+      "path": "src/27-Reset_button/scripts/002_when_I_receive_start.scr",
+      "title": "when I receive start",
+      "category": "broadcast hat",
+      "root_block_id": "Lp",
+      "line_blocks": {
+        "10": [
+          "Lp"
+        ],
+        "11": [
+          "Lq"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_I_receive_Layer_1.scr": {
+      "path": "src/27-Reset_button/scripts/003_when_I_receive_Layer_1.scr",
+      "title": "when I receive Layer 1",
+      "category": "broadcast hat",
+      "root_block_id": "Ll",
+      "line_blocks": {
+        "10": [
+          "Ll"
+        ],
+        "11": [
+          "Lm"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_define_do_functions.scr": {
+      "path": "src/27-Reset_button/scripts/004_define_do_functions.scr",
+      "title": "define do functions",
+      "category": "custom block definition",
+      "root_block_id": "qG",
+      "line_blocks": {
+        "10": [
+          "K?",
+          "qG"
+        ],
+        "11": [
+          "K?",
+          "qH"
+        ],
+        "12": [
+          "em"
+        ],
+        "13": [
+          "K]",
+          "K^",
+          "b",
+          "en",
+          "qI",
+          "qJ",
+          "qK"
+        ],
+        "14": [
+          "K_",
+          "]"
+        ],
+        "15": [
+          "K`"
+        ],
+        "16": [
+          "]"
+        ],
+        "17": [
+          "K{"
+        ],
+        "18": [
+          "b"
+        ],
+        "19": [
+          "K["
+        ],
+        "20": [
+          "K|",
+          "c"
+        ],
+        "21": [
+          "K}"
+        ],
+        "22": [
+          "c"
+        ],
+        "23": [
+          "K~"
+        ],
+        "24": [
+          "La",
+          "^"
+        ],
+        "25": [
+          "Lb"
+        ],
+        "26": [
+          "^"
+        ],
+        "27": [
+          "Le",
+          "_",
+          "qL"
+        ],
+        "28": [
+          "Lc"
+        ],
+        "29": [
+          "_"
+        ],
+        "30": [
+          "Ld"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "005_when_this_sprite_clicked.scr": {
+      "path": "src/27-Reset_button/scripts/005_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "K#",
+      "line_blocks": {
+        "10": [
+          "K#"
+        ],
+        "11": [
+          "K(",
+          "eh",
+          "qB",
+          "qC"
+        ],
+        "12": [
+          "K%"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "006_when_I_receive_Start_loop.scr": {
+      "path": "src/27-Reset_button/scripts/006_when_I_receive_Start_loop.scr",
+      "title": "when I receive Start loop",
+      "category": "broadcast hat",
+      "root_block_id": "--H.hSS;kVH:hSpa*+)n",
+      "line_blocks": {
+        "10": [
+          "--H.hSS;kVH:hSpa*+)n"
+        ],
+        "11": [
+          ".@Z=Q*`N);}z8??).Q-0"
+        ],
+        "12": [
+          "foWWn:04lTg/tFEDp_y2",
+          "zxPY4#5*(3*8N^OHb9^;"
+        ],
+        "13": [
+          "~|tWTItQa1c!N)m(X[Q6"
+        ],
+        "14": [
+          "#/y4ccighc0r08g5.2H$",
+          "BzvDVZ{y2^^Bgve517qf"
+        ],
+        "15": [
+          "*t#rLiO~|2RIo9k3h%k8"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "007_when_I_receive_Phase_2.scr": {
+      "path": "src/27-Reset_button/scripts/007_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "vO*WE6h]4RJUQ4OEQaU@",
+      "line_blocks": {
+        "10": [
+          "vO*WE6h]4RJUQ4OEQaU@"
+        ],
+        "11": [
+          "dkyQT+{%Aw-{;**djlbJ"
+        ],
+        "12": [
+          "J!0MQ22p[Nvh:RdPG!vX",
+          "N[7P[3cnV-]0F]z/t9eq"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "008_when_space_key_pressed.scr": {
+      "path": "src/27-Reset_button/scripts/008_when_space_key_pressed.scr",
+      "title": "when space key pressed",
+      "category": "key hat",
+      "root_block_id": "Lf",
+      "line_blocks": {
+        "10": [
+          "Lf"
+        ],
+        "11": [
+          "Lh",
+          "eo",
+          "qM",
+          "qN"
+        ],
+        "12": [
+          "Lg"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_when_I_receive_Restart.scr": {
+      "path": "src/27-Reset_button/scripts/009_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "Li",
+      "line_blocks": {
+        "10": [
+          "Li"
+        ],
+        "11": [
+          "qO"
+        ],
+        "12": [
+          "Lk",
+          "ep"
+        ],
+        "13": [
+          "Lj"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "010_when_I_receive_Loop_1.scr": {
+      "path": "src/27-Reset_button/scripts/010_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "K)",
+      "line_blocks": {
+        "10": [
+          "K)"
+        ],
+        "11": [
+          "K*",
+          "ei"
+        ],
+        "12": [
+          "qD"
+        ],
+        "13": [
+          "K+",
+          "ej"
+        ],
+        "14": [
+          "K,",
+          "["
+        ],
+        "15": [
+          "K.",
+          "qE"
+        ],
+        "16": [
+          "["
+        ],
+        "17": [
+          "K-"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_when_I_receive_Loop_2.scr": {
+      "path": "src/27-Reset_button/scripts/011_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "K/",
+      "line_blocks": {
+        "10": [
+          "K/"
+        ],
+        "11": [
+          "K:",
+          "ek"
+        ],
+        "12": [
+          "qF"
+        ],
+        "13": [
+          "K=",
+          "el"
+        ],
+        "14": [
+          "K;"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

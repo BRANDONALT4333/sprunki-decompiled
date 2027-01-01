@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "original_file": "Incredibox - Sprunki.sb3",
+  "original_sha256": "58d973bd7ecc38ae6bd13aad08da57ce3ec096da623179a39112156d244af840",
+  "project_json_deep_equal": true,
+  "zip_member_set_equal": true,
+  "zip_member_order_equal": true,
+  "asset_members_compared": 596,
+  "byte_identical_assets": 596,
+  "verified_asset_bytes": 82320071,
+  "mismatching_assets": [],
+  "missing_in_rebuilt": [],
+  "extra_in_rebuilt": [],
+  "repo_asset_sha256_failures": [],
+  "rebuilt_archive": {
+    "zip_member_count": 597,
+    "unique_repo_asset_files": 596,
+    "archive_bytes": 50267733,
+    "archive_sha256": "e257c1f402a63fb9f52cd9a9b1ed9859f2b2d19c9d84cf39914173e1151dd2d9",
+    "uncompressed_payload_bytes": 84226712
+  }
+}

@@ -1,0 +1,11 @@
+# Target: Black? (Sprite)
+# Script 002 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: qb
+# Workspace position: (x=639, y=-47)
+# Code blocks in script: 4 | body lines: 2
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))

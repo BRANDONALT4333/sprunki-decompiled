@@ -1,0 +1,268 @@
+{
+  "isStage": false,
+  "name": "Lime (OWAKCX)",
+  "variables": {
+    "i,@IG_Ne(8sXHEK2z?ZY": [
+      "Graphics",
+      -40
+    ],
+    "[|;9JikY^{|VLgG75_49": [
+      "Polo Im On RN",
+      "7"
+    ],
+    "k])9ClW(CnI1x]thnt3s": [
+      "MuteEnable",
+      "1"
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "idle",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "654ee2c380273f6f0a7e263a6d9b6b28",
+      "md5ext": "654ee2c380273f6f0a7e263a6d9b6b28.svg",
+      "rotationCenterX": 70.3716276817187,
+      "rotationCenterY": 156.83760006057256
+    },
+    {
+      "name": "idle2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "59d2bfa0836e768f07a72e753a489978",
+      "md5ext": "59d2bfa0836e768f07a72e753a489978.svg",
+      "rotationCenterX": 71.10185999999999,
+      "rotationCenterY": 154.225715
+    },
+    {
+      "name": "anim",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d0d629caf148a498747f9c111c4d4944",
+      "md5ext": "d0d629caf148a498747f9c111c4d4944.svg",
+      "rotationCenterX": 70.37162113150333,
+      "rotationCenterY": 149.83760505320865
+    },
+    {
+      "name": "anim2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "67e0a5672280be071ce3232adff8f56e",
+      "md5ext": "67e0a5672280be071ce3232adff8f56e.svg",
+      "rotationCenterX": 70.37162419725499,
+      "rotationCenterY": 153.83760757981298
+    },
+    {
+      "name": "anim3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "215b199309252035348e92dc8a8dcde5",
+      "md5ext": "215b199309252035348e92dc8a8dcde5.svg",
+      "rotationCenterX": 70.37162806575165,
+      "rotationCenterY": 156.83761252660435
+    },
+    {
+      "name": "anim4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f7cad846ce2223ea710aaf5b0786de15",
+      "md5ext": "f7cad846ce2223ea710aaf5b0786de15.svg",
+      "rotationCenterX": 70.37161726300667,
+      "rotationCenterY": 158.8376101064173
+    },
+    {
+      "name": "anim5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "99b2d43eb5f5662458a38ddbf7563105",
+      "md5ext": "99b2d43eb5f5662458a38ddbf7563105.svg",
+      "rotationCenterX": 70.37162613150332,
+      "rotationCenterY": 153.83761005320866
+    },
+    {
+      "name": "anim6",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d8d3ffe82b44484e00439d54a92e36cd",
+      "md5ext": "d8d3ffe82b44484e00439d54a92e36cd.svg",
+      "rotationCenterX": 70.37163226300666,
+      "rotationCenterY": 157.8376051064173
+    },
+    {
+      "name": "anim7",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "d3ad723e621bd55c4b7faa2a24478bf9",
+      "md5ext": "d3ad723e621bd55c4b7faa2a24478bf9.svg",
+      "rotationCenterX": 70.37163032875833,
+      "rotationCenterY": 158.83760263302162
+    },
+    {
+      "name": "anim8",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "568b86e6c8c732571faa58d890ddd17e",
+      "md5ext": "568b86e6c8c732571faa58d890ddd17e.svg",
+      "rotationCenterX": 70.371629197255,
+      "rotationCenterY": 160.83760257981297
+    },
+    {
+      "name": "anim9",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "0e00bba784963c40cbe2323d4fa96e32",
+      "md5ext": "0e00bba784963c40cbe2323d4fa96e32.svg",
+      "rotationCenterX": 70.37162726300667,
+      "rotationCenterY": 162.8376101064173
+    },
+    {
+      "name": "anim10",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "feff8ea97618df29495a578dcbe45dbd",
+      "md5ext": "feff8ea97618df29495a578dcbe45dbd.svg",
+      "rotationCenterX": 70.37162532875834,
+      "rotationCenterY": 167.8376076330216
+    },
+    {
+      "name": "anim???1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "8c7574a48449189cd9a5420bb522fe1c",
+      "md5ext": "8c7574a48449189cd9a5420bb522fe1c.svg",
+      "rotationCenterX": 74.10186000000013,
+      "rotationCenterY": 144.22572499999987
+    },
+    {
+      "name": "anim???2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b35cd9f690c3c7f01bec48c0cbb3bd9a",
+      "md5ext": "b35cd9f690c3c7f01bec48c0cbb3bd9a.svg",
+      "rotationCenterX": 68.10186000000019,
+      "rotationCenterY": 145.2257249999998
+    },
+    {
+      "name": "anim???3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "4f284d048e6ed5e1ec4ed73a1a525184",
+      "md5ext": "4f284d048e6ed5e1ec4ed73a1a525184.svg",
+      "rotationCenterX": 69.10186000000022,
+      "rotationCenterY": 146.22572499999978
+    },
+    {
+      "name": "anim???4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "cb752b12ec08e207d7d42a04f1fcc107",
+      "md5ext": "cb752b12ec08e207d7d42a04f1fcc107.svg",
+      "rotationCenterX": 73.10186000000022,
+      "rotationCenterY": 147.22572499999978
+    },
+    {
+      "name": "anim???5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "99aa0c15786c0a8d565fa020262d8135",
+      "md5ext": "99aa0c15786c0a8d565fa020262d8135.svg",
+      "rotationCenterX": 72.10186000000004,
+      "rotationCenterY": 148.22572499999995
+    },
+    {
+      "name": "anim???6",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "182bf7013d7a87b9e256b27408c75c3f",
+      "md5ext": "182bf7013d7a87b9e256b27408c75c3f.svg",
+      "rotationCenterX": 70.10186000000007,
+      "rotationCenterY": 149.22572499999993
+    },
+    {
+      "name": "anim???7",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "cdf62f63cc2fbeebb53f626ddc3fc268",
+      "md5ext": "cdf62f63cc2fbeebb53f626ddc3fc268.svg",
+      "rotationCenterX": 71.10186000000007,
+      "rotationCenterY": 150.22572499999993
+    },
+    {
+      "name": "anim???8",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "805aecc8ad0b574ec30a0de73fc8d364",
+      "md5ext": "805aecc8ad0b574ec30a0de73fc8d364.svg",
+      "rotationCenterX": 71.1018600000001,
+      "rotationCenterY": 151.2257249999999
+    },
+    {
+      "name": "anim???9",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "444a1874a134edce3b3745bda7bbd854",
+      "md5ext": "444a1874a134edce3b3745bda7bbd854.svg",
+      "rotationCenterX": 71.10186000000013,
+      "rotationCenterY": 152.22572499999987
+    },
+    {
+      "name": "anim???10",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "08d3a110669a16efd42240d4e447f45c",
+      "md5ext": "08d3a110669a16efd42240d4e447f45c.svg",
+      "rotationCenterX": 71.10186000000019,
+      "rotationCenterY": 153.2257249999998
+    }
+  ],
+  "sounds": [
+    {
+      "name": "wind up1",
+      "assetId": "793e0dde46587175bc6817a4cfd37699",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 225736,
+      "md5ext": "793e0dde46587175bc6817a4cfd37699.wav"
+    },
+    {
+      "name": "wind up2",
+      "assetId": "97d7c85d4f0acd1f12fa65afb27bb1a5",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 211955,
+      "md5ext": "97d7c85d4f0acd1f12fa65afb27bb1a5.wav"
+    },
+    {
+      "name": "better windup",
+      "assetId": "e7f583c38ef79d14bc048a333127e174",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 604997,
+      "md5ext": "e7f583c38ef79d14bc048a333127e174.wav"
+    },
+    {
+      "name": "big windup2",
+      "assetId": "ec7d9db5e1818f1a797dee7578ca97d9",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 303187,
+      "md5ext": "ec7d9db5e1818f1a797dee7578ca97d9.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 15,
+  "visible": true,
+  "x": 195,
+  "y": 1.95769196509994,
+  "size": 55.00000000000001,
+  "direction": 89.5599898453753,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

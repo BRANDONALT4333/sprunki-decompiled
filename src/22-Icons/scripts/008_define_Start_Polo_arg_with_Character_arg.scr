@@ -1,0 +1,16 @@
+# Target: Icons (Sprite)
+# Script 008 | custom block definition
+# Entry: define Start Polo %s with Character %s
+# Root Scratch block ID: rV
+# Workspace position: (x=1481, y=880)
+# Code blocks in script: 9 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Start Polo (Polo number) with Character (Character)
+    set `Polo number` to (arg(Polo number))
+    set `Character` to (arg(Character))
+    # Scratch note: This is the only thing I changed here. I think.
+    #   It just enables the polo when it's used
+    replace item (arg(Polo number)) of @("Enabled List") with (1)
+    broadcast ("Start Polo")

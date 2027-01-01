@@ -1,0 +1,14 @@
+# Target: other controller (Sprite)
+# Script 001 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: 4v*z.Z!?Pa(C*X0~-{02
+# Workspace position: (x=-806, y=335)
+# Code blocks in script: 8 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+forever:
+    wait until (not (`Putted characters` = 0))
+    broadcast ("Start loop")
+    wait until (`Putted characters` = 0)

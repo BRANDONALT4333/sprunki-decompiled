@@ -1,0 +1,695 @@
+{
+  "target": "Gold (Garnold)",
+  "target_index": 8,
+  "script_count": 17,
+  "scripts": {
+    "001_define_Switch_Costume_arg.scr": {
+      "path": "src/08-Gold_Garnold/scripts/001_define_Switch_Costume_arg.scr",
+      "title": "define Switch Costume %s",
+      "category": "custom block definition",
+      "root_block_id": "}z7d:YQ)w-|M6has9Ld.",
+      "line_blocks": {
+        "10": [
+          "j4Ou5HKSu]S1}+loFu%j",
+          "}z7d:YQ)w-|M6has9Ld."
+        ],
+        "11": [
+          ",:)kSY1sjRYU;6ICiB2N",
+          "F)W?jV7R/u%U6@WT1l_n",
+          "h:+/XOHRO[w,p;G)5{M]",
+          "j4Ou5HKSu]S1}+loFu%j"
+        ],
+        "12": [
+          ",xE|FWJqtSQL,NdG-`ir",
+          "8!m`1#I5rj:9gm|-@/4|"
+        ],
+        "13": [
+          "h:+/XOHRO[w,p;G)5{M]"
+        ],
+        "14": [
+          "*5dhWVG8lB.l76k#?%=z",
+          "Jg!L|OomO1j:ZdR{HjqY"
+        ],
+        "15": [
+          "FgB+f8zp=H}.@cXO`lLt",
+          "anaG@;JG!EhUDZ-,Kmc6"
+        ],
+        "16": [
+          "@(=_0B1#jD$h1qYZKv5=",
+          "N0u7hVT^eV35XYZu6q~V"
+        ],
+        "17": [
+          "FgB+f8zp=H}.@cXO`lLt"
+        ],
+        "18": [
+          ",Gm,3!,y.q=qVQwKZq:5",
+          "~?orG5mm[dg:v)YC@|*7"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "3rkwU=FGH4w^d69sjd=*",
+        "qUC|zh39[F`bQv/YjErB"
+      ]
+    },
+    "002_define_function.scr": {
+      "path": "src/08-Gold_Garnold/scripts/002_define_function.scr",
+      "title": "define function",
+      "category": "custom block definition",
+      "root_block_id": "I6/qT2}i5TQhw(7gaR`R",
+      "line_blocks": {
+        "10": [
+          "7PDQ/,SQG*CF+Lz#m0pZ",
+          "I6/qT2}i5TQhw(7gaR`R"
+        ],
+        "11": [
+          "7PDQ/,SQG*CF+Lz#m0pZ",
+          "J/Jb%pwQARiGfcx;5Sbg"
+        ],
+        "12": [
+          "u`kZa`Cv%vem};v6%QRk"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/08-Gold_Garnold/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "FY",
+      "line_blocks": {
+        "10": [
+          "FY"
+        ],
+        "11": [
+          "FZ"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_define_Stuff_arg.scr": {
+      "path": "src/08-Gold_Garnold/scripts/004_define_Stuff_arg.scr",
+      "title": "define Stuff %s",
+      "category": "custom block definition",
+      "root_block_id": ":(mcacP%3hNQgWKaBcP:",
+      "line_blocks": {
+        "10": [
+          ":(mcacP%3hNQgWKaBcP:",
+          "PV04b@GiCPt_]:HRPM9F"
+        ],
+        "11": [
+          "NWtTd?BQW(un_n6!CqlN",
+          "P@9:I1Jfy!SzCL6)_B6J",
+          "PV04b@GiCPt_]:HRPM9F",
+          "_4z)w+Yg;+^T_mA1@Fj?"
+        ],
+        "12": [
+          "TGH(g|0#05CO/L,yI[n5"
+        ],
+        "13": [
+          "{ZTTQb{PtrQQxJ/J4m`P"
+        ],
+        "14": [
+          "_4z)w+Yg;+^T_mA1@Fj?"
+        ],
+        "15": [
+          "ujq1j|rj;=-O66w*/f/5"
+        ],
+        "16": [
+          "P]M7_Ox1lflNOUns[WV1"
+        ],
+        "17": [
+          "e)%+V-NEcR@Ab8_tX0aH",
+          "ot,Xy[w5kv;rnFM2k0w["
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "HQ%gHjvLzt+Fi7{pw~*G",
+        "^~H#K:O`wSm|iwfap62?"
+      ]
+    },
+    "005_when_I_receive_Start_Polo.scr": {
+      "path": "src/08-Gold_Garnold/scripts/005_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "F0",
+      "line_blocks": {
+        "10": [
+          "F0"
+        ],
+        "11": [
+          "F1",
+          "cz"
+        ],
+        "12": [
+          "8Gd%ig9i;MnkL(%+VLrJ"
+        ],
+        "13": [
+          "xc|kxTx_#OpPQ+@opGue"
+        ],
+        "14": [
+          "F2",
+          "M"
+        ],
+        "15": [
+          "ns"
+        ],
+        "16": [
+          "RF!jXyx_2IbbNV?}rydX",
+          "zE#E2y`W,=Xc=:ZC-9]v"
+        ],
+        "17": [
+          "R*!mQc8B^xE#j+brKsfH",
+          "sv_LN*;J#;lD30hwKTLN"
+        ],
+        "18": [
+          "RF!jXyx_2IbbNV?}rydX"
+        ],
+        "19": [
+          "g`Jb.Xo0-M[#5?/OuWeA",
+          "yQQ;hd`a=1Gp^DU/8jag"
+        ],
+        "20": [
+          "nt"
+        ],
+        "21": [
+          "F5",
+          "cB"
+        ],
+        "22": [
+          "nu"
+        ],
+        "23": [
+          "cC"
+        ],
+        "24": [
+          "F6"
+        ],
+        "25": [
+          "cD"
+        ],
+        "26": [
+          "F8"
+        ],
+        "27": [
+          "F7"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "F3"
+      ]
+    },
+    "006_when_I_receive_Phase_2.scr": {
+      "path": "src/08-Gold_Garnold/scripts/006_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "0[J{IvoOI1mgd#1}lkq@",
+      "line_blocks": {
+        "10": [
+          "0[J{IvoOI1mgd#1}lkq@"
+        ],
+        "11": [
+          "(wC.El5F%pn@(1wp*d.b",
+          "P.5)M_^i/`ecpwLR%d9v",
+          "o(Ff/[qR~Z#Dhpk;!(73"
+        ],
+        "12": [
+          "=nFNdt?O,f9Ds+c2U(S2"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "007_when_I_receive_Kill_someone.scr": {
+      "path": "src/08-Gold_Garnold/scripts/007_when_I_receive_Kill_someone.scr",
+      "title": "when I receive Kill someone",
+      "category": "broadcast hat",
+      "root_block_id": "T=xxF0%YA#~_E1{r5(z^",
+      "line_blocks": {
+        "10": [
+          "T=xxF0%YA#~_E1{r5(z^"
+        ],
+        "11": [
+          "#nGDgp/H[g5a4A)1QHXh",
+          "RW88JwX0Zcy0c:.Kair?"
+        ],
+        "12": [
+          "1Iem}`?*NIi0_Y,dJmuw"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "008_define_boringgggg.scr": {
+      "path": "src/08-Gold_Garnold/scripts/008_define_boringgggg.scr",
+      "title": "define boringgggg",
+      "category": "custom block definition",
+      "root_block_id": "KXNc#~$eGoafG./BeO(V",
+      "line_blocks": {
+        "10": [
+          "KXNc#~$eGoafG./BeO(V",
+          "^?f/0Rr{k,mfUJ1].UD1"
+        ],
+        "11": [
+          "$Ah=j=n=)hHSJd),TOL!",
+          "^?f/0Rr{k,mfUJ1].UD1"
+        ],
+        "12": [
+          "^xc)@g]*;amwUPY2j6/5"
+        ],
+        "13": [
+          "e=VW.NXDyPLcely[c.jb"
+        ],
+        "14": [
+          "|HYor@[`gz-RK(K/gWAK"
+        ],
+        "15": [
+          "Sk`N`v8?7Hly)53m01Tb"
+        ],
+        "16": [
+          "Xy%oFR!zka5TC2}C6/TF"
+        ],
+        "17": [
+          "CI[)FU2T7nxV#ZzSA%!c"
+        ],
+        "18": [
+          "u3p4#:c-TOWFroHJYC3R"
+        ],
+        "19": [
+          "NCp,R_#eT-wIc?cd8]q|"
+        ],
+        "20": [
+          "Lz)!d(N|-[unAiS2!v@6"
+        ],
+        "21": [
+          "Oy%9g*nej}Tq/:}|b5$g"
+        ],
+        "22": [
+          "t5R.rM#/cLH_Vz,V}fQU"
+        ],
+        "23": [
+          "C/!yr/.lKz0/;mppzx/M"
+        ],
+        "24": [
+          "x?nT-HR[6KR0LHhRLfgX"
+        ],
+        "25": [
+          "V;EXt=]+-m=(A/k0VcXM"
+        ],
+        "26": [
+          "{ADVpug3$}r.LizPNX8G"
+        ],
+        "27": [
+          ".O/^(l$QkQ-M~#r[CTx*"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "009_define_play_loop_arg.scr": {
+      "path": "src/08-Gold_Garnold/scripts/009_define_play_loop_arg.scr",
+      "title": "define play loop %s",
+      "category": "custom block definition",
+      "root_block_id": "nv",
+      "line_blocks": {
+        "10": [
+          "nv",
+          "nx"
+        ],
+        "11": [
+          "S.)%HVDKkS6J{+el+1$G",
+          "nx",
+          "~5c.W_0_)L/Pyxc3TZtE"
+        ],
+        "12": [
+          "^O-6@C9WY:,n=/g(!lZU",
+          "tXVWGX`Gj7|[^tqtUL@w",
+          "|BaPt:CjlPWx,GaWSz?v"
+        ],
+        "13": [
+          "8.;7{A[mAZ0Mg7OuuN`D"
+        ],
+        "14": [
+          "F)`Io.RD~iSaU*nGsNU*",
+          "_CE-++gPwvWOvjA49:`T",
+          "xfuv0O[in)-Qm%qLue#h"
+        ],
+        "15": [
+          "3%QLHIXFff;_9)*+39P0"
+        ],
+        "16": [
+          "A7;x08BXUmAkI|24aPrw",
+          "Re~=MX44XMK.S^]+^,D!",
+          "{R6E+.]3^Oo-g^u100#)"
+        ],
+        "17": [
+          "H)MG[%T!7k(~SQ%|@Q~a"
+        ],
+        "18": [
+          ".TDN%eURGmj{[W!:qW7I",
+          ":btYPiCb:39j)dV:F@TT",
+          "D-;$nBdj%]VG-T3}7h~s"
+        ],
+        "19": [
+          "nK]AG.plbLR;L$zfX4rx"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "F9"
+      ]
+    },
+    "010_when_I_receive_Start_Polo.scr": {
+      "path": "src/08-Gold_Garnold/scripts/010_when_I_receive_Start_Polo.scr",
+      "title": "when I receive Start Polo",
+      "category": "broadcast hat",
+      "root_block_id": "}~wr]mRceU}yMZgqTaku",
+      "line_blocks": {
+        "10": [
+          "}~wr]mRceU}yMZgqTaku"
+        ],
+        "11": [
+          "s,@cfSPp1_naO4u4g}.F"
+        ],
+        "12": [
+          ";=m5[3kW()t6VypXCMC(",
+          "@bEULv;*Js;j,MT^.+WS",
+          "R:{ZX9mdu~#Y?@LA6Y!B",
+          "R=wu.[~n}s87USBEC*%Y",
+          "_)HF0vHTpt8-F;MfH}q~"
+        ],
+        "13": [
+          ",v2w(z0G0O81A*/@6JM!",
+          "6{m?fp,8Y9h-~Zixr-4l",
+          "}l9t^0Zj~y)^xsV[jxj*"
+        ],
+        "14": [
+          "}/3WCZ+SQU,M(yiK,to("
+        ],
+        "15": [
+          "%PNaPLmxQU9tKk4Jy(F;"
+        ],
+        "16": [
+          "C{=?oK_]:F}Y;p=7Z)Of",
+          "Ft]*aYlhAa9@-+zsWQrA"
+        ],
+        "17": [
+          "9nMaRw^(`%0BEj]yHH*P",
+          "Tn?X?]s[Nye;*?kD:PkS"
+        ],
+        "18": [
+          "W:/$4FPP}M*_32=HB,9J",
+          "f~`a$GJHg|pqRD17J;.i"
+        ],
+        "19": [
+          "9nMaRw^(`%0BEj]yHH*P"
+        ],
+        "20": [
+          "F*WhW9E=GY55S}^@BVz/",
+          "bejiQNgNN[[qo7)~uqS~"
+        ],
+        "21": [
+          ",v2w(z0G0O81A*/@6JM!"
+        ],
+        "22": [
+          ".O%8GTOrF~Xowlfb@!R="
+        ],
+        "23": [
+          "(^`kcK,G~dc4a~_%g@bs"
+        ],
+        "24": [
+          "R=wu.[~n}s87USBEC*%Y"
+        ],
+        "25": [
+          "Sy__zwbX,~DcTcG(M8~0"
+        ],
+        "26": [
+          "EdrKPTKKgcozwd%CPXxp",
+          "X|gu.5;65Cz-25OvN.^l",
+          "qGKZ4})VPs1!yk%z[5=W"
+        ],
+        "27": [
+          "!bk|co6-`F=H4U!Cf]:2"
+        ],
+        "28": [
+          "E;n]Vir!PZmAUo~vo:FY",
+          "uxl]_#nq_a?edMA2eLL4"
+        ],
+        "29": [
+          "UGqZ,(5lgD_9f)UuAffP",
+          "WJi$^bqe+]VA+m|t(IbG"
+        ],
+        "30": [
+          "Elx!:9[-Op%4sI);u+K+",
+          "F3kvWR!c.C3D:],`PEBG"
+        ],
+        "31": [
+          "UGqZ,(5lgD_9f)UuAffP"
+        ],
+        "32": [
+          "Hg5t_G/L*_b:ILnfx=)n",
+          "Odd0Y1g8N$J{~lU#yVJ_"
+        ],
+        "33": [
+          "EdrKPTKKgcozwd%CPXxp"
+        ],
+        "34": [
+          "+juvhmbzIQ(ib0VVw1yU"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "011_define_loop_stuff_arg.scr": {
+      "path": "src/08-Gold_Garnold/scripts/011_define_loop_stuff_arg.scr",
+      "title": "define loop stuff %s",
+      "category": "custom block definition",
+      "root_block_id": "OTI8Bh,yLHyzz+pvlg`2",
+      "line_blocks": {
+        "10": [
+          "@gyZbvyO~{FUK7/Xk)7[",
+          "OTI8Bh,yLHyzz+pvlg`2"
+        ],
+        "11": [
+          "(NLaG2lv~U]eP?C{GuNt",
+          "@gyZbvyO~{FUK7/Xk)7[",
+          "Oa5y7j=a#_R-@O*r[(Rd",
+          "}CW,E*9j|,(.4?,DT6Bt"
+        ],
+        "12": [
+          ":f%drv7*GxsAkNzU#lZ:"
+        ],
+        "13": [
+          ":d!7(9rn/58Fx%s2,~j/",
+          "P,TG4Ud]Khrt`(tvZ5[."
+        ],
+        "14": [
+          "9m(Pt|6-O-SUgah%dx){",
+          "Kn;roHE#~3LpC|goEDsn",
+          "y8A?E0}[do{rR^9`i;H*"
+        ],
+        "15": [
+          "P,TG4Ud]Khrt`(tvZ5[."
+        ],
+        "16": [
+          "/v[V4ifW}ra#qqO4p(D|",
+          "WXkLc0-40vgg_0p.RU;a"
+        ]
+      },
+      "accounted_shadow_blocks": [
+        "z5:]r0X7p^pQ/J23.{)+"
+      ]
+    },
+    "012_when_I_receive_Loop_1.scr": {
+      "path": "src/08-Gold_Garnold/scripts/012_when_I_receive_Loop_1.scr",
+      "title": "when I receive Loop 1",
+      "category": "broadcast hat",
+      "root_block_id": "F.",
+      "line_blocks": {
+        "10": [
+          "F."
+        ],
+        "11": [
+          "THIip.m;)87xD,!t,./h"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "013_when_I_receive_Loop_2.scr": {
+      "path": "src/08-Gold_Garnold/scripts/013_when_I_receive_Loop_2.scr",
+      "title": "when I receive Loop 2",
+      "category": "broadcast hat",
+      "root_block_id": "F;",
+      "line_blocks": {
+        "10": [
+          "F;"
+        ],
+        "11": [
+          "(:rc_6MkXalU}M}S~a?W"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "014_define_idk.scr": {
+      "path": "src/08-Gold_Garnold/scripts/014_define_idk.scr",
+      "title": "define idk",
+      "category": "custom block definition",
+      "root_block_id": "Q2Zk9VP5@Ymg^I{%hne/",
+      "line_blocks": {
+        "10": [
+          "Dpf2KMFI^z{f`!~H^k]v",
+          "Q2Zk9VP5@Ymg^I{%hne/"
+        ],
+        "11": [
+          "Dpf2KMFI^z{f`!~H^k]v",
+          "E!mQjNGBFn_zYDlZ#I4*"
+        ],
+        "12": [
+          "@VbJbHGeC]IeB?vc*D{g"
+        ],
+        "13": [
+          "WSvi^v?_s?-^FO6*,J!L"
+        ],
+        "14": [
+          "O)UiK#b^?},O,=dJ%]VT"
+        ],
+        "15": [
+          "b[407aM@r@R{o9cYzoY4"
+        ],
+        "16": [
+          "B{f0:WG#`(l*Z9FxZ(;6"
+        ],
+        "17": [
+          "JLT/x469Y~cE,y2Uq-s+"
+        ],
+        "18": [
+          "q9@sTBeKE}+7#o-ue=KR"
+        ],
+        "19": [
+          "kH%MsztihUZgQ)A(KH/e"
+        ],
+        "20": [
+          "u*@W}5#R)1L^u72CZ588"
+        ],
+        "21": [
+          "!44pX2HlM[oCle+r{%Y:"
+        ],
+        "22": [
+          "IgV-^V`qlQ$L]5%ZOifF"
+        ],
+        "23": [
+          "H*e$B|/lZ$`g]+*sE_]Q"
+        ],
+        "24": [
+          "jt`Lq9ze.QdxD}Fcb}54"
+        ],
+        "25": [
+          "wV*VUg(9ZZ;sUbE]*P}M"
+        ],
+        "26": [
+          "6W%DcA0mXWS]2yz?h2]V"
+        ],
+        "27": [
+          "//(%Y2=Q3*Lam%Uz.m0M"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "015_when_this_sprite_clicked.scr": {
+      "path": "src/08-Gold_Garnold/scripts/015_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "F)",
+      "line_blocks": {
+        "10": [
+          "F)"
+        ],
+        "11": [
+          "F*"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "016_when_I_receive_Restart.scr": {
+      "path": "src/08-Gold_Garnold/scripts/016_when_I_receive_Restart.scr",
+      "title": "when I receive Restart",
+      "category": "broadcast hat",
+      "root_block_id": "F+",
+      "line_blocks": {
+        "10": [
+          "F+"
+        ],
+        "11": [
+          "F-",
+          "cF",
+          "nB"
+        ],
+        "12": [
+          "F,"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "017_define_go_down.scr": {
+      "path": "src/08-Gold_Garnold/scripts/017_define_go_down.scr",
+      "title": "define go down",
+      "category": "custom block definition",
+      "root_block_id": "nE",
+      "line_blocks": {
+        "10": [
+          "F@",
+          "nE"
+        ],
+        "11": [
+          "F@",
+          "k*?IS!ZhY-`LQc#DJYW-"
+        ],
+        "12": [
+          "F[",
+          "F]",
+          "O",
+          "cI"
+        ],
+        "13": [
+          "F^",
+          "nG",
+          "nH"
+        ],
+        "14": [
+          "nF"
+        ],
+        "15": [
+          "[qsisC5@o%XaLii=._*i",
+          "~Eq:D-FJF{;jp`k-u%9|"
+        ],
+        "16": [
+          "8qTCI;inN{r,(P~-,R5m",
+          ";gCw0Ndq;r/R#_@QBw7q"
+        ],
+        "17": [
+          "[qsisC5@o%XaLii=._*i"
+        ],
+        "18": [
+          "F4",
+          "cA"
+        ],
+        "19": [
+          "nI"
+        ],
+        "20": [
+          "nJ"
+        ],
+        "21": [
+          "nK"
+        ],
+        "22": [
+          "cK"
+        ],
+        "23": [
+          "nL"
+        ],
+        "24": [
+          "F{"
+        ],
+        "25": [
+          "F`"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

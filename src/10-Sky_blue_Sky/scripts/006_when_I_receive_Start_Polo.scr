@@ -1,0 +1,27 @@
+# Target: Sky blue (Sky) (Sprite)
+# Script 006 | broadcast hat
+# Entry: when I receive Start Polo
+# Root Scratch block ID: GH
+# Workspace position: (x=48, y=240)
+# Code blocks in script: 23 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start Polo"
+if (`Character` = 10) then:
+    set `MuteEnable`[id:6omj0nwP] to (0)
+    set `Polo Im On RN`[id:UHCiIIvJ] to (`Polo number`)
+    go to (join("Polo ", `Polo number`))
+    change y by (-3)
+    if (`phase` = 2) then:
+        switch costume to ("idle2")
+    else:
+        switch costume to ("idle")
+    go to back layer
+    go forward (`Polo number` + 7) layers
+    show
+    repeat (3) times:
+        change y by (2)
+    repeat (2) times:
+        change y by (-1)
+    replace item (10) of @Characters with (1)

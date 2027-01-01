@@ -1,0 +1,19 @@
+# Target: gallery screen + button (Sprite)
+# Script 006 | clone hat
+# Entry: when I start as a clone
+# Root Scratch block ID: ,J9XQo1~[7[y^*:-$Yf%
+# Workspace position: (x=-594, y=230)
+# Code blocks in script: 11 | body lines: 10
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I start as a clone
+if (`clone id` = 1) then:
+    go to x=(-220) y=(-30)
+else:
+    go to x=(220) y=(-30)
+forever:
+    if (touching?(mouse-pointer)) then:
+        set size to (110) %
+    else:
+        set size to (100) %

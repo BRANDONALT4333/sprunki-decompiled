@@ -1,0 +1,102 @@
+# Target: Mr. Fun Computer (Sprite)
+# Script 006 | custom block definition
+# Entry: define play loop %s
+# Root Scratch block ID: pi
+# Workspace position: (x=632, y=64)
+# Code blocks in script: 103 | body lines: 93
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define play loop (loop)
+    Stuff (arg(loop))
+    if (arg(loop) = 1) then:
+        Switch Costume ("anim")
+        wait (0.1) seconds
+        Switch Costume ("anim2")
+        wait (0.8) seconds
+        Switch Costume ("anim3")
+        wait (0.1) seconds
+        Switch Costume ("anim4")
+        wait (0.3) seconds
+        Switch Costume ("anim5")
+        wait (0.3) seconds
+        Switch Costume ("anim6")
+        wait (0.3) seconds
+        Switch Costume ("anim7")
+        wait (0.3) seconds
+        Switch Costume ("anim8")
+        wait (0.3) seconds
+        Switch Costume ("anim9")
+        wait (0.1) seconds
+        Switch Costume ("anim10")
+        wait (0.5) seconds
+        repeat (2) times:
+            Switch Costume ("anim11")
+            wait (0.25) seconds
+            Switch Costume ("anim12")
+            wait (0.25) seconds
+        Switch Costume ("anim11")
+    if (arg(loop) = 2) then:
+        Switch Costume ("anim13")
+        wait (0.3) seconds
+        Switch Costume ("anim14")
+        wait (0.6) seconds
+        repeat (2) times:
+            Switch Costume ("anim15")
+            wait (0.25) seconds
+            Switch Costume ("anim16")
+            wait (0.25) seconds
+        repeat (2) times:
+            Switch Costume ("anim11")
+            wait (0.25) seconds
+            Switch Costume ("anim12")
+            wait (0.25) seconds
+        Switch Costume ("anim11")
+        wait (0.25) seconds
+        Switch Costume ("anim17")
+        wait (0.55) seconds
+        Switch Costume ("anim18")
+        wait (0.5) seconds
+    if (arg(loop) = 3) then:
+        Switch Costume ("anim???")
+        wait (1.6) seconds
+        Switch Costume ("anim???2")
+        wait (1.2) seconds
+        Switch Costume ("anim???3")
+        wait (0.4) seconds
+        Switch Costume ("anim???4")
+        wait (1) seconds
+        Switch Costume ("anim???5")
+        wait (0.3) seconds
+        Switch Costume ("anim???6")
+        wait (0.4) seconds
+        repeat (2) times:
+            Switch Costume ("anim???7")
+            wait (0.2) seconds
+            Switch Costume ("anim???8")
+            wait (0.2) seconds
+            Switch Costume ("anim???9")
+            wait (0.2) seconds
+            Switch Costume ("anim???8")
+            wait (0.2) seconds
+    if (arg(loop) = 4) then:
+        Switch Costume ("anim???10")
+        wait (0.8) seconds
+        Switch Costume ("anim???11")
+        wait (0.8) seconds
+        Switch Costume ("anim???12")
+        wait (0.8) seconds
+        Switch Costume ("anim???13")
+        wait (0.8) seconds
+        repeat (2) times:
+            Switch Costume ("anim???14")
+            wait (0.4) seconds
+            Switch Costume ("anim???15")
+            wait (0.2) seconds
+            Switch Costume ("anim???16")
+            wait (0.2) seconds
+        repeat (4) times:
+            Switch Costume ("anim???14")
+            wait (0.18) seconds
+            Switch Costume ("anim???16")
+            wait (0.18) seconds

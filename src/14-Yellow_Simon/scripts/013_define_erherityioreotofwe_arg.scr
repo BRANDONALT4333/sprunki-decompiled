@@ -1,0 +1,29 @@
+# Target: Yellow (Simon) (Sprite)
+# Script 013 | custom block definition
+# Entry: define erherityioreotofwe %s
+# Root Scratch block ID: ])[6mgf#~[QDK*|!b2B$
+# Workspace position: (x=1003, y=1549)
+# Code blocks in script: 29 | body lines: 20
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define erherityioreotofwe (delay)
+    repeat (2) times:
+        repeat (4) times:
+            Switch Costume ("anim???")
+            wait (arg(delay)) seconds
+            Switch Costume ("idle2")
+            wait (arg(delay)) seconds
+            Switch Costume ("anim???2")
+            wait (arg(delay)) seconds
+            Switch Costume ("idle2")
+            wait (arg(delay)) seconds
+            Switch Costume ("anim???3")
+            wait (arg(delay)) seconds
+            Switch Costume ("idle2")
+            wait (arg(delay)) seconds
+            Switch Costume ("anim???4")
+            wait (arg(delay)) seconds
+            Switch Costume ("idle2")
+            wait (arg(delay)) seconds
+        wait (0) seconds

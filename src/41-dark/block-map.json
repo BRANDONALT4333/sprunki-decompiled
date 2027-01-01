@@ -1,0 +1,49 @@
+{
+  "target": "dark",
+  "target_index": 41,
+  "script_count": 2,
+  "scripts": {
+    "001_when_green_flag_clicked.scr": {
+      "path": "src/41-dark/scripts/001_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "Totuz^ytu}TSe1SPgNl6",
+      "line_blocks": {
+        "10": [
+          "Totuz^ytu}TSe1SPgNl6"
+        ],
+        "11": [
+          "poMVp=+}1stQiGUR?N6$"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Phase_2.scr": {
+      "path": "src/41-dark/scripts/002_when_I_receive_Phase_2.scr",
+      "title": "when I receive Phase 2",
+      "category": "broadcast hat",
+      "root_block_id": "@zOOSa/#OEb@xea`8T;i",
+      "line_blocks": {
+        "10": [
+          "@zOOSa/#OEb@xea`8T;i"
+        ],
+        "11": [
+          "NPT|N:bRyoD=S`hZgLa-"
+        ],
+        "12": [
+          "a#gB|5gtI8s%nI1GHjVo"
+        ],
+        "13": [
+          "ro;00Fs.u[H2qfy9Es?1"
+        ],
+        "14": [
+          "$VYPNz~A5Ax_7EaB;Tq("
+        ],
+        "15": [
+          "Z77e=87vIu2UULpio2gw"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

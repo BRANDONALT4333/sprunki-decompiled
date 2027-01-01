@@ -1,0 +1,114 @@
+{
+  "target": "Close button",
+  "target_index": 25,
+  "script_count": 4,
+  "scripts": {
+    "001_when_I_receive_gallery.scr": {
+      "path": "src/25-Close_button/scripts/001_when_I_receive_gallery.scr",
+      "title": "when I receive gallery",
+      "category": "broadcast hat",
+      "root_block_id": "w{|kavJm/]kmup({mm7O",
+      "line_blocks": {
+        "10": [
+          "w{|kavJm/]kmup({mm7O"
+        ],
+        "11": [
+          ")vfTPy5{84^Ot~L?=,$)"
+        ],
+        "12": [
+          "PRD7g{PoVJE(C/,K|V-o"
+        ],
+        "13": [
+          "#cy9@!Wa#I#`Dl_]I^TP"
+        ],
+        "14": [
+          "Tw5CZ_VH:m$i0{:DeuCA"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_settings.scr": {
+      "path": "src/25-Close_button/scripts/002_when_I_receive_settings.scr",
+      "title": "when I receive settings",
+      "category": "broadcast hat",
+      "root_block_id": "W(",
+      "line_blocks": {
+        "10": [
+          "W("
+        ],
+        "11": [
+          "Ch"
+        ],
+        "12": [
+          "Ci"
+        ],
+        "13": [
+          "Cj"
+        ],
+        "14": [
+          "W)"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/25-Close_button/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "W9",
+      "line_blocks": {
+        "10": [
+          "W9"
+        ],
+        "11": [
+          "Cd"
+        ],
+        "12": [
+          "Ce"
+        ],
+        "13": [
+          "Cf"
+        ],
+        "14": [
+          "Cg",
+          "W%",
+          "a~"
+        ],
+        "15": [
+          "W!"
+        ],
+        "16": [
+          "a~"
+        ],
+        "17": [
+          "W#"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_this_sprite_clicked.scr": {
+      "path": "src/25-Close_button/scripts/004_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "W6",
+      "line_blocks": {
+        "10": [
+          "W6"
+        ],
+        "11": [
+          "Cc"
+        ],
+        "12": [
+          "lw"
+        ],
+        "13": [
+          "W8"
+        ],
+        "14": [
+          "W7"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

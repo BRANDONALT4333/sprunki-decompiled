@@ -1,0 +1,35 @@
+# Target: Mr. Tree (Sprite)
+# Script 009 | custom block definition
+# Entry: define same
+# Root Scratch block ID: 3Ldlp:LgZAgEq[XiyTKr
+# Workspace position: (x=1069, y=673)
+# Code blocks in script: 27 | body lines: 26
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define same
+    repeat (2) times:
+        Switch Costume ("anim")
+        wait (0) seconds
+        repeat (12) times:
+            Switch Costume ("anim2")
+            wait (0) seconds
+            Switch Costume ("anim3")
+            wait (0) seconds
+        Switch Costume ("anim4")
+        wait (0) seconds
+        repeat (6) times:
+            Switch Costume ("anim5")
+            wait (0) seconds
+            Switch Costume ("anim6")
+            wait (0) seconds
+        repeat (3) times:
+            Switch Costume ("anim7")
+            wait (0) seconds
+            Switch Costume ("anim8")
+            wait (0) seconds
+        repeat (3) times:
+            Switch Costume ("anim5")
+            wait (0) seconds
+            Switch Costume ("anim6")
+            wait (0) seconds

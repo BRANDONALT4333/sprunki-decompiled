@@ -1,0 +1,121 @@
+{
+  "target": "gallery button",
+  "target_index": 44,
+  "script_count": 4,
+  "scripts": {
+    "001_when_this_sprite_clicked.scr": {
+      "path": "src/44-gallery_button/scripts/001_when_this_sprite_clicked.scr",
+      "title": "when this sprite clicked",
+      "category": "click hat",
+      "root_block_id": "WOf=JwP|Fc;1KlKGjP`R",
+      "line_blocks": {
+        "10": [
+          "WOf=JwP|Fc;1KlKGjP`R"
+        ],
+        "11": [
+          "ugh#T~}Z=`|QiAAMSAh3"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "002_when_I_receive_Layer_1.scr": {
+      "path": "src/44-gallery_button/scripts/002_when_I_receive_Layer_1.scr",
+      "title": "when I receive Layer 1",
+      "category": "broadcast hat",
+      "root_block_id": ";{f6KT%q6e?uFDgE~/Yk",
+      "line_blocks": {
+        "10": [
+          ";{f6KT%q6e?uFDgE~/Yk"
+        ],
+        "11": [
+          "Da-DRvx_9)*ATG8ND?%O"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "003_when_green_flag_clicked.scr": {
+      "path": "src/44-gallery_button/scripts/003_when_green_flag_clicked.scr",
+      "title": "when green flag clicked",
+      "category": "green-flag hat",
+      "root_block_id": "I|0,9dwAw|wG+ym:{[#I",
+      "line_blocks": {
+        "10": [
+          "I|0,9dwAw|wG+ym:{[#I"
+        ],
+        "11": [
+          ";nXf1!Z.Y(eN?|MAE}8Z"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    },
+    "004_when_I_receive_start.scr": {
+      "path": "src/44-gallery_button/scripts/004_when_I_receive_start.scr",
+      "title": "when I receive start",
+      "category": "broadcast hat",
+      "root_block_id": "@=7TJVKDwowQSrW+L._i",
+      "line_blocks": {
+        "10": [
+          "@=7TJVKDwowQSrW+L._i"
+        ],
+        "11": [
+          "#-6tt?:U2vNZ60qOS]x]"
+        ],
+        "12": [
+          "4=C,:C`C(y`XDgA4/N8h"
+        ],
+        "13": [
+          "]4S[(oD!}%=vRvM=k]rn"
+        ],
+        "14": [
+          "=)(noy/3k:/-[8.^Cu0f",
+          "S-Z3K-JY,vu!0.|+T_CE",
+          "pzh~78eFfgJ=DPrp?owQ"
+        ],
+        "15": [
+          "eco/0^tW6]G67ZNpH9e#",
+          "~S:1(MU[QN8:yN%Nd{tr"
+        ],
+        "16": [
+          "Yn{,6J~Bli~j5Y!]U;kf"
+        ],
+        "17": [
+          "eco/0^tW6]G67ZNpH9e#"
+        ],
+        "18": [
+          "J2-qSg~YyXsz-]@B58AA"
+        ],
+        "19": [
+          "pzh~78eFfgJ=DPrp?owQ"
+        ],
+        "20": [
+          "8tI[x9O1NXzJVwDCuGY6"
+        ],
+        "21": [
+          "sJ(p54@19(g#UydtZ7j%",
+          "}{(P-4,u*-:H04k)O}nH"
+        ],
+        "22": [
+          "wBN=%E(uXHsDRcD,%ad_"
+        ],
+        "23": [
+          "sJ(p54@19(g#UydtZ7j%"
+        ],
+        "24": [
+          "%@5]KxpHYZ_hhKHj8h9W",
+          ",gk#_iEv9y1G2-q!|:uT",
+          "ThS#.:T_vgZ}_N?@gv`l"
+        ],
+        "25": [
+          "40!2ft(eBE*d8e-j2f9h"
+        ],
+        "26": [
+          "ThS#.:T_vgZ}_N?@gv`l"
+        ],
+        "27": [
+          "D[qS*Dq2!-_13uC8EAbY"
+        ]
+      },
+      "accounted_shadow_blocks": []
+    }
+  }
+}

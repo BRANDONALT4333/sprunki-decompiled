@@ -1,0 +1,16 @@
+# Target: gallery screen + button (Sprite)
+# Script 005 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: 2OX=sAd`?6lf?S5l%24H
+# Workspace position: (x=51, y=-20)
+# Code blocks in script: 7 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+set `allow key?` to (0)
+set `Window` to (0)
+set `gallery page` to (1)
+hide
+forever:
+    switch costume to (`Dark mode`)

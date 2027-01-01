@@ -1,0 +1,30 @@
+# Target: Icons (Sprite)
+# Script 010 | custom block definition
+# Entry: define do functions
+# Root Scratch block ID: r4
+# Workspace position: (x=942, y=4710)
+# Code blocks in script: 34 | body lines: 21
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define do functions
+    go to x=(`X`) y=(`Y`)
+    if (contains(costume name, "fake20")) then:
+        switch costume to ("20-c")
+        wait (2) seconds
+    else:
+        next costume
+    set ghost effect to (100)
+    repeat (5) times:
+        change ghost effect by (-20)
+    wait (0.3) seconds
+    wait until (letter_of(round(join(letter_of(1, costume name), letter_of(2, costume name))), @Characters) = 0)
+    hide
+    switch costume to (costume number - 2)
+    set size to (180) %
+    set ghost effect to (100)
+    show
+    repeat (8) times:
+        change size by (-10) %
+        change ghost effect by (-12)
+    set ghost effect to (0)

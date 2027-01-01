@@ -1,0 +1,12 @@
+# Target: Brown (brud) (Sprite)
+# Script 016 | broadcast hat
+# Entry: when I receive Restart
+# Root Scratch block ID: FI
+# Workspace position: (x=48, y=1768)
+# Code blocks in script: 5 | body lines: 3
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Restart"
+if (touching?("Bars")) then:
+    go down

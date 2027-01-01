@@ -1,0 +1,15 @@
+# Target: Preview (Sprite)
+# Script 002 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: C*
+# Workspace position: (x=30, y=175)
+# Code blocks in script: 7 | body lines: 6
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+switch costume to ("Preview3")
+set ghost effect to (100)
+go to x=(0) y=(0)
+forever:
+    go to front layer

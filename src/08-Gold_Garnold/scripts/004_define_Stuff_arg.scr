@@ -1,0 +1,17 @@
+# Target: Gold (Garnold) (Sprite)
+# Script 004 | custom block definition
+# Entry: define Stuff %s
+# Root Scratch block ID: :(mcacP%3hNQgWKaBcP:
+# Workspace position: (x=1128, y=-104)
+# Code blocks in script: 11 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Stuff (loop)  # warp: run without screen refresh
+    if (item(@("Enabled List"), `Polo Im On RN`[id:OCOFFrF7]) = 0) then:
+        set volume to (0) %
+        set brightness effect to (-35)
+    else:
+        set brightness effect to (0)
+        set volume to (100) %
+    start sound (arg(loop))

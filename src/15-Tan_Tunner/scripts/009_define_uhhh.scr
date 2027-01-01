@@ -1,0 +1,23 @@
+# Target: Tan (Tunner) (Sprite)
+# Script 009 | custom block definition
+# Entry: define uhhh
+# Root Scratch block ID: mEh2]j`1Nfi0?N4Ncrx4
+# Workspace position: (x=1076, y=720)
+# Code blocks in script: 15 | body lines: 14
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define uhhh
+    Switch Costume ("anim")
+    wait (0.1) seconds
+    Switch Costume ("anim2")
+    wait (0.2) seconds
+    Switch Costume ("anim3")
+    wait (0.1) seconds
+    Switch Costume ("anim4")
+    wait (0.5) seconds
+    Switch Costume ("anim5")
+    wait (0.1) seconds
+    Switch Costume ("anim6")
+    wait (0.1) seconds
+    Switch Costume ("idle")

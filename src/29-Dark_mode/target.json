@@ -1,0 +1,58 @@
+{
+  "isStage": false,
+  "name": "Dark mode",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "comments": {},
+  "currentCostume": 1,
+  "costumes": [
+    {
+      "name": "0",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "05ed8d6497be8eabfe2d31b8f7acef44",
+      "md5ext": "05ed8d6497be8eabfe2d31b8f7acef44.svg",
+      "rotationCenterX": 42.15756500000006,
+      "rotationCenterY": 15.026470000000046
+    },
+    {
+      "name": "1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "92ca2047e736764cbf26615913572024",
+      "md5ext": "92ca2047e736764cbf26615913572024.svg",
+      "rotationCenterX": 42.157555,
+      "rotationCenterY": 15.02646999999999
+    },
+    {
+      "name": "2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "5af61d61e21e07ad6bd21d6028fd8374",
+      "md5ext": "5af61d61e21e07ad6bd21d6028fd8374.svg",
+      "rotationCenterX": 42.157535000000024,
+      "rotationCenterY": 15.02646999999999
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 44100,
+      "sampleCount": 1032,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 44,
+  "visible": false,
+  "x": 183,
+  "y": 86,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

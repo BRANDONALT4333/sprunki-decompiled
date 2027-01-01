@@ -1,0 +1,22 @@
+# Target: Pink (Pinki) (Sprite)
+# Script 010 | custom block definition
+# Entry: define left
+# Root Scratch block ID: zL-RCQ.b,Hq!_.yi^@LV
+# Workspace position: (x=1136, y=687)
+# Code blocks in script: 14 | body lines: 13
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define left
+    Switch Costume ("anim???4")
+    wait (0.1) seconds
+    Switch Costume ("anim???5")
+    wait (0.1) seconds
+    Switch Costume ("anim???6")
+    wait (1) seconds
+    Switch Costume ("anim???5")
+    wait (0.1) seconds
+    Switch Costume ("anim???4")
+    wait (0.1) seconds
+    Switch Costume ("idle2")
+    wait (0.1) seconds

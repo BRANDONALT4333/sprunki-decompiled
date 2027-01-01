@@ -1,0 +1,266 @@
+{
+  "isStage": false,
+  "name": "Orange (Oren)",
+  "variables": {
+    "UIKcIGt8|n=H,]eka@lo": [
+      "Graphics",
+      -40
+    ],
+    "jow+X5YboB.E3NYpTw[U": [
+      "Polo Im On RN",
+      "1"
+    ],
+    "is1H06DQmSTWuR*{2Zr3": [
+      "MuteEnable",
+      "1"
+    ]
+  },
+  "lists": {},
+  "broadcasts": {},
+  "comments": {
+    "~_8A1MR.c!0V%vCq!:V|": {
+      "blockId": "W}1yKbOXbYj:9Qc+i|P}",
+      "x": 969.4,
+      "y": 171.8800000000001,
+      "width": 183.7037353515625,
+      "height": 85.92596435546875,
+      "minimized": false,
+      "text": "Animation for loop 1"
+    },
+    "!4(Ixud6zMKZ=XPe;LLf": {
+      "blockId": "w^!Q|e!kLPDV[us]!Bbe",
+      "x": 979.64,
+      "y": 340.2000000000001,
+      "width": 180.74072265625,
+      "height": 87.40740966796875,
+      "minimized": false,
+      "text": "Animation for loop 2"
+    },
+    "XaUz]B7G62v!QFj14td{": {
+      "blockId": "J#ih2w=SNd,,B*T~*A=U",
+      "x": 1841.5555555555557,
+      "y": 282.2592592592593,
+      "width": 340,
+      "height": 495.92596435546875,
+      "minimized": false,
+      "text": "--READ THIS PLEASE--\n(you can delete these 2 blocks after)\n\n- These 2 blocks do the same thing, but the red block will only change the costume if the polo is not muted. \n\n- Use the red block instead of the purple one when making animations. \n\n- If you don't use the red block, the polo will try to do it's animation while muted, and that will cause it to stutter\n\n- The only drawback to using the red block is that you have to type in the name of the costume instead of selecting it from the drop-down menu that the purple block has.\n\n- If you have any questions, ask me in the comments.\n\n↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓"
+    },
+    "f(6aHg-RP}iAQ)WC7Xpi": {
+      "blockId": ")H8|67[Z+PoXyu+X$5vP",
+      "x": 1732.4814814814813,
+      "y": 940.2962962962962,
+      "width": 343.3363037109375,
+      "height": 158.47265625,
+      "minimized": false,
+      "text": "This is the code for the previously mentioned red block. First, it checks if the current polo that this sprite is located on is muted. Then it either sets this sprite to the specified costume, or sets it to the default."
+    },
+    "@8Hu@TN?+)jER-=?h*O5": {
+      "blockId": "BgJ(`-mHOc%I,oNdx;N{",
+      "x": 1789.5185185185185,
+      "y": -271.3333333333333,
+      "width": 200,
+      "height": 120.18804931640625,
+      "minimized": false,
+      "text": "Plays the sound for each loop, and disables the polo if it is muted."
+    },
+    "[]{Zfv*iP:{WU_UHDQu~": {
+      "blockId": ":xN%^Qr-=%CRe;)MC?wt",
+      "x": 2529.5333515650577,
+      "y": -191.1436243059982,
+      "width": 198.6915283203125,
+      "height": 137.19715881347656,
+      "minimized": false,
+      "text": "Constantly disables the polo if it is muted, or enables it if it is not muted."
+    },
+    "ei(`an@j*fVjQre`dMK^": {
+      "blockId": "@rWI9p9[|R~T)Nwt/|jX",
+      "x": 561.6416323731139,
+      "y": 2101.8138717421125,
+      "width": 237.67919921875,
+      "height": 113.5665283203125,
+      "minimized": false,
+      "text": "When you remove a soloed character, the rest get unmuted"
+    },
+    "LE+fHQ4(OiDTK4lVYkt=": {
+      "blockId": "mPuGuA6eay8_K%`1*-IF",
+      "x": 2104,
+      "y": 1998.08,
+      "width": 199.70361328125,
+      "height": 120.03622436523438,
+      "minimized": false,
+      "text": "Update: change this to a  0 if you want to override the system above."
+    },
+    "Xh": {
+      "blockId": null,
+      "x": 613,
+      "y": -102,
+      "width": 353,
+      "height": 117,
+      "minimized": false,
+      "text": "In this and identical sprites you need to add design, animation and sound for first and second loops."
+    },
+    ";.c)]8u8W@Y-`dc#/[*]": {
+      "blockId": null,
+      "x": 980,
+      "y": -101,
+      "width": 330,
+      "height": 116,
+      "minimized": false,
+      "text": "To change the tempo (BPM) of the project, go to the stage tab and change the value of BPM."
+    }
+  },
+  "currentCostume": 5,
+  "costumes": [
+    {
+      "name": "idle",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "5f188f291a010091bd38162b7642e9f4",
+      "md5ext": "5f188f291a010091bd38162b7642e9f4.svg",
+      "rotationCenterX": 92.93781000000007,
+      "rotationCenterY": 135.228315
+    },
+    {
+      "name": "idle2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "59fa7b8e5c0027b9462a2b70c57e5b90",
+      "md5ext": "59fa7b8e5c0027b9462a2b70c57e5b90.svg",
+      "rotationCenterX": 103,
+      "rotationCenterY": 166.5
+    },
+    {
+      "name": "anim",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7b6ec8b2454b1aa6133d54579c44c54c",
+      "md5ext": "7b6ec8b2454b1aa6133d54579c44c54c.svg",
+      "rotationCenterX": 92.93781000000018,
+      "rotationCenterY": 137.228315
+    },
+    {
+      "name": "anim2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "4bcb1beebb183ea2011fa08140e87636",
+      "md5ext": "4bcb1beebb183ea2011fa08140e87636.svg",
+      "rotationCenterX": 92.9378100000001,
+      "rotationCenterY": 138.22830499999998
+    },
+    {
+      "name": "anim3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "394b63197c3fe5b4954e7aa4e5d30c27",
+      "md5ext": "394b63197c3fe5b4954e7aa4e5d30c27.svg",
+      "rotationCenterX": 92.93781000000016,
+      "rotationCenterY": 133.61248000000003
+    },
+    {
+      "name": "anim4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7392d7c090c806099c9140aaaaf89f5b",
+      "md5ext": "7392d7c090c806099c9140aaaaf89f5b.svg",
+      "rotationCenterX": 92.93779999999998,
+      "rotationCenterY": 133.61248
+    },
+    {
+      "name": "anim5",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "ce31253e12891ffaf177ed789c93f55b",
+      "md5ext": "ce31253e12891ffaf177ed789c93f55b.svg",
+      "rotationCenterX": 92.93781000000024,
+      "rotationCenterY": 134.228315
+    },
+    {
+      "name": "anim6",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f46ec2e9eb122836aa733b7c4f989540",
+      "md5ext": "f46ec2e9eb122836aa733b7c4f989540.svg",
+      "rotationCenterX": 92.93781000000007,
+      "rotationCenterY": 135.22830499999998
+    },
+    {
+      "name": "anim???",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "7129bb76569c49aaa2029f0b178a7c3a",
+      "md5ext": "7129bb76569c49aaa2029f0b178a7c3a.svg",
+      "rotationCenterX": 103,
+      "rotationCenterY": 166.5
+    },
+    {
+      "name": "anim???2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "445e6bc3b3724ec8d16ce08faaf380dc",
+      "md5ext": "445e6bc3b3724ec8d16ce08faaf380dc.svg",
+      "rotationCenterX": 103,
+      "rotationCenterY": 166.5
+    },
+    {
+      "name": "anim???3",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f21f1f3e3d68538438d17cdaaba25589",
+      "md5ext": "f21f1f3e3d68538438d17cdaaba25589.svg",
+      "rotationCenterX": 103,
+      "rotationCenterY": 166.5
+    },
+    {
+      "name": "anim???4",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f214304407e8b76f7d5eb35bb3e45397",
+      "md5ext": "f214304407e8b76f7d5eb35bb3e45397.svg",
+      "rotationCenterX": 103,
+      "rotationCenterY": 166.5
+    }
+  ],
+  "sounds": [
+    {
+      "name": "kick",
+      "assetId": "2ff9e556ae0b3cb4f9e4750dbe9b17d4",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 219122,
+      "md5ext": "2ff9e556ae0b3cb4f9e4750dbe9b17d4.wav"
+    },
+    {
+      "name": "kick2",
+      "assetId": "2ff9e556ae0b3cb4f9e4750dbe9b17d4",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 219122,
+      "md5ext": "2ff9e556ae0b3cb4f9e4750dbe9b17d4.wav"
+    },
+    {
+      "name": "kick3",
+      "assetId": "010667e9c7c5d755a22e2e04508088ed",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 407728,
+      "md5ext": "010667e9c7c5d755a22e2e04508088ed.wav"
+    },
+    {
+      "name": "kick4",
+      "assetId": "010667e9c7c5d755a22e2e04508088ed",
+      "dataFormat": "wav",
+      "rate": 44100,
+      "sampleCount": 407728,
+      "md5ext": "010667e9c7c5d755a22e2e04508088ed.wav"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 9,
+  "visible": true,
+  "x": -195,
+  "y": 8.616435697997826,
+  "size": 55.00000000000001,
+  "direction": 89.5599898453753,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

@@ -1,0 +1,17 @@
+# Target: Mute Buttons (Sprite)
+# Script 015 | custom block definition
+# Entry: define Remove Function
+# Root Scratch block ID: 5~?%_^xUevVmo(s64i*}
+# Workspace position: (x=983, y=3237)
+# Code blocks in script: 11 | body lines: 8
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define Remove Function  # warp: run without screen refresh
+    set `Remove Polo` to (`Buttons Numba`)
+    replace item (`Buttons Numba`) of @("Enabled List") with (0)
+    if (not list_contains(@("Enabled List"), 1)) then:
+        delete all of @("Enabled List")
+        repeat (7) times:
+            add (1) to @("Enabled List")
+    broadcast ("Kill someone")

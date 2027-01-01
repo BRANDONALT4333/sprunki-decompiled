@@ -1,0 +1,27 @@
+# Target: Gold (Garnold) (Sprite)
+# Script 008 | custom block definition
+# Entry: define boringgggg
+# Root Scratch block ID: KXNc#~$eGoafG./BeO(V
+# Workspace position: (x=954, y=416)
+# Code blocks in script: 19 | body lines: 18
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define boringgggg
+    repeat (4) times:
+        Switch Costume ("anim")
+        wait (0.13) seconds
+        Switch Costume ("anim2")
+        wait (0.13) seconds
+        Switch Costume ("anim3")
+        wait (0.13) seconds
+        Switch Costume ("anim4")
+        wait (0.13) seconds
+        Switch Costume ("anim5")
+        wait (0.18) seconds
+        Switch Costume ("anim4")
+        wait (0.13) seconds
+        Switch Costume ("anim3")
+        wait (0.13) seconds
+        Switch Costume ("anim2")
+        wait (0.13) seconds

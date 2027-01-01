@@ -1,0 +1,18 @@
+# Target: Polo 6 (Sprite)
+# Script 002 | green-flag hat
+# Entry: when green flag clicked
+# Root Scratch block ID: UA
+# Workspace position: (x=20, y=220)
+# Code blocks in script: 147 | body lines: 9
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when green flag clicked
+hide
+forever:
+    if ((((((((((((((((((((touching?("Orange (Oren)") and (distance_to("Orange (Oren)") < 10)) or (touching?("Red (Raddy)") and (distance_to("Red (Raddy)") < 10))) or (touching?("Silver (Clukr)") and (distance_to("Silver (Clukr)") < 10))) or (touching?("Fun Bot") and (distance_to("Fun Bot") < 10))) or (touching?("Green (Vineria)") and (distance_to("Green (Vineria)") < 10))) or (touching?("Gray (Gray)") and (distance_to("Gray (Gray)") < 10))) or (touching?("Brown (brud)") and (distance_to("Brown (brud)") < 10))) or (touching?("Gold (Garnold)") and (distance_to("Gold (Garnold)") < 10))) or (touching?("Lime (OWAKCX)") and (distance_to("Lime (OWAKCX)") < 10))) or (touching?("Sky blue (Sky)") and (distance_to("Sky blue (Sky)") < 10))) or (touching?("Mr. Sun") and (distance_to("Mr. Sun") < 10))) or (touching?("Purple (Durple)") and (distance_to("Purple (Durple)") < 10))) or (touching?("Mr. Tree") and (distance_to("Mr. Tree") < 10))) or (touching?("Yellow (Simon)") and (distance_to("Yellow (Simon)") < 10))) or (touching?("Tan (Tunner)") and (distance_to("Tan (Tunner)") < 10))) or (touching?("Mr. Fun Computer") and (distance_to("Mr. Fun Computer") < 10))) or (touching?("White (Wenda)") and (distance_to("White (Wenda)") < 10))) or (touching?("Pink (Pinki)") and (distance_to("Pink (Pinki)") < 10))) or (touching?("Blue (Jevin)") and (distance_to("Blue (Jevin)") < 10))) or (touching?("Black?") and (distance_to("Black?") < 10))) then:
+        set `Is active?` to (1)
+        replace item (6) of @Polos with (1)
+    else:
+        set `Is active?` to (0)
+        replace item (6) of @Polos with (0)

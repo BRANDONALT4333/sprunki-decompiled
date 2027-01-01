@@ -1,0 +1,14 @@
+# Target: Reset button (Sprite)
+# Script 011 | broadcast hat
+# Entry: when I receive Loop 2
+# Root Scratch block ID: K/
+# Workspace position: (x=48, y=3208)
+# Code blocks in script: 7 | body lines: 5
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Loop 2"
+switch costume to ("9")
+repeat (7) times:
+    wait (`Delay` / 8) seconds
+    next costume

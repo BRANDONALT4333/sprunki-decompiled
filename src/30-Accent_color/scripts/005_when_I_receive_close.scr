@@ -1,0 +1,13 @@
+# Target: Accent color (Sprite)
+# Script 005 | broadcast hat
+# Entry: when I receive close
+# Root Scratch block ID: Xd
+# Workspace position: (x=43, y=1378)
+# Code blocks in script: 4 | body lines: 4
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "close"
+repeat (2) times:
+    change ghost effect by (50)
+hide

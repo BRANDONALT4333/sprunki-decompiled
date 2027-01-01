@@ -1,0 +1,30 @@
+# Target: Black? (Sprite)
+# Script 007 | broadcast hat
+# Entry: when I receive Start Polo
+# Root Scratch block ID: Kz
+# Workspace position: (x=48, y=240)
+# Code blocks in script: 25 | body lines: 21
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+when I receive "Start Polo"
+if (`Character` = 20) then:
+    set `MuteEnable` to (0)
+    set `Polo Im On RN` to (`Polo number`)
+    go to (join("Polo ", `Polo number`))
+    change y by (-3)
+    switch costume to ("idle")
+    go to back layer
+    go forward (`Polo number` + 7) layers
+    show
+    if (`phase` = 1) then:
+        set `phase` to (2)
+        broadcast ("Phase 2")
+        wait (2) seconds
+        replace item (20) of @Characters with (1)
+    else:
+        repeat (3) times:
+            change y by (2)
+        repeat (2) times:
+            change y by (-1)
+        replace item (20) of @Characters with (1)

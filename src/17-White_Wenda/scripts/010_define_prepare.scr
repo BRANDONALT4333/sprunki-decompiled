@@ -1,0 +1,16 @@
+# Target: White (Wenda) (Sprite)
+# Script 010 | custom block definition
+# Entry: define prepare
+# Root Scratch block ID: |Rff=D[JNbtKv2!cndFQ
+# Workspace position: (x=1458, y=640)
+# Code blocks in script: 8 | body lines: 7
+# Syntax reference: docs/SYNTAX.md (backticks = variables, @name = lists, arg(x) = custom block parameter)
+# Lines are pure decompiled code/comments; exact block JSON remains in project/project.json.
+
+define prepare
+    Switch Costume ("anim")
+    wait (0.1) seconds
+    Switch Costume ("anim2")
+    wait (0.1) seconds
+    Switch Costume ("anim3")
+    wait (0.1) seconds
