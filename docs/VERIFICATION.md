@@ -79,21 +79,18 @@ Both the original archive and the `.sb3` rebuilt by `tools/build_sb3.py` were lo
 - All **45 monitor records** are present in the VM's monitor map. Stage's internal variable dictionary holds 44 entries = **24 scalar variables + 5 lists + 15 broadcast messages** (Scratch VM stores lists in `variables` with type `list` and broadcasts with type `broadcast_msg`).
 - Node lacked browser asset storage for decoding images/audio during the test (expected outside a browser); media bytes themselves were validated separately by signature/XML checks above.
 
-Reproduce the VM load comparison (requires Node.js + `npm install scratch-vm`):
-
+Reproduce the VM load comparison (requires Node.js + `npm install scratch-vm`):\n
 ```bash
 python3 tools/build_sb3.py --root . --output build/rebuilt.sb3
 node tools/verify_with_scratch_vm.js "Incredibox - Sprunki.sb3" build/rebuilt.sb3 verification/
 ```
 
-Identical audio files appear multiple times in the original ZIP under different hash filenames. They are stored once on disk (deduplicated by SHA-256), and `project/manifest.json` maps **every** original `md5ext` member name to its content file so rebuilding restores every expected ZIP member name and byte sequence.
-
-## 4. Reproduce these checks yourself
+## 5. Reproduce all checks yourself
 
 ```bash
-# Build a runnable .sb3 into build/ and verify it against a local copy of the original:
+# Build and verify against a local original .sb3:
 python3 tools/build_sb3.py --root . --output build/rebuilt.sb3 --original "Incredibox - Sprunki.sb3" --verify
 
-# Or download the original from Drive, regenerate everything, and verify in one command:
+# Or download from Drive, regenerate, and verify in one command:
 python3 tools/fetch_original.py
 ```

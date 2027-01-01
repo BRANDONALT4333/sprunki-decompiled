@@ -19,7 +19,7 @@ Every statement or expression in `.scr` corresponds to real Scratch blocks. `blo
 | `20`, `0.5`, `-1` | Number literal (canonical numeric strings are unquoted for readability; Scratch converts numbers dynamically anyway) |
 | `` `Delay` `` | Variable named `Delay` |
 | `` `Graphics`[id:a1b2c3d4] `` | Disambiguated variable when the same name exists more than once in this target's scope or collides with a global variable name (suffix = first 8 alphanumeric chars of the real Scratch variable ID; full ID is in the target README and `target.json`) |
-| `@Characters` or `@"List Name"` | List reference (`@` marks lists so they never look like scalar variables) |
+| `@Characters` or `@("List Name")` | List reference (`@` marks lists so they never look like scalar variables) |
 | `arg(loop)` | Custom block parameter reporter (`argument_reporter_string_number`) named `loop` |
 | `"idle"`, `"pop"`, `"backdropcute"` | Costume, sound, or backdrop selected from a menu (rendered as its name string) |
 | `mouse-pointer`, `random-position`, `myself`, `stage-edge` | Special Scratch menu choices (`_mouse_`, `_random_`, `_myself_`, `_edge_`) |
